@@ -1,0 +1,2583 @@
+{
+  "schemaVersion": "1.0.0",
+  "packId": "vn-hdld-2026.12-stage0",
+  "asOfDate": "2026-12-18",
+  "cards": [
+    {
+      "ruleId": "FORM-01",
+      "title": "Hợp đồng lao động xác định thời hạn có thời hạn vượt quá 36 tháng tính theo lịch tháng",
+      "group": "A",
+      "tier": "T2",
+      "maxInitialLevel": "RED",
+      "reviewLog": [
+        {
+          "role": "author",
+          "agent": "Antigravity",
+          "date": "2026-12-18",
+          "outcome": "drafted",
+          "criticalFindingsRemaining": 0,
+          "disagreementsResolved": [],
+          "notes": "Soạn Phiếu quy phạm 10 chiều (T2) từ bản .docx gốc trong kho Drive 16_Lao động và việc làm; chờ đối khớp bảng đọc luật mù độc lập của Claude."
+        }
+      ],
+      "dim1_validity": {
+        "primaryCitations": [
+          "BLLD-45-2019:D20.K1.b",
+          "ND-283-2026:D15.K1",
+          "ND-283-2026:D15.K3.c",
+          "ND-283-2026:D7.K1",
+          "ND-283-2026:D7.K3"
+        ],
+        "verbatimQuotes": [
+          {
+            "citationKey": "BLLD-45-2019:D20.K1.b",
+            "sourceFile": "01-BỘ LUẬT_45-2019-QH14_2019-11-20_Lao động_333670.docx",
+            "quote": "b) Hợp đồng lao động xác định thời hạn là hợp đồng mà trong đó hai bên xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không quá 36 tháng kể từ thời điểm có hiệu lực của hợp đồng."
+          },
+          {
+            "citationKey": "ND-283-2026:D15.K1",
+            "sourceFile": "02-NĐ_283-2026-NĐ-CP_2026-07-15_Xử phạt VPHC về lao động, BHXH, người lao động làm việc ở nước ngoài_642116.docx",
+            "quote": "1. Phạt tiền đối với người sử dụng lao động khi có một trong các hành vi: giao kết hợp đồng lao động không bằng văn bản với người lao động làm công việc có thời hạn từ đủ 01 tháng trở lên; giao kết hợp đồng lao động không bằng văn bản với người được ủy quyền giao kết hợp đồng lao động cho nhóm người lao động từ đủ 18 tuổi trở lên làm công việc theo mùa vụ, công việc nhất định có thời hạn dưới 12 tháng quy định tại khoản 2 Điều 18 của Bộ luật Lao động; giao kết không đúng loại hợp đồng lao động với người lao động; giao kết hợp đồng lao động không đầy đủ các nội dung chủ yếu của hợp đồng lao động theo quy định của pháp luật theo một trong các mức sau đây:"
+          },
+          {
+            "citationKey": "ND-283-2026:D15.K3.c",
+            "sourceFile": "02-NĐ_283-2026-NĐ-CP_2026-07-15_Xử phạt VPHC về lao động, BHXH, người lao động làm việc ở nước ngoài_642116.docx",
+            "quote": "c) Buộc người sử dụng lao động giao kết đúng loại hợp đồng với người lao động đối với hành vi giao kết không đúng loại hợp đồng lao động với người lao động quy định tại khoản 1 Điều này;"
+          },
+          {
+            "citationKey": "ND-283-2026:D7.K1",
+            "sourceFile": "02-NĐ_283-2026-NĐ-CP_2026-07-15_Xử phạt VPHC về lao động, BHXH, người lao động làm việc ở nước ngoài_642116.docx",
+            "quote": "Mức phạt tiền đối với tổ chức bằng 02 lần mức phạt tiền đối với cá nhân."
+          },
+          {
+            "citationKey": "ND-283-2026:D7.K3",
+            "sourceFile": "02-NĐ_283-2026-NĐ-CP_2026-07-15_Xử phạt VPHC về lao động, BHXH, người lao động làm việc ở nước ngoài_642116.docx",
+            "quote": "3. Hộ kinh doanh, hộ gia đình có hành vi vi phạm quy định tại Nghị định này bị xử phạt như đối với cá nhân."
+          }
+        ],
+        "amendedBy": [],
+        "hierarchyConflictNote": "Điểm b khoản 1 Điều 20 Bộ luật Lao động số 45/2019/QH14 đang có hiệu lực nguyên vẹn (không bị sửa đổi bởi Luật số 71/2025/QH15, Luật số 113/2025/QH15, Luật số 124/2025/QH15 và Luật số 52/2026/QH16). Khoản 1 và điểm c khoản 3 Điều 15 Nghị định số 283/2026/NĐ-CP quy định chế tài xử phạt hành chính phù hợp hoàn toàn với quy phạm của Bộ luật Lao động theo nguyên tắc thứ bậc văn bản tại Điều 58 Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15."
+      },
+      "dim2_subject": {
+        "coveredSubjects": [
+          "Người sử dụng lao động (doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ kinh doanh, hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động) giao kết hợp đồng lao động xác định thời hạn",
+          "Người lao động giao kết hợp đồng lao động xác định thời hạn tại Việt Nam"
+        ],
+        "definitionRef": [
+          {
+            "term": "Hợp đồng lao động xác định thời hạn",
+            "citationKey": "BLLD-45-2019:D20.K1.b",
+            "summary": "Hợp đồng mà trong đó hai bên xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không quá 36 tháng kể từ thời điểm có hiệu lực của hợp đồng."
+          },
+          {
+            "term": "Người lao động",
+            "citationKey": "BLLD-45-2019:D3.K1",
+            "summary": "Người làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng lao động."
+          },
+          {
+            "term": "Người sử dụng lao động",
+            "citationKey": "BLLD-45-2019:D3.K2",
+            "summary": "Doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động làm việc cho mình theo thỏa thuận."
+          },
+          {
+            "term": "Tổ chức bị xử phạt gấp 02 lần mức cá nhân và hộ kinh doanh bị xử phạt như cá nhân",
+            "citationKey": "ND-283-2026:D7.K2",
+            "summary": "Khoản 2 Điều 7 liệt kê các tổ chức chịu mức phạt bằng 02 lần cá nhân; khoản 3 Điều 7 quy định hộ kinh doanh, hộ gia đình bị xử phạt như đối với cá nhân."
+          }
+        ],
+        "exceptions": [
+          {
+            "citationKey": "BLLD-45-2019:D20.K1.a",
+            "condition": "Hợp đồng lao động không xác định thời hạn (hai bên không xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng) không áp dụng trần 36 tháng."
+          },
+          {
+            "citationKey": "BLLD-45-2019:D151.K2",
+            "condition": "Đối với người lao động nước ngoài làm việc tại Việt Nam, thời hạn của hợp đồng lao động còn không được vượt quá thời hạn của Giấy phép lao động (kiểm tra chuyên biệt tại quy tắc NN-01)."
+          }
+        ]
+      },
+      "dim3_conductPenaltyMap": {
+        "conductDescription": "Giao kết hợp đồng lao động xác định thời hạn có khoảng thời gian từ thời điểm hợp đồng có hiệu lực đến thời điểm chấm dứt hiệu lực vượt quá 36 tháng tính theo lịch tháng (không chia tổng số ngày cho 30), dẫn đến giao kết không đúng loại hợp đồng lao động theo khoản 1 Điều 20 Bộ luật Lao động.",
+        "penaltyTiming": "khi_giao_ket",
+        "penaltyCitation": "ND-283-2026:D15.K1",
+        "penaltyBehaviorExact": "giao kết không đúng loại hợp đồng lao động với người lao động",
+        "invalidityRiskNote": "Điều khoản xác định thời hạn vượt quá 36 tháng có nguy cơ bị Tòa án nhân dân tuyên bố vô hiệu từng phần theo khoản 2 Điều 49 và Điều 50 Bộ luật Lao động số 45/2019/QH14, xử lý theo khoản 1 Điều 51 và buộc giao kết đúng loại hợp đồng theo điểm c khoản 3 Điều 15 Nghị định số 283/2026/NĐ-CP."
+      },
+      "dim4_penaltyStatus": {
+        "penaltyStatus": "verified",
+        "amountSubject": "individual",
+        "hasHeadcountBands": true,
+        "penaltyIndividualVnd": [
+          2000000,
+          25000000
+        ],
+        "penaltyOrgVnd": [
+          4000000,
+          50000000
+        ],
+        "headcountBands": [
+          {
+            "band": "Từ 01 người đến 10 người lao động (điểm a khoản 1 Điều 15)",
+            "individualVnd": [
+              2000000,
+              5000000
+            ],
+            "orgVnd": [
+              4000000,
+              10000000
+            ]
+          },
+          {
+            "band": "Từ 11 người đến 50 người lao động (điểm b khoản 1 Điều 15)",
+            "individualVnd": [
+              5000000,
+              10000000
+            ],
+            "orgVnd": [
+              10000000,
+              20000000
+            ]
+          },
+          {
+            "band": "Từ 51 người đến 100 người lao động (điểm c khoản 1 Điều 15)",
+            "individualVnd": [
+              10000000,
+              15000000
+            ],
+            "orgVnd": [
+              20000000,
+              30000000
+            ]
+          },
+          {
+            "band": "Từ 101 người đến 300 người lao động (điểm d khoản 1 Điều 15)",
+            "individualVnd": [
+              15000000,
+              20000000
+            ],
+            "orgVnd": [
+              30000000,
+              40000000
+            ]
+          },
+          {
+            "band": "Từ 301 người lao động trở lên (điểm đ khoản 1 Điều 15)",
+            "individualVnd": [
+              20000000,
+              25000000
+            ],
+            "orgVnd": [
+              40000000,
+              50000000
+            ]
+          }
+        ],
+        "remedialMeasures": [
+          "Buộc người sử dụng lao động giao kết đúng loại hợp đồng với người lao động đối với hành vi giao kết không đúng loại hợp đồng lao động với người lao động (điểm c khoản 3 Điều 15 Nghị định số 283/2026/NĐ-CP)."
+        ],
+        "statusNote": "Khung tiền phạt tại khoản 1 Điều 15 Nghị định số 283/2026/NĐ-CP là mức phạt đối với cá nhân (bao gồm hộ kinh doanh, hộ gia đình theo khoản 3 Điều 7); đối với tổ chức theo khoản 1, khoản 2 Điều 7 thì mức phạt tiền bằng 02 lần mức phạt đối với cá nhân theo từng bậc số lượng người lao động bị vi phạm."
+      },
+      "dim5_authority": {
+        "currentAuthorities": [
+          "Chủ tịch Ủy ban nhân dân cấp xã (xã, phường, đặc khu)",
+          "Chủ tịch Ủy ban nhân dân cấp tỉnh (tỉnh, thành phố)",
+          "Giám đốc Sở Nội vụ",
+          "Cục trưởng Cục Tiền lương và Bảo hiểm xã hội",
+          "Trưởng đoàn kiểm tra do Cục trưởng Cục Tiền lương và Bảo hiểm xã hội thành lập",
+          "Trưởng đoàn kiểm tra do Bộ trưởng Bộ Nội vụ thành lập",
+          "Người có thẩm quyền xử phạt của Cảnh sát biển (trong phạm vi, lĩnh vực, vùng biển được giao quản lý)"
+        ],
+        "authorityCitations": [
+          "ND-283-2026:D55.K1",
+          "ND-283-2026:D55.K2",
+          "ND-283-2026:D59",
+          "ND-283-2026:D61.K1",
+          "ND-283-2026:D61.K2",
+          "ND-283-2026:D61.K3",
+          "ND-283-2026:D61.K4",
+          "ND-283-2026:D63.K1",
+          "ND-283-2026:D63.K2",
+          "ND-283-2026:D63.K6",
+          "ND-283-2026:D63.K8",
+          "ND-283-2026:D63.K11",
+          "ND-283-2026:D63.K12",
+          "ND-283-2026:D63.K13"
+        ]
+      },
+      "dim6_temporal": {
+        "conductValidFrom": "2021-01-01",
+        "penaltyValidFrom": "2026-09-10",
+        "validTo": null,
+        "transitionalRule": "Theo khoản 1 Điều 67 Nghị định số 283/2026/NĐ-CP, nếu hành vi giao kết không đúng loại hợp đồng đã xảy ra và kết thúc trước ngày 10/09/2026 thì áp dụng nghị định xử phạt có hiệu lực tại thời điểm thực hiện hành vi (Nghị định số 12/2022/NĐ-CP) và xét thời hiệu xử phạt theo Luật Xử lý vi phạm hành chính.",
+        "watchList": [
+          "WL-HDLD-01"
+        ]
+      },
+      "dim7_technicalBoundary": {
+        "observableEvidence": "Điều khoản về loại hợp đồng và thời hạn hợp đồng ghi rõ số tháng/năm vượt quá 36 tháng hoặc cặp mốc ngày bắt đầu có hiệu lực và ngày kết thúc có khoảng cách lịch vượt quá 36 tháng.",
+        "requiredProfileInputs": [
+          "documentType",
+          "employerType",
+          "affectedHeadcount"
+        ],
+        "nonObservableFactors": [
+          "Số lượng người lao động cùng bị giao kết sai loại hợp đồng trong cùng đợt kiểm tra để xác định bậc phạt từ điểm a đến điểm đ khoản 1 Điều 15 Nghị định số 283/2026/NĐ-CP",
+          "Thực tế người lao động tiếp tục làm việc quá 30 ngày sau khi hợp đồng cũ hết hạn làm chuyển hóa loại hợp đồng theo điểm b khoản 2 Điều 20 Bộ luật Lao động"
+        ],
+        "requiresUserNumberConfirmation": true
+      },
+      "dim8_territorial": {
+        "appliesToForeignWorkers": true,
+        "territorialNote": "Áp dụng trên toàn lãnh thổ Việt Nam cho cả người lao động Việt Nam và người lao động nước ngoài làm việc tại Việt Nam theo khoản 3 Điều 2 và khoản 3 Điều 151 Bộ luật Lao động; riêng người lao động nước ngoài còn bị giới hạn trần theo thời hạn Giấy phép lao động tại khoản 2 Điều 151 Bộ luật Lao động (quy tắc NN-01)."
+      },
+      "dim9_dualDateEvaluation": {
+        "hasUpcomingThresholdChange": false,
+        "thresholdMilestones": [],
+        "evaluationStrategy": "Ngưỡng tối đa 36 tháng của hợp đồng lao động xác định thời hạn không thay đổi từ ngày 01/01/2021 qua mốc năm 2026 và năm 2027. Công cụ tính thời hạn theo lịch tháng kể từ ngày hợp đồng có hiệu lực (không chia tổng số ngày cho 30) đồng nhất tại cả effectiveDate và reviewDate."
+      },
+      "dim10_conductTiming": {
+        "conductTiming": "completed",
+        "retroactivityNote": "Hành vi giao kết không đúng loại hợp đồng lao động hoàn thành tại thời điểm giao kết/có hiệu lực hợp đồng; đối với hợp đồng giao kết trước ngày 10/09/2026, căn cứ khoản 1 Điều 67 Nghị định số 283/2026/NĐ-CP, không áp hồi tố khung phạt của Nghị định số 283/2026/NĐ-CP mà chỉ cảnh báo rủi ro vô hiệu từng phần và biện pháp khắc phục giao kết lại đúng loại hợp đồng."
+      },
+      "counterExamples": [
+        {
+          "caseId": "FORM-01-CE01",
+          "scenario": "Hợp đồng lao động xác định thời hạn có hiệu lực từ ngày 01/01/2024 đến hết ngày 31/12/2026 (đi qua năm nhuận 2024 nên tổng cộng 1.096 ngày; nếu chia cho 30 ngày sẽ ra 36,53 tháng).",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Tính theo lịch tháng từ ngày 01/01/2024 đến hết ngày 31/12/2026 là tròn 36 tháng, hoàn toàn phù hợp với giới hạn không quá 36 tháng tại điểm b khoản 1 Điều 20 Bộ luật Lao động."
+        },
+        {
+          "caseId": "FORM-01-CE02",
+          "scenario": "Hợp đồng lao động xác định thời hạn ký ngày 15/12/2026 nhưng ghi rõ thời hạn hợp đồng là 36 tháng kể từ ngày có hiệu lực 01/01/2027 đến hết ngày 31/12/2029.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Điểm b khoản 1 Điều 20 Bộ luật Lao động tính trần 36 tháng kể từ thời điểm có hiệu lực của hợp đồng (01/01/2027), không tính cộng dồn khoảng thời gian chờ trước ngày có hiệu lực."
+        },
+        {
+          "caseId": "FORM-01-CE03",
+          "scenario": "Hợp đồng lao động không xác định thời hạn có kèm điều khoản thỏa thuận bảo vệ bí mật kinh doanh trong 60 tháng hoặc cam kết làm việc 48 tháng theo hợp đồng đào tạo nghề.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Loại hợp đồng lao động là hợp đồng không xác định thời hạn theo điểm a khoản 1 Điều 20 Bộ luật Lao động; con số 48 hoặc 60 tháng là thời hạn của nghĩa vụ bảo mật/đào tạo nghề, không phải thời hạn hợp đồng lao động."
+        },
+        {
+          "caseId": "FORM-01-CE04",
+          "scenario": "Bản mẫu hợp đồng lao động xác định thời hạn để trống trường thời hạn dạng PLACEHOLDER_BLANK ('Thời hạn hợp đồng: ... tháng, từ ngày .../.../... đến ngày .../.../...').",
+          "expectedOutcome": "downgrade_to_gray",
+          "legalReason": "Chưa có dữ liệu số tháng hoặc mốc ngày thực tế để kết luận vượt 36 tháng; công cụ phải hạ xuống mức Xám nhắc người dùng điền đầy đủ trước khi ký."
+        }
+      ]
+    },
+    {
+      "ruleId": "FORM-03A",
+      "title": "Hợp đồng lao động thiếu một hoặc nhiều nội dung chủ yếu bắt buộc",
+      "group": "B",
+      "tier": "T2",
+      "maxInitialLevel": "YELLOW",
+      "reviewLog": [
+        {
+          "role": "author",
+          "agent": "Antigravity",
+          "date": "2026-12-18",
+          "outcome": "drafted",
+          "criticalFindingsRemaining": 0,
+          "disagreementsResolved": [],
+          "notes": "Soạn Phiếu quy phạm 10 chiều (T2) từ bản .docx gốc trong kho Drive 16_Lao động và việc làm; chờ đối khớp bảng đọc luật mù độc lập của Claude."
+        }
+      ],
+      "dim1_validity": {
+        "primaryCitations": [
+          "BLLD-45-2019:D21.K1",
+          "BLLD-45-2019:D21.K3",
+          "BLLD-45-2019:D21.K4",
+          "TT-10-2020:D3",
+          "TT-10-2020:D5.K1",
+          "ND-145-2020:D5",
+          "ND-145-2020:D6",
+          "ND-283-2026:D15.K1",
+          "ND-283-2026:D7.K1"
+        ],
+        "verbatimQuotes": [
+          {
+            "citationKey": "BLLD-45-2019:D21.K1",
+            "sourceFile": "01-BỘ LUẬT_45-2019-QH14_2019-11-20_Lao động_333670.docx",
+            "quote": "1. Hợp đồng lao động phải có những nội dung chủ yếu sau đây:\na) Tên, địa chỉ của người sử dụng lao động và họ tên, chức danh của người giao kết hợp đồng lao động bên phía người sử dụng lao động;\nb) Họ tên, ngày tháng năm sinh, giới tính, nơi cư trú, số thẻ Căn cước công dân, Chứng minh nhân dân hoặc hộ chiếu của người giao kết hợp đồng lao động bên phía người lao động;\nc) Công việc và địa điểm làm việc;\nd) Thời hạn của hợp đồng lao động;\nđ) Mức lương theo công việc hoặc chức danh, hình thức trả lương, thời hạn trả lương, phụ cấp lương và các khoản bổ sung khác;\ne) Chế độ nâng bậc, nâng lương;\ng) Thời giờ làm việc, thời giờ nghỉ ngơi;\nh) Trang bị bảo hộ lao động cho người lao động;\ni) Bảo hiểm xã hội, bảo hiểm y tế và bảo hiểm thất nghiệp;\nk) Đào tạo, bồi dưỡng, nâng cao trình độ, kỹ năng nghề."
+          },
+          {
+            "citationKey": "BLLD-45-2019:D21.K3",
+            "sourceFile": "01-BỘ LUẬT_45-2019-QH14_2019-11-20_Lao động_333670.docx",
+            "quote": "3. Đối với người lao động làm việc trong lĩnh vực nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp thì tùy theo loại công việc mà hai bên có thể giảm một số nội dung chủ yếu của hợp đồng lao động và thỏa thuận bổ sung nội dung về phương thức giải quyết trong trường hợp thực hiện hợp đồng chịu ảnh hưởng của thiên tai, hỏa hoạn, thời tiết."
+          },
+          {
+            "citationKey": "TT-10-2020:D5.K1",
+            "sourceFile": "03-TT_10-2020-TT-BLĐTBXH_2020-11-12_Hướng dẫn Bộ luật Lao động về nội dung hợp đồng lao động_454406.docx",
+            "quote": "Đối với những công việc có tính chất giản đơn, thực hiện trong thời gian ngắn hạn hoặc theo mùa vụ thì hai bên có thể giảm nội dung thỏa thuận về nâng bậc quy định tại điểm e khoản 1 Điều 21 và đào tạo, bồi dưỡng, nâng cao trình độ, kỹ năng nghề quy định tại điểm k khoản 1 Điều 21 của Bộ luật Lao động."
+          },
+          {
+            "citationKey": "TT-10-2020:D3",
+            "sourceFile": "03-TT_10-2020-TT-BLĐTBXH_2020-11-12_Hướng dẫn Bộ luật Lao động về nội dung hợp đồng lao động_454406.docx",
+            "quote": "6. Chế độ nâng bậc, nâng lương: theo thỏa thuận của hai bên về điều kiện, thời gian, mức lương sau khi nâng bậc, nâng lương hoặc thực hiện theo thỏa ước lao động tập thể, quy định của người sử dụng lao động.\n7. Thời giờ làm việc, thời giờ nghỉ ngơi: theo thỏa thuận của hai bên hoặc thỏa thuận thực hiện theo nội quy lao động, quy định của người sử dụng lao động, thỏa ước lao động tập thể và quy định của pháp luật.\n8. Trang bị bảo hộ lao động cho người lao động: những loại phương tiện bảo vệ cá nhân trong lao động theo thỏa thuận của hai bên hoặc theo thỏa ước lao động tập thể hoặc theo quy định của người sử dụng lao động và quy định của pháp luật về an toàn, vệ sinh lao động.\n9. Bảo hiểm xã hội, bảo hiểm y tế và bảo hiểm thất nghiệp: theo quy định của pháp luật về lao động, bảo hiểm xã hội, bảo hiểm y tế và bảo hiểm thất nghiệp."
+          },
+          {
+            "citationKey": "ND-145-2020:D6",
+            "sourceFile": "02-NĐ_145-2020-NĐ-CP_2020-12-14_Hướng dẫn Bộ luật Lao động về điều kiện và quan hệ lao động_459400.docx",
+            "quote": "Nội dung hợp đồng lao động đối với người lao động được thuê làm giám đốc trong doanh nghiệp do Nhà nước nắm giữ từ 50% vốn điều lệ hoặc tổng số cổ phần có quyền biểu quyết trở xuống thực hiện theo quy định tại khoản 1 Điều 21 của Bộ luật Lao động."
+          },
+          {
+            "citationKey": "ND-283-2026:D15.K1",
+            "sourceFile": "02-NĐ_283-2026-NĐ-CP_2026-07-15_Xử phạt VPHC về lao động, BHXH, người lao động làm việc ở nước ngoài_642116.docx",
+            "quote": "giao kết hợp đồng lao động không đầy đủ các nội dung chủ yếu của hợp đồng lao động theo quy định của pháp luật"
+          }
+        ],
+        "amendedBy": [
+          "LUAT-52-2026:D1.K16.a"
+        ],
+        "hierarchyConflictNote": "Khoản 1, 2, 3, 4 Điều 21 Bộ luật Lao động số 45/2019/QH14 không bị sửa đổi nội dung; riêng khoản 5 Điều 21 được điểm a khoản 16 Điều 1 Luật số 52/2026/QH16 cập nhật tên cơ quan hướng dẫn thành Bộ Nội vụ từ ngày 01/03/2027. Thông tư số 10/2020/TT-BLĐTBXH và Điều 5, Điều 6 Nghị định số 145/2020/NĐ-CP đang còn hiệu lực thi hành, quy định chi tiết cách ghi 10 nội dung chủ yếu thống nhất với Điều 21 Bộ luật Lao động và chế tài tại khoản 1 Điều 15 Nghị định số 283/2026/NĐ-CP."
+      },
+      "dim2_subject": {
+        "coveredSubjects": [
+          "Người sử dụng lao động và người lao động giao kết hợp đồng lao động bằng văn bản hoặc hợp đồng lao động điện tử theo khoản 1 Điều 14 Bộ luật Lao động"
+        ],
+        "definitionRef": [
+          {
+            "term": "Hợp đồng lao động",
+            "citationKey": "BLLD-45-2019:D13.K1",
+            "summary": "Sự thỏa thuận giữa người lao động và người sử dụng lao động về việc làm có trả công, tiền lương, điều kiện lao động, quyền và nghĩa vụ của mỗi bên trong quan hệ lao động."
+          },
+          {
+            "term": "Hình thức hợp đồng lao động bằng văn bản",
+            "citationKey": "BLLD-45-2019:D14.K1",
+            "summary": "Hợp đồng lao động phải được giao kết bằng văn bản (hoặc thông điệp dữ liệu điện tử có giá trị như văn bản), trừ hợp đồng dưới 01 tháng không thuộc diện bắt buộc bằng văn bản tại khoản 2 Điều 14."
+          },
+          {
+            "term": "Người sử dụng lao động",
+            "citationKey": "BLLD-45-2019:D3.K2",
+            "summary": "Doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động làm việc cho mình theo thỏa thuận."
+          }
+        ],
+        "exceptions": [
+          {
+            "citationKey": "TT-10-2020:D5.K1",
+            "condition": "Lao động trong lĩnh vực nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp làm công việc có tính chất giản đơn, thực hiện trong thời gian ngắn hạn hoặc theo mùa vụ được giảm nội dung về nâng bậc (điểm e) và đào tạo, bồi dưỡng, nâng cao trình độ, kỹ năng nghề (điểm k khoản 1 Điều 21 Bộ luật Lao động)."
+          },
+          {
+            "citationKey": "ND-145-2020:D5",
+            "condition": "Hợp đồng lao động đối với người được thuê làm giám đốc trong doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ hoặc trên 50% vốn điều lệ/tổng số cổ phần có quyền biểu quyết áp dụng 12 nội dung chủ yếu riêng theo Điều 5 Nghị định số 145/2020/NĐ-CP."
+          },
+          {
+            "citationKey": "BLLD-45-2019:D24.K2",
+            "condition": "Hợp đồng thử việc độc lập chỉ bắt buộc có thời gian thử việc và 06 nhóm nội dung tại các điểm a, b, c, đ, g, h khoản 1 Điều 21 Bộ luật Lao động (phân tuyến sang quy tắc FORM-03B)."
+          },
+          {
+            "citationKey": "TT-10-2020:D3.K4",
+            "condition": "Hợp đồng lao động không xác định thời hạn chỉ ghi thời điểm bắt đầu thực hiện hợp đồng lao động, không bắt buộc có thời điểm kết thúc thực hiện hợp đồng."
+          }
+        ]
+      },
+      "dim3_conductPenaltyMap": {
+        "conductDescription": "Giao kết hợp đồng lao động thiếu một hoặc nhiều trong 10 nội dung chủ yếu quy định tại khoản 1 Điều 21 Bộ luật Lao động và Điều 3 Thông tư số 10/2020/TT-BLĐTBXH (ngoài các trường hợp ngoại lệ được giảm hoặc dẫn chiếu hợp lệ).",
+        "penaltyTiming": "khi_giao_ket",
+        "penaltyCitation": "ND-283-2026:D15.K1",
+        "penaltyBehaviorExact": "giao kết hợp đồng lao động không đầy đủ các nội dung chủ yếu của hợp đồng lao động theo quy định của pháp luật",
+        "invalidityRiskNote": "Việc bỏ sót nội dung chủ yếu không làm hợp đồng vô hiệu toàn bộ nhưng làm phát sinh rủi ro tranh chấp về điều kiện lao động; nếu thiếu thỏa thuận thì quyền lợi của người lao động được giải quyết theo thỏa ước lao động tập thể hoặc quy định của pháp luật lao động tương ứng."
+      },
+      "dim4_penaltyStatus": {
+        "penaltyStatus": "verified",
+        "amountSubject": "individual",
+        "hasHeadcountBands": true,
+        "penaltyIndividualVnd": [
+          2000000,
+          25000000
+        ],
+        "penaltyOrgVnd": [
+          4000000,
+          50000000
+        ],
+        "headcountBands": [
+          {
+            "band": "Từ 01 người đến 10 người lao động (điểm a khoản 1 Điều 15)",
+            "individualVnd": [
+              2000000,
+              5000000
+            ],
+            "orgVnd": [
+              4000000,
+              10000000
+            ]
+          },
+          {
+            "band": "Từ 11 người đến 50 người lao động (điểm b khoản 1 Điều 15)",
+            "individualVnd": [
+              5000000,
+              10000000
+            ],
+            "orgVnd": [
+              10000000,
+              20000000
+            ]
+          },
+          {
+            "band": "Từ 51 người đến 100 người lao động (điểm c khoản 1 Điều 15)",
+            "individualVnd": [
+              10000000,
+              15000000
+            ],
+            "orgVnd": [
+              20000000,
+              30000000
+            ]
+          },
+          {
+            "band": "Từ 101 người đến 300 người lao động (điểm d khoản 1 Điều 15)",
+            "individualVnd": [
+              15000000,
+              20000000
+            ],
+            "orgVnd": [
+              30000000,
+              40000000
+            ]
+          },
+          {
+            "band": "Từ 301 người lao động trở lên (điểm đ khoản 1 Điều 15)",
+            "individualVnd": [
+              20000000,
+              25000000
+            ],
+            "orgVnd": [
+              40000000,
+              50000000
+            ]
+          }
+        ],
+        "remedialMeasures": [],
+        "statusNote": "Mức phạt tại khoản 1 Điều 15 Nghị định số 283/2026/NĐ-CP tính cho cá nhân (hộ kinh doanh, hộ gia đình áp mức cá nhân theo khoản 3 Điều 7); tổ chức nhân 02 lần theo khoản 1, khoản 2 Điều 7. Đã đối chiếu toàn văn khoản 3 Điều 15 Nghị định số 283/2026/NĐ-CP: không có biện pháp khắc phục hậu quả hành chính riêng cho hành vi giao kết hợp đồng lao động thiếu nội dung chủ yếu."
+      },
+      "dim5_authority": {
+        "currentAuthorities": [
+          "Chủ tịch Ủy ban nhân dân cấp xã (xã, phường, đặc khu)",
+          "Chủ tịch Ủy ban nhân dân cấp tỉnh (tỉnh, thành phố)",
+          "Giám đốc Sở Nội vụ",
+          "Cục trưởng Cục Tiền lương và Bảo hiểm xã hội",
+          "Trưởng đoàn kiểm tra do Cục trưởng Cục Tiền lương và Bảo hiểm xã hội thành lập",
+          "Trưởng đoàn kiểm tra do Bộ trưởng Bộ Nội vụ thành lập",
+          "Người có thẩm quyền xử phạt của Cảnh sát biển (trong phạm vi, lĩnh vực, vùng biển được giao quản lý)"
+        ],
+        "authorityCitations": [
+          "ND-283-2026:D55.K1",
+          "ND-283-2026:D55.K2",
+          "ND-283-2026:D59",
+          "ND-283-2026:D61.K1",
+          "ND-283-2026:D61.K2",
+          "ND-283-2026:D61.K3",
+          "ND-283-2026:D61.K4",
+          "ND-283-2026:D63.K1",
+          "ND-283-2026:D63.K2",
+          "ND-283-2026:D63.K6",
+          "ND-283-2026:D63.K8",
+          "ND-283-2026:D63.K11",
+          "ND-283-2026:D63.K12",
+          "ND-283-2026:D63.K13"
+        ]
+      },
+      "dim6_temporal": {
+        "conductValidFrom": "2021-01-01",
+        "penaltyValidFrom": "2026-09-10",
+        "validTo": null,
+        "transitionalRule": "Theo khoản 1 Điều 67 Nghị định số 283/2026/NĐ-CP, hành vi giao kết hợp đồng thiếu nội dung chủ yếu đã hoàn tất trước ngày 10/09/2026 không áp hồi tố khung phạt của Nghị định số 283/2026/NĐ-CP mà đối chiếu văn bản xử phạt tại thời điểm giao kết và thời hiệu xử phạt.",
+        "watchList": [
+          "WL-HDLD-01",
+          "WL-HDLD-02"
+        ]
+      },
+      "dim7_technicalBoundary": {
+        "observableEvidence": "Sự vắng mặt hoàn toàn của một hoặc nhiều mục trong 10 nội dung chủ yếu tại văn bản hợp đồng lao động (sau khi đã tính đến các điều khoản dẫn chiếu sang nội quy lao động, thỏa ước lao động tập thể hoặc quy định của pháp luật).",
+        "requiredProfileInputs": [
+          "documentType",
+          "employerType",
+          "employeeStatus",
+          "affectedHeadcount"
+        ],
+        "nonObservableFactors": [
+          "Lĩnh vực hoạt động thực tế nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp với công việc giản đơn ngắn hạn/mùa vụ theo khoản 3 Điều 21 Bộ luật Lao động",
+          "Nội dung chi tiết của Nội quy lao động, Thỏa ước lao động tập thể hoặc quy chế lương thưởng được hợp đồng dẫn chiếu tới",
+          "Tỷ lệ vốn điều lệ Nhà nước nắm giữ trên 50% đối với hợp đồng thuê giám đốc doanh nghiệp có vốn nhà nước"
+        ],
+        "requiresUserNumberConfirmation": false
+      },
+      "dim8_territorial": {
+        "appliesToForeignWorkers": true,
+        "territorialNote": "Áp dụng đối với mọi hợp đồng lao động giao kết theo pháp luật Việt Nam; riêng người lao động là người nước ngoài thì mục thông tin người lao động còn phải ghi số Giấy phép lao động hoặc văn bản xác nhận không thuộc diện cấp Giấy phép lao động theo điểm b khoản 2 Điều 3 Thông tư số 10/2020/TT-BLĐTBXH."
+      },
+      "dim9_dualDateEvaluation": {
+        "hasUpcomingThresholdChange": false,
+        "thresholdMilestones": [
+          {
+            "effectiveFrom": "2027-03-01",
+            "summary": "Điểm a khoản 16 Điều 1 Luật số 52/2026/QH16 thay tên cơ quan hướng dẫn tại khoản 5 Điều 21 Bộ luật Lao động thành Bộ Nội vụ; danh mục 10 nội dung chủ yếu tại khoản 1 Điều 21 giữ nguyên."
+          }
+        ],
+        "evaluationStrategy": "Kiểm tra đủ 10 nhóm nội dung chủ yếu theo khoản 1 Điều 21 Bộ luật Lao động và Điều 3 Thông tư số 10/2020/TT-BLĐTBXH đồng nhất tại cả effectiveDate và reviewDate; chỉ chạy khi documentType là Hợp đồng lao động (hoặc Hợp đồng lao động điện tử)."
+      },
+      "dim10_conductTiming": {
+        "conductTiming": "completed",
+        "retroactivityNote": "Hành vi giao kết hợp đồng lao động không đầy đủ nội dung chủ yếu xảy ra tại thời điểm giao kết; hợp đồng ký trước ngày 10/09/2026 không áp dụng hồi tố khung phạt của Nghị định số 283/2026/NĐ-CP theo khoản 1 Điều 67 Nghị định này, nhưng các bên vẫn nên ký phụ lục bổ sung nội dung còn thiếu để phòng ngừa tranh chấp."
+      },
+      "counterExamples": [
+        {
+          "caseId": "FORM-03A-CE01",
+          "scenario": "Hợp đồng lao động không liệt kê chi tiết khung giờ ca kíp, danh mục đồ bảo hộ hay bậc nâng lương mà ghi thỏa thuận thực hiện theo Nội quy lao động, Thỏa ước lao động tập thể, quy định của người sử dụng lao động và pháp luật về BHXH, BHYT, BHTN.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Khoản 6, 7, 8 và 9 Điều 3 Thông tư số 10/2020/TT-BLĐTBXH cho phép thỏa thuận dẫn chiếu sang thỏa ước lao động tập thể, nội quy lao động, quy định của người sử dụng lao động và quy định của pháp luật đối với 04 nội dung này."
+        },
+        {
+          "caseId": "FORM-03A-CE02",
+          "scenario": "Hợp đồng lao động không xác định thời hạn chỉ ghi ngày bắt đầu làm việc (01/02/2026) và không có dòng ngày kết thúc hợp đồng.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Theo khoản 4 Điều 3 Thông tư số 10/2020/TT-BLĐTBXH, đối với hợp đồng lao động không xác định thời hạn chỉ phải ghi thời điểm bắt đầu thực hiện hợp đồng lao động."
+        },
+        {
+          "caseId": "FORM-03A-CE03",
+          "scenario": "Hợp đồng lao động làm công việc thu hoạch muối hoặc sơ chế nông sản giản đơn ngắn hạn theo mùa vụ trong lĩnh vực nông, lâm, ngư, diêm nghiệp không có mục chế độ nâng bậc và mục đào tạo, bồi dưỡng nghề.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Khoản 3 Điều 21 Bộ luật Lao động và khoản 1 Điều 5 Thông tư số 10/2020/TT-BLĐTBXH cho phép hai bên giảm nội dung tại điểm e và điểm k khoản 1 Điều 21 đối với công việc giản đơn, ngắn hạn hoặc mùa vụ trong lĩnh vực nông, lâm, ngư, diêm nghiệp."
+        },
+        {
+          "caseId": "FORM-03A-CE04",
+          "scenario": "Bản dự thảo hợp đồng lao động có đủ tiêu đề 10 điều khoản chủ yếu nhưng phần số thẻ Căn cước công dân và địa chỉ cư trú đang để dòng chấm PLACEHOLDER_BLANK ('..........').",
+          "expectedOutcome": "downgrade_to_gray",
+          "legalReason": "Đây là biểu mẫu chưa điền dữ liệu cá nhân (PLACEHOLDER_BLANK), không kết luận thiếu điều khoản cấu trúc ở mức Vàng mà hạ xuống mức Xám nhắc hoàn tất thông tin trước khi ký."
+        }
+      ]
+    },
+    {
+      "ruleId": "FORM-03B",
+      "title": "Hợp đồng thử việc thiếu nội dung chủ yếu bắt buộc theo khoản 2 Điều 24 Bộ luật Lao động",
+      "group": "B",
+      "tier": "T2",
+      "maxInitialLevel": "YELLOW",
+      "reviewLog": [
+        {
+          "role": "author",
+          "agent": "Antigravity",
+          "date": "2026-12-18",
+          "outcome": "drafted",
+          "criticalFindingsRemaining": 0,
+          "disagreementsResolved": [],
+          "notes": "Soạn Phiếu quy phạm 10 chiều (T2) từ bản .docx gốc trong kho Drive 16_Lao động và việc làm; chờ đối khớp bảng đọc luật mù độc lập của Claude."
+        }
+      ],
+      "dim1_validity": {
+        "primaryCitations": [
+          "BLLD-45-2019:D24.K1",
+          "BLLD-45-2019:D24.K2",
+          "BLLD-45-2019:D21.K1",
+          "TT-10-2020:D3"
+        ],
+        "verbatimQuotes": [
+          {
+            "citationKey": "BLLD-45-2019:D24.K1",
+            "sourceFile": "01-BỘ LUẬT_45-2019-QH14_2019-11-20_Lao động_333670.docx",
+            "quote": "1. Người sử dụng lao động và người lao động có thể thỏa thuận nội dung thử việc ghi trong hợp đồng lao động hoặc thỏa thuận về thử việc bằng việc giao kết hợp đồng thử việc."
+          },
+          {
+            "citationKey": "BLLD-45-2019:D24.K2",
+            "sourceFile": "01-BỘ LUẬT_45-2019-QH14_2019-11-20_Lao động_333670.docx",
+            "quote": "2. Nội dung chủ yếu của hợp đồng thử việc gồm thời gian thử việc và nội dung quy định tại các điểm a, b, c, đ, g và h khoản 1 Điều 21 của Bộ luật này."
+          },
+          {
+            "citationKey": "BLLD-45-2019:D50",
+            "sourceFile": "01-BỘ LUẬT_45-2019-QH14_2019-11-20_Lao động_333670.docx",
+            "quote": "Tòa án nhân dân có quyền tuyên bố hợp đồng lao động vô hiệu."
+          }
+        ],
+        "amendedBy": [],
+        "hierarchyConflictNote": "Khoản 1, khoản 2 Điều 24 và khoản 1 Điều 21 Bộ luật Lao động số 45/2019/QH14 đang có hiệu lực nguyên vẹn. Đã đối chiếu toàn văn Điều 15 và Điều 16 Nghị định số 283/2026/NĐ-CP: pháp luật xử phạt vi phạm hành chính hiện hành không quy định khung phạt tiền trực tiếp đối với hành vi giao kết hợp đồng thử việc thiếu nội dung chủ yếu (khác với hợp đồng lao động tại khoản 1 Điều 15)."
+      },
+      "dim2_subject": {
+        "coveredSubjects": [
+          "Người sử dụng lao động và người lao động giao kết hợp đồng thử việc độc lập theo khoản 1, khoản 2 Điều 24 Bộ luật Lao động"
+        ],
+        "definitionRef": [
+          {
+            "term": "Thỏa thuận thử việc và hợp đồng thử việc",
+            "citationKey": "BLLD-45-2019:D24.K1",
+            "summary": "Hai bên có thể thỏa thuận nội dung thử việc ghi trong hợp đồng lao động hoặc giao kết hợp đồng thử việc riêng."
+          },
+          {
+            "term": "Nội dung chủ yếu của hợp đồng thử việc",
+            "citationKey": "BLLD-45-2019:D24.K2",
+            "summary": "Gồm thời gian thử việc và 06 nhóm nội dung tại các điểm a (thông tin NSDLĐ), b (thông tin NLĐ), c (công việc và địa điểm), đ (tiền lương, hình thức, thời hạn trả lương, phụ cấp), g (thời giờ làm việc, nghỉ ngơi), h (trang bị bảo hộ lao động) khoản 1 Điều 21 Bộ luật Lao động."
+          },
+          {
+            "term": "Người lao động",
+            "citationKey": "BLLD-45-2019:D3.K1",
+            "summary": "Người làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng lao động."
+          }
+        ],
+        "exceptions": [
+          {
+            "citationKey": "BLLD-45-2019:D24.K2",
+            "condition": "Hợp đồng thử việc không bắt buộc phải có 04 nội dung tại các điểm d (thời hạn HĐLĐ), e (chế độ nâng bậc, nâng lương), i (BHXH, BHYT, BHTN) và k (đào tạo, bồi dưỡng nghề) khoản 1 Điều 21 Bộ luật Lao động."
+          },
+          {
+            "citationKey": "BLLD-45-2019:D24.K1",
+            "condition": "Trường hợp nội dung thử việc được ghi trực tiếp trong hợp đồng lao động chính thức (documentType = Hợp đồng lao động) thì áp dụng quy tắc FORM-03A, không kích hoạt FORM-03B."
+          }
+        ]
+      },
+      "dim3_conductPenaltyMap": {
+        "conductDescription": "Giao kết hợp đồng thử việc thiếu thời gian thử việc hoặc thiếu một hay nhiều trong 06 nội dung chủ yếu dẫn chiếu tới các điểm a, b, c, đ, g, h khoản 1 Điều 21 Bộ luật Lao động.",
+        "penaltyTiming": "khong_ap_dung",
+        "penaltyCitation": null,
+        "penaltyBehaviorExact": "Đã rà soát toàn văn Điều 15 và Điều 16 Nghị định số 283/2026/NĐ-CP: khoản 1 Điều 15 chỉ xử phạt hành vi giao kết hợp đồng lao động không đầy đủ nội dung chủ yếu; Điều 16 xử phạt các hành vi vi phạm về thử việc nhưng không có quy định xử phạt đối với hợp đồng thử việc thiếu nội dung chủ yếu.",
+        "invalidityRiskNote": "Nghĩa vụ pháp lý tại khoản 2 Điều 24 Bộ luật Lao động chưa có khung xử phạt hành chính trực tiếp; rủi ro chính là phát sinh tranh chấp về điều kiện thử việc, mức lương thử việc hoặc thời gian thử việc khi một bên chấm dứt thử việc theo khoản 2 Điều 27 Bộ luật Lao động."
+      },
+      "dim4_penaltyStatus": {
+        "penaltyStatus": "no-provision-found",
+        "amountSubject": "none",
+        "hasHeadcountBands": false,
+        "penaltyIndividualVnd": null,
+        "penaltyOrgVnd": null,
+        "headcountBands": [],
+        "remedialMeasures": [],
+        "statusNote": "Trạng thái no-provision-found: đã nạp và đọc trọn vẹn Điều 15, Điều 16 Nghị định số 283/2026/NĐ-CP, xác nhận không có điều khoản xử phạt hành chính trực tiếp cho hành vi giao kết hợp đồng thử việc thiếu nội dung chủ yếu. Tuyệt đối không suy diễn áp dụng tương tự khoản 1 Điều 15 (vốn chỉ quy định cho hợp đồng lao động) theo nguyên tắc pháp định trong xử phạt vi phạm hành chính."
+      },
+      "dim5_authority": {
+        "currentAuthorities": [
+          "Tòa án nhân dân (giải quyết tranh chấp và tuyên bố giao dịch/thỏa thuận vô hiệu)",
+          "Bộ Nội vụ, Ủy ban nhân dân các cấp và Sở Nội vụ (quản lý nhà nước, kiểm tra, hướng dẫn việc chấp hành pháp luật về lao động)"
+        ],
+        "authorityCitations": [
+          "BLLD-45-2019:D50",
+          "BLLD-45-2019:D213.K4",
+          "ND-129-2025:D80.K1",
+          "LUAT-52-2026:D1.K15",
+          "LUAT-52-2026:D1.K16.a"
+        ]
+      },
+      "dim6_temporal": {
+        "conductValidFrom": "2021-01-01",
+        "penaltyValidFrom": null,
+        "validTo": null,
+        "transitionalRule": null,
+        "watchList": [
+          "WL-HDLD-01"
+        ]
+      },
+      "dim7_technicalBoundary": {
+        "observableEvidence": "Văn bản có tiêu đề/bản chất là Hợp đồng thử việc nhưng thiếu thời gian thử việc hoặc thiếu một trong 06 mục tại điểm a, b, c, đ, g, h khoản 1 Điều 21 Bộ luật Lao động.",
+        "requiredProfileInputs": [
+          "documentType"
+        ],
+        "nonObservableFactors": [
+          "Nội quy lao động hoặc quy chế của doanh nghiệp được hợp đồng thử việc dẫn chiếu hợp lệ đối với thời giờ làm việc, thời giờ nghỉ ngơi và trang bị bảo hộ lao động"
+        ],
+        "requiresUserNumberConfirmation": false
+      },
+      "dim8_territorial": {
+        "appliesToForeignWorkers": true,
+        "territorialNote": "Áp dụng đối với mọi hợp đồng thử việc giao kết theo pháp luật lao động Việt Nam, kể cả với người lao động nước ngoài đủ điều kiện làm việc tại Việt Nam theo Điều 151 Bộ luật Lao động."
+      },
+      "dim9_dualDateEvaluation": {
+        "hasUpcomingThresholdChange": false,
+        "thresholdMilestones": [],
+        "evaluationStrategy": "Kiểm tra danh mục 07 nhóm nội dung chủ yếu của hợp đồng thử việc theo khoản 2 Điều 24 Bộ luật Lao động đồng nhất tại cả effectiveDate và reviewDate; chỉ kích hoạt khi documentType là Hợp đồng thử việc."
+      },
+      "dim10_conductTiming": {
+        "conductTiming": "completed",
+        "retroactivityNote": "Hành vi thiếu nội dung chủ yếu phát sinh tại thời điểm giao kết hợp đồng thử việc và hiện không có khung phạt hành chính trực tiếp tại Nghị định số 283/2026/NĐ-CP; thẻ phát hiện luôn hiển thị mẫu câu không có khung xử phạt trực tiếp theo Mục 5.3 Kế hoạch v1.0."
+      },
+      "counterExamples": [
+        {
+          "caseId": "FORM-03B-CE01",
+          "scenario": "Hợp đồng thử việc 60 ngày có đủ thông tin hai bên, công việc, địa điểm, thời gian thử việc, lương thử việc, thời giờ làm việc và bảo hộ lao động, nhưng không có điều khoản về BHXH/BHYT/BHTN, nâng bậc lương và đào tạo nghề.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Khoản 2 Điều 24 Bộ luật Lao động không yêu cầu hợp đồng thử việc phải có các điểm d, e, i và k khoản 1 Điều 21 (khác với hợp đồng lao động chính thức)."
+        },
+        {
+          "caseId": "FORM-03B-CE02",
+          "scenario": "Hợp đồng lao động xác định thời hạn 12 tháng có lồng ghép Điều 2 thỏa thuận thử việc 30 ngày (documentType = Hợp đồng lao động).",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Văn bản là Hợp đồng lao động có ghi nội dung thử việc theo khoản 1 Điều 24 Bộ luật Lao động nên thuộc phạm vi kiểm tra của FORM-03A, không kích hoạt FORM-03B để tránh cảnh báo trùng lặp."
+        },
+        {
+          "caseId": "FORM-03B-CE03",
+          "scenario": "Hợp đồng thử việc ghi thời giờ làm việc, thời giờ nghỉ ngơi và trang bị phương tiện bảo vệ cá nhân thực hiện theo Nội quy lao động và quy định hiện hành của Công ty.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Khoản 7 và khoản 8 Điều 3 Thông tư số 10/2020/TT-BLĐTBXH cho phép thỏa thuận thực hiện theo nội quy lao động, quy định của người sử dụng lao động và quy định của pháp luật đối với điểm g và điểm h khoản 1 Điều 21."
+        },
+        {
+          "caseId": "FORM-03B-CE04",
+          "scenario": "Biểu mẫu hợp đồng thử việc có đầy đủ các mục bắt buộc nhưng ô ngày bắt đầu thử việc và mức lương thử việc đang để trống PLACEHOLDER_BLANK ('...').",
+          "expectedOutcome": "downgrade_to_gray",
+          "legalReason": "Biểu mẫu chưa điền dữ liệu cụ thể (PLACEHOLDER_BLANK) được hạ xuống mức Xám để nhắc điền thông tin trước khi ký, không báo lỗi thiếu cấu trúc điều khoản."
+        }
+      ]
+    },
+    {
+      "ruleId": "FORM-04",
+      "title": "Phụ lục hợp đồng lao động sửa đổi thời hạn của hợp đồng lao động",
+      "group": "A/C",
+      "tier": "T2",
+      "maxInitialLevel": "YELLOW",
+      "reviewLog": [
+        {
+          "role": "author",
+          "agent": "Antigravity",
+          "date": "2026-12-18",
+          "outcome": "drafted",
+          "criticalFindingsRemaining": 0,
+          "disagreementsResolved": [],
+          "notes": "Soạn Phiếu quy phạm 10 chiều (T2) từ bản .docx gốc trong kho Drive 16_Lao động và việc làm; chờ đối khớp bảng đọc luật mù độc lập của Claude."
+        }
+      ],
+      "dim1_validity": {
+        "primaryCitations": [
+          "BLLD-45-2019:D22.K2",
+          "BLLD-45-2019:D33.K2",
+          "ND-283-2026:D18.K2",
+          "ND-283-2026:D7.K1"
+        ],
+        "verbatimQuotes": [
+          {
+            "citationKey": "BLLD-45-2019:D22.K2",
+            "sourceFile": "01-BỘ LUẬT_45-2019-QH14_2019-11-20_Lao động_333670.docx",
+            "quote": "2. Phụ lục hợp đồng lao động quy định chi tiết, sửa đổi, bổ sung một số điều, khoản của hợp đồng lao động nhưng không được sửa đổi thời hạn của hợp đồng lao động."
+          },
+          {
+            "citationKey": "BLLD-45-2019:D33.K2",
+            "sourceFile": "01-BỘ LUẬT_45-2019-QH14_2019-11-20_Lao động_333670.docx",
+            "quote": "2. Trường hợp hai bên thỏa thuận được thì việc sửa đổi, bổ sung nội dung hợp đồng lao động được tiến hành bằng việc ký kết phụ lục hợp đồng lao động hoặc giao kết hợp đồng lao động mới."
+          },
+          {
+            "citationKey": "ND-283-2026:D18.K2",
+            "sourceFile": "02-NĐ_283-2026-NĐ-CP_2026-07-15_Xử phạt VPHC về lao động, BHXH, người lao động làm việc ở nước ngoài_642116.docx",
+            "quote": "2. Phạt tiền đối với người sử dụng lao động có một trong các hành vi: Sửa đổi thời hạn của hợp đồng bằng phụ lục hợp đồng lao động;"
+          }
+        ],
+        "amendedBy": [],
+        "hierarchyConflictNote": "Khoản 2 Điều 22 Bộ luật Lao động số 45/2019/QH14 cấm sửa đổi thời hạn của hợp đồng lao động bằng phụ lục hợp đồng lao động (giữ nguyên qua các đợt sửa đổi Bộ luật Lao động đến năm 2026). Khoản 2 Điều 18 Nghị định số 283/2026/NĐ-CP quy định chế tài xử phạt hành chính trực tiếp đối với đúng hành vi này, hoàn toàn thống nhất về thứ bậc pháp lý."
+      },
+      "dim2_subject": {
+        "coveredSubjects": [
+          "Người sử dụng lao động và người lao động ký kết phụ lục hợp đồng lao động (bản giấy hoặc phụ lục hợp đồng lao động điện tử)"
+        ],
+        "definitionRef": [
+          {
+            "term": "Phụ lục hợp đồng lao động",
+            "citationKey": "BLLD-45-2019:D22.K1",
+            "summary": "Bộ phận của hợp đồng lao động và có hiệu lực như hợp đồng lao động, dùng để quy định chi tiết, sửa đổi, bổ sung một số điều, khoản của hợp đồng lao động trừ thời hạn hợp đồng."
+          },
+          {
+            "term": "Người sử dụng lao động",
+            "citationKey": "BLLD-45-2019:D3.K2",
+            "summary": "Doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động làm việc cho mình theo thỏa thuận."
+          }
+        ],
+        "exceptions": [
+          {
+            "citationKey": "BLLD-45-2019:D33.K2",
+            "condition": "Hai bên giao kết hợp đồng lao động mới (tuân thủ giới hạn số lần ký hợp đồng xác định thời hạn tại điểm c khoản 2 Điều 20 Bộ luật Lao động) thay vì ký phụ lục sửa đổi thời hạn hợp đồng cũ."
+          },
+          {
+            "citationKey": "BLLD-45-2019:D22.K2",
+            "condition": "Phụ lục hợp đồng lao động chỉ ghi thời điểm bắt đầu có hiệu lực của chính nội dung sửa đổi về lương, chức danh, địa điểm làm việc mà không kéo dài, rút ngắn hay thay đổi loại thời hạn của hợp đồng lao động chính."
+          }
+        ]
+      },
+      "dim3_conductPenaltyMap": {
+        "conductDescription": "Ký kết phụ lục hợp đồng lao động để kéo dài, gia hạn, rút ngắn thời hạn của hợp đồng lao động hoặc chuyển đổi loại hợp đồng từ không xác định thời hạn sang xác định thời hạn (hoặc ngược lại).",
+        "penaltyTiming": "khi_giao_ket",
+        "penaltyCitation": "ND-283-2026:D18.K2",
+        "penaltyBehaviorExact": "Sửa đổi thời hạn của hợp đồng bằng phụ lục hợp đồng lao động",
+        "invalidityRiskNote": "Nội dung phụ lục sửa đổi thời hạn của hợp đồng lao động trái trực tiếp với điều cấm tại khoản 2 Điều 22 Bộ luật Lao động nên có nguy cơ cao bị Tòa án nhân dân tuyên bố vô hiệu từng phần theo khoản 2 Điều 49 và Điều 50 Bộ luật Lao động."
+      },
+      "dim4_penaltyStatus": {
+        "penaltyStatus": "verified",
+        "amountSubject": "individual",
+        "hasHeadcountBands": true,
+        "penaltyIndividualVnd": [
+          1000000,
+          20000000
+        ],
+        "penaltyOrgVnd": [
+          2000000,
+          40000000
+        ],
+        "headcountBands": [
+          {
+            "band": "Từ 01 người đến 10 người lao động (điểm a khoản 2 Điều 18)",
+            "individualVnd": [
+              1000000,
+              2000000
+            ],
+            "orgVnd": [
+              2000000,
+              4000000
+            ]
+          },
+          {
+            "band": "Từ 11 người đến 50 người lao động (điểm b khoản 2 Điều 18)",
+            "individualVnd": [
+              2000000,
+              5000000
+            ],
+            "orgVnd": [
+              4000000,
+              10000000
+            ]
+          },
+          {
+            "band": "Từ 51 người đến 100 người lao động (điểm c khoản 2 Điều 18)",
+            "individualVnd": [
+              5000000,
+              10000000
+            ],
+            "orgVnd": [
+              10000000,
+              20000000
+            ]
+          },
+          {
+            "band": "Từ 101 người đến 300 người lao động (điểm d khoản 2 Điều 18)",
+            "individualVnd": [
+              10000000,
+              15000000
+            ],
+            "orgVnd": [
+              20000000,
+              30000000
+            ]
+          },
+          {
+            "band": "Từ 301 người lao động trở lên (điểm đ khoản 2 Điều 18)",
+            "individualVnd": [
+              15000000,
+              20000000
+            ],
+            "orgVnd": [
+              30000000,
+              40000000
+            ]
+          }
+        ],
+        "remedialMeasures": [],
+        "statusNote": "Mức phạt tại khoản 2 Điều 18 Nghị định số 283/2026/NĐ-CP là mức đối với cá nhân (hộ kinh doanh, hộ gia đình áp mức cá nhân theo khoản 3 Điều 7); đối với tổ chức nhân 02 lần theo khoản 1, khoản 2 Điều 7. Khoản 4 Điều 18 Nghị định số 283/2026/NĐ-CP không quy định biện pháp khắc phục hậu quả hành chính riêng đối với hành vi sửa đổi thời hạn hợp đồng bằng phụ lục."
+      },
+      "dim5_authority": {
+        "currentAuthorities": [
+          "Chủ tịch Ủy ban nhân dân cấp xã (xã, phường, đặc khu)",
+          "Chủ tịch Ủy ban nhân dân cấp tỉnh (tỉnh, thành phố)",
+          "Giám đốc Sở Nội vụ",
+          "Cục trưởng Cục Tiền lương và Bảo hiểm xã hội",
+          "Trưởng đoàn kiểm tra do Cục trưởng Cục Tiền lương và Bảo hiểm xã hội thành lập",
+          "Trưởng đoàn kiểm tra do Bộ trưởng Bộ Nội vụ thành lập",
+          "Người có thẩm quyền xử phạt của Cảnh sát biển (trong phạm vi, lĩnh vực, vùng biển được giao quản lý)",
+          "Cục trưởng Cục Việc làm",
+          "Trưởng đoàn kiểm tra do Cục trưởng Cục Việc làm thành lập"
+        ],
+        "authorityCitations": [
+          "ND-283-2026:D55.K1",
+          "ND-283-2026:D55.K2",
+          "ND-283-2026:D59",
+          "ND-283-2026:D61.K1",
+          "ND-283-2026:D61.K2",
+          "ND-283-2026:D61.K3",
+          "ND-283-2026:D61.K4",
+          "ND-283-2026:D63.K1",
+          "ND-283-2026:D63.K2",
+          "ND-283-2026:D63.K6",
+          "ND-283-2026:D63.K8",
+          "ND-283-2026:D63.K11",
+          "ND-283-2026:D63.K12",
+          "ND-283-2026:D63.K13",
+          "ND-283-2026:D63.K9",
+          "ND-283-2026:D63.K10"
+        ]
+      },
+      "dim6_temporal": {
+        "conductValidFrom": "2021-01-01",
+        "penaltyValidFrom": "2026-09-10",
+        "validTo": null,
+        "transitionalRule": "Theo khoản 1 Điều 67 Nghị định số 283/2026/NĐ-CP, phụ lục sửa đổi thời hạn đã giao kết trước ngày 10/09/2026 không áp hồi tố khung phạt của Nghị định số 283/2026/NĐ-CP mà áp dụng quy định xử phạt tại thời điểm ký phụ lục và xét thời hiệu xử phạt, nhưng rủi ro vô hiệu từng phần của điều khoản sửa thời hạn vẫn tồn tại.",
+        "watchList": [
+          "WL-HDLD-01"
+        ]
+      },
+      "dim7_technicalBoundary": {
+        "observableEvidence": "Văn bản là Phụ lục hợp đồng lao động có điều khoản gia hạn, kéo dài, rút ngắn thời hạn hợp đồng lao động gốc, thay đổi ngày chấm dứt hợp đồng lao động gốc hoặc đổi loại thời hạn hợp đồng.",
+        "requiredProfileInputs": [
+          "documentType",
+          "employerType",
+          "affectedHeadcount"
+        ],
+        "nonObservableFactors": [
+          "Số lượng người lao động bị ký phụ lục sửa đổi thời hạn hợp đồng để chọn bậc phạt từ điểm a đến điểm đ khoản 2 Điều 18 Nghị định số 283/2026/NĐ-CP",
+          "Trường hợp người lao động là thành viên ban lãnh đạo tổ chức đại diện người lao động tại cơ sở đang trong nhiệm kỳ phải gia hạn hợp đồng theo khoản 4 Điều 177 Bộ luật Lao động"
+        ],
+        "requiresUserNumberConfirmation": false
+      },
+      "dim8_territorial": {
+        "appliesToForeignWorkers": true,
+        "territorialNote": "Áp dụng đối với mọi phụ lục hợp đồng lao động theo pháp luật Việt Nam, bao gồm phụ lục hợp đồng lao động ký với người lao động nước ngoài làm việc tại Việt Nam."
+      },
+      "dim9_dualDateEvaluation": {
+        "hasUpcomingThresholdChange": false,
+        "thresholdMilestones": [],
+        "evaluationStrategy": "Điều cấm sửa đổi thời hạn hợp đồng lao động bằng phụ lục có hiệu lực xuyên suốt từ ngày 01/01/2021 đến nay và không đổi qua năm 2027; đánh giá đồng nhất tại cả effectiveDate và reviewDate khi documentType là Phụ lục HĐLĐ."
+      },
+      "dim10_conductTiming": {
+        "conductTiming": "completed",
+        "retroactivityNote": "Hành vi ký phụ lục sửa đổi thời hạn hợp đồng lao động xác lập tại thời điểm giao kết phụ lục; phụ lục ký trước ngày 10/09/2026 không áp hồi tố khung phạt của Nghị định số 283/2026/NĐ-CP theo khoản 1 Điều 67, đồng thời cảnh báo rủi ro điều khoản sửa thời hạn bị vô hiệu từng phần."
+      },
+      "counterExamples": [
+        {
+          "caseId": "FORM-04-CE01",
+          "scenario": "Phụ lục hợp đồng lao động điều chỉnh mức lương từ 12.000.000 đồng lên 15.000.000 đồng và ghi: 'Phụ lục này có hiệu lực từ ngày 01/03/2026; thời hạn của Hợp đồng lao động số 18/2025/HĐLĐ giữ nguyên không thay đổi'.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Đoạn 3 khoản 2 Điều 22 Bộ luật Lao động bắt buộc phụ lục sửa đổi, bổ sung phải ghi rõ thời điểm có hiệu lực của nội dung sửa đổi; phụ lục này không sửa đổi thời hạn của hợp đồng lao động gốc."
+        },
+        {
+          "caseId": "FORM-04-CE02",
+          "scenario": "Khi Hợp đồng lao động xác định thời hạn lần thứ nhất (12 tháng) hết hạn, hai bên ký một Hợp đồng lao động xác định thời hạn mới (24 tháng) độc lập thay vì ký phụ lục.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Việc giao kết hợp đồng lao động xác định thời hạn mới thêm 01 lần là đúng trình tự tại điểm a, điểm c khoản 2 Điều 20 và khoản 2 Điều 33 Bộ luật Lao động, không phải phụ lục sửa đổi thời hạn."
+        },
+        {
+          "caseId": "FORM-04-CE03",
+          "scenario": "Phụ lục hợp đồng lao động bổ sung khoản phụ cấp kiêm nhiệm dự án áp dụng trong thời gian 06 tháng (từ 01/04/2026 đến 30/09/2026) nằm gọn trong thời hạn còn lại của Hợp đồng lao động gốc, không thay đổi ngày kết thúc Hợp đồng lao động gốc.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Thời hạn 06 tháng chỉ là thời gian hưởng khoản phụ cấp bổ sung theo điểm b khoản 5 Điều 3 Thông tư số 10/2020/TT-BLĐTBXH, không làm thay đổi thời hạn của hợp đồng lao động."
+        },
+        {
+          "caseId": "FORM-04-CE04",
+          "scenario": "Người dùng tải lên văn bản có tiêu đề 'Thỏa thuận điều chỉnh quan hệ lao động' nhưng chưa khai báo documentType là Phụ lục HĐLĐ hay Hợp đồng lao động mới.",
+          "expectedOutcome": "downgrade_to_gray",
+          "legalReason": "Khi chưa xác định chắc chắn loại văn bản là Phụ lục hợp đồng lao động hay hợp đồng mới, công cụ hạ xuống mức Xám để người dùng xác nhận trường documentType."
+        }
+      ]
+    },
+    {
+      "ruleId": "BAN-01",
+      "title": "Giữ bản chính giấy tờ tùy thân, văn bằng hoặc chứng chỉ của người lao động",
+      "group": "C",
+      "tier": "T2",
+      "maxInitialLevel": "YELLOW",
+      "reviewLog": [
+        {
+          "role": "author",
+          "agent": "Antigravity",
+          "date": "2026-12-18",
+          "outcome": "drafted",
+          "criticalFindingsRemaining": 0,
+          "disagreementsResolved": [],
+          "notes": "Soạn Phiếu quy phạm 10 chiều (T2) từ bản .docx gốc trong kho Drive 16_Lao động và việc làm; chờ đối khớp bảng đọc luật mù độc lập của Claude."
+        }
+      ],
+      "dim1_validity": {
+        "primaryCitations": [
+          "BLLD-45-2019:D17.K1",
+          "BLLD-45-2019:D16.K2",
+          "ND-283-2026:D15.K2.a",
+          "ND-283-2026:D15.K3.d",
+          "ND-283-2026:D7.K1"
+        ],
+        "verbatimQuotes": [
+          {
+            "citationKey": "BLLD-45-2019:D17.K1",
+            "sourceFile": "01-BỘ LUẬT_45-2019-QH14_2019-11-20_Lao động_333670.docx",
+            "quote": "Điều 17. Hành vi người sử dụng lao động không được làm khi giao kết, thực hiện hợp đồng lao động\n1. Giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ của người lao động."
+          },
+          {
+            "citationKey": "BLLD-45-2019:D16.K2",
+            "sourceFile": "01-BỘ LUẬT_45-2019-QH14_2019-11-20_Lao động_333670.docx",
+            "quote": "2. Người lao động phải cung cấp thông tin trung thực cho người sử dụng lao động về họ tên, ngày tháng năm sinh, giới tính, nơi cư trú, trình độ học vấn, trình độ kỹ năng nghề, xác nhận tình trạng sức khỏe và vấn đề khác liên quan trực tiếp đến việc giao kết hợp đồng lao động mà người sử dụng lao động yêu cầu."
+          },
+          {
+            "citationKey": "ND-283-2026:D15.K2.a",
+            "sourceFile": "02-NĐ_283-2026-NĐ-CP_2026-07-15_Xử phạt VPHC về lao động, BHXH, người lao động làm việc ở nước ngoài_642116.docx",
+            "quote": "2. Phạt tiền từ 20.000.000 đồng đến 25.000.000 đồng đối với người sử dụng lao động có một trong các hành vi sau đây:\na) Giữ bản chính giấy tờ tùy thân, văn bằng hoặc chứng chỉ của người lao động khi giao kết hoặc thực hiện hợp đồng lao động;"
+          },
+          {
+            "citationKey": "ND-283-2026:D15.K3.d",
+            "sourceFile": "02-NĐ_283-2026-NĐ-CP_2026-07-15_Xử phạt VPHC về lao động, BHXH, người lao động làm việc ở nước ngoài_642116.docx",
+            "quote": "d) Buộc người sử dụng lao động trả lại bản chính giấy tờ tùy thân; văn bằng; chứng chỉ đã giữ của người lao động đối với hành vi vi phạm quy định tại điểm a khoản 2 Điều này;"
+          }
+        ],
+        "amendedBy": [],
+        "hierarchyConflictNote": "Khoản 1 Điều 17 Bộ luật Lao động số 45/2019/QH14 là điều cấm tuyệt đối khi giao kết, thực hiện hợp đồng lao động và không bị sửa đổi qua các luật sửa đổi đến năm 2026. Điểm a khoản 2 và điểm d khoản 3 Điều 15 Nghị định số 283/2026/NĐ-CP quy định mức phạt tiền và biện pháp buộc trả lại bản chính giấy tờ hoàn toàn tương thích với Bộ luật Lao động."
+      },
+      "dim2_subject": {
+        "coveredSubjects": [
+          "Người sử dụng lao động và người lao động trong giai đoạn giao kết hoặc thực hiện hợp đồng lao động, hợp đồng thử việc, phụ lục hợp đồng lao động"
+        ],
+        "definitionRef": [
+          {
+            "term": "Người lao động",
+            "citationKey": "BLLD-45-2019:D3.K1",
+            "summary": "Người làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng lao động."
+          },
+          {
+            "term": "Người sử dụng lao động",
+            "citationKey": "BLLD-45-2019:D3.K2",
+            "summary": "Doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động làm việc cho mình theo thỏa thuận."
+          },
+          {
+            "term": "Tổ chức chịu mức phạt gấp 02 lần cá nhân",
+            "citationKey": "ND-283-2026:D7.K2",
+            "summary": "Doanh nghiệp, cơ quan, hợp tác xã, đơn vị sự nghiệp và các tổ chức tại khoản 2 Điều 7 bị phạt gấp 02 lần cá nhân; hộ kinh doanh, hộ gia đình chịu mức phạt cá nhân theo khoản 3 Điều 7."
+          }
+        ],
+        "exceptions": [
+          {
+            "citationKey": "BLLD-45-2019:D16.K2",
+            "condition": "Người sử dụng lao động yêu cầu người lao động nộp bản sao (hoặc bản sao có chứng thực) giấy tờ tùy thân, văn bằng, chứng chỉ để lưu hồ sơ nhân sự, hoặc chỉ yêu cầu xuất trình bản chính để đối chiếu thông tin rồi trả lại ngay."
+          }
+        ]
+      },
+      "dim3_conductPenaltyMap": {
+        "conductDescription": "Quy định trong hợp đồng buộc người lao động nộp hoặc để người sử dụng lao động lưu giữ bản chính Căn cước công dân, thẻ Căn cước, Chứng minh nhân dân, hộ chiếu, bằng tốt nghiệp hoặc chứng chỉ nghề nghiệp trong quá trình giao kết hoặc thực hiện hợp đồng lao động.",
+        "penaltyTiming": "khi_giao_ket_hoac_thuc_hien",
+        "penaltyCitation": "ND-283-2026:D15.K2.a",
+        "penaltyBehaviorExact": "Giữ bản chính giấy tờ tùy thân, văn bằng hoặc chứng chỉ của người lao động khi giao kết hoặc thực hiện hợp đồng lao động",
+        "invalidityRiskNote": "Điều khoản cho phép người sử dụng lao động giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ vi phạm điều cấm tại khoản 1 Điều 17 Bộ luật Lao động và có nguy cơ bị tuyên bố vô hiệu từng phần theo khoản 2 Điều 49 Bộ luật Lao động."
+      },
+      "dim4_penaltyStatus": {
+        "penaltyStatus": "verified",
+        "amountSubject": "individual",
+        "hasHeadcountBands": false,
+        "penaltyIndividualVnd": [
+          20000000,
+          25000000
+        ],
+        "penaltyOrgVnd": [
+          40000000,
+          50000000
+        ],
+        "headcountBands": [],
+        "remedialMeasures": [
+          "Buộc người sử dụng lao động trả lại bản chính giấy tờ tùy thân; văn bằng; chứng chỉ đã giữ của người lao động (điểm d khoản 3 Điều 15 Nghị định số 283/2026/NĐ-CP)."
+        ],
+        "statusNote": "Khung phạt cố định không chia theo bậc số lượng người lao động: cá nhân (gồm cả hộ kinh doanh, hộ gia đình theo khoản 3 Điều 7) từ 20.000.000 đồng đến 25.000.000 đồng; tổ chức từ 40.000.000 đồng đến 50.000.000 đồng theo khoản 1 Điều 7 Nghị định số 283/2026/NĐ-CP."
+      },
+      "dim5_authority": {
+        "currentAuthorities": [
+          "Chủ tịch Ủy ban nhân dân cấp xã (xã, phường, đặc khu)",
+          "Chủ tịch Ủy ban nhân dân cấp tỉnh (tỉnh, thành phố)",
+          "Giám đốc Sở Nội vụ",
+          "Cục trưởng Cục Tiền lương và Bảo hiểm xã hội",
+          "Trưởng đoàn kiểm tra do Cục trưởng Cục Tiền lương và Bảo hiểm xã hội thành lập",
+          "Trưởng đoàn kiểm tra do Bộ trưởng Bộ Nội vụ thành lập",
+          "Người có thẩm quyền xử phạt của Cảnh sát biển (trong phạm vi, lĩnh vực, vùng biển được giao quản lý)"
+        ],
+        "authorityCitations": [
+          "ND-283-2026:D55.K1",
+          "ND-283-2026:D55.K2",
+          "ND-283-2026:D59",
+          "ND-283-2026:D61.K1",
+          "ND-283-2026:D61.K2",
+          "ND-283-2026:D61.K3",
+          "ND-283-2026:D61.K4",
+          "ND-283-2026:D63.K1",
+          "ND-283-2026:D63.K2",
+          "ND-283-2026:D63.K6",
+          "ND-283-2026:D63.K8",
+          "ND-283-2026:D63.K11",
+          "ND-283-2026:D63.K12",
+          "ND-283-2026:D63.K13"
+        ]
+      },
+      "dim6_temporal": {
+        "conductValidFrom": "2021-01-01",
+        "penaltyValidFrom": "2026-09-10",
+        "validTo": null,
+        "transitionalRule": "Theo khoản 2 Điều 67 Nghị định số 283/2026/NĐ-CP, hành vi giữ bản chính giấy tờ bắt đầu trước ngày 10/09/2026 nhưng vẫn đang tiếp diễn sau ngày 10/09/2026 thì áp dụng quy định của Nghị định số 283/2026/NĐ-CP để xử lý.",
+        "watchList": [
+          "WL-HDLD-01"
+        ]
+      },
+      "dim7_technicalBoundary": {
+        "observableEvidence": "Câu chữ trong hợp đồng yêu cầu người lao động nộp, giao, ký gửi bản chính/bản gốc giấy tờ tùy thân (CCCD, thẻ căn cước, CMND, hộ chiếu), văn bằng, chứng chỉ cho người sử dụng lao động giữ trong thời gian làm việc.",
+        "requiredProfileInputs": [
+          "employerType"
+        ],
+        "nonObservableFactors": [
+          "Thực tế người sử dụng lao động có đang giữ bản chính giấy tờ hay đã trả lại cho người lao động ngoài văn bản hợp đồng",
+          "Việc người lao động nước ngoài tạm nộp hộ chiếu để doanh nghiệp thực hiện thủ tục hành chính xin cấp thị thực/giấy phép lao động và nhận lại ngay sau thủ tục"
+        ],
+        "requiresUserNumberConfirmation": false
+      },
+      "dim8_territorial": {
+        "appliesToForeignWorkers": true,
+        "territorialNote": "Áp dụng đối với cả người lao động Việt Nam và người lao động nước ngoài (ví dụ cấm giữ bản chính hộ chiếu, bằng đại học gốc của người lao động nước ngoài trong quá trình làm việc)."
+      },
+      "dim9_dualDateEvaluation": {
+        "hasUpcomingThresholdChange": false,
+        "thresholdMilestones": [],
+        "evaluationStrategy": "Điều cấm giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ có hiệu lực không đổi từ ngày 01/01/2021; kiểm tra đồng nhất tại cả effectiveDate và reviewDate, có bộ lọc loại trừ câu phủ định và trường hợp đối chiếu bản chính trả ngay."
+      },
+      "dim10_conductTiming": {
+        "conductTiming": "ongoing",
+        "retroactivityNote": "Việc chiếm giữ bản chính giấy tờ trong suốt thời hạn hợp đồng là hành vi vi phạm hành chính đang thực hiện (ongoing); theo khoản 2 Điều 67 Nghị định số 283/2026/NĐ-CP, nếu đến thời điểm sau ngày 10/09/2026 doanh nghiệp vẫn đang giữ bản chính thì bị xử phạt theo khung của Nghị định số 283/2026/NĐ-CP."
+      },
+      "counterExamples": [
+        {
+          "caseId": "BAN-01-CE01",
+          "scenario": "Điều khoản hợp đồng quy định: 'Người sử dụng lao động cam kết không giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ của Người lao động khi giao kết và thực hiện hợp đồng lao động'.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Đây là câu phủ định ghi nhận đúng nghĩa vụ tuân thủ khoản 1 Điều 17 Bộ luật Lao động, bộ phân tích ngữ nghĩa phủ định không được bắt nhầm từ khóa."
+        },
+        {
+          "caseId": "BAN-01-CE02",
+          "scenario": "Hợp đồng quy định: 'Người lao động nộp bản sao có chứng thực Căn cước công dân, văn bằng chuyên môn và mang theo bản chính trong ngày đầu nhận việc để Phòng Nhân sự đối chiếu, trả lại ngay sau khi đối chiếu'.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Việc đối chiếu bản chính rồi trả lại ngay nhằm xác minh thông tin trung thực theo khoản 2 Điều 16 Bộ luật Lao động, không phải hành vi giữ bản chính giấy tờ."
+        },
+        {
+          "caseId": "BAN-01-CE03",
+          "scenario": "Hợp đồng quy định khi chấm dứt hợp đồng lao động, người lao động phải hoàn trả lại bản chính Thẻ nhân viên, Thẻ từ ra vào tòa nhà và Giấy ủy quyền giao dịch do Công ty cấp.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Thẻ nhân viên nội bộ và văn bản ủy quyền của doanh nghiệp là tài sản/công cụ quản lý của người sử dụng lao động, không phải giấy tờ tùy thân, văn bằng hay chứng chỉ của người lao động."
+        },
+        {
+          "caseId": "BAN-01-CE04",
+          "scenario": "Hợp đồng ghi chung: 'Người lao động nộp đầy đủ hồ sơ bằng cấp, chứng chỉ hành nghề cho Phòng Hành chính - Nhân sự lưu giữ theo quy chế tuyển dụng' mà không ghi rõ là bản sao hay bản chính.",
+          "expectedOutcome": "downgrade_to_gray",
+          "legalReason": "Câu chữ chưa khẳng định giữ 'bản chính' nhưng có từ 'lưu giữ hồ sơ bằng cấp'; công cụ hạ xuống mức Xám nhắc doanh nghiệp ghi rõ 'bản sao' để tránh hiểu nhầm và tranh chấp."
+        }
+      ]
+    },
+    {
+      "ruleId": "BAN-02",
+      "title": "Yêu cầu người lao động đặt cọc, ký quỹ hoặc thực hiện biện pháp bảo đảm bằng tiền, tài sản khác",
+      "group": "C",
+      "tier": "T2",
+      "maxInitialLevel": "YELLOW",
+      "reviewLog": [
+        {
+          "role": "author",
+          "agent": "Antigravity",
+          "date": "2026-12-18",
+          "outcome": "drafted",
+          "criticalFindingsRemaining": 0,
+          "disagreementsResolved": [],
+          "notes": "Soạn Phiếu quy phạm 10 chiều (T2) từ bản .docx gốc trong kho Drive 16_Lao động và việc làm; chờ đối khớp bảng đọc luật mù độc lập của Claude."
+        }
+      ],
+      "dim1_validity": {
+        "primaryCitations": [
+          "BLLD-45-2019:D17.K2",
+          "BLLD-45-2019:D129.K1",
+          "BLLD-45-2019:D129.K2",
+          "ND-283-2026:D15.K2.b",
+          "ND-283-2026:D15.K3.dd",
+          "ND-283-2026:D7.K1"
+        ],
+        "verbatimQuotes": [
+          {
+            "citationKey": "BLLD-45-2019:D17.K2",
+            "sourceFile": "01-BỘ LUẬT_45-2019-QH14_2019-11-20_Lao động_333670.docx",
+            "quote": "2. Yêu cầu người lao động phải thực hiện biện pháp bảo đảm bằng tiền hoặc tài sản khác cho việc thực hiện hợp đồng lao động."
+          },
+          {
+            "citationKey": "ND-283-2026:D15.K2.b",
+            "sourceFile": "02-NĐ_283-2026-NĐ-CP_2026-07-15_Xử phạt VPHC về lao động, BHXH, người lao động làm việc ở nước ngoài_642116.docx",
+            "quote": "b) Buộc người lao động thực hiện biện pháp bảo đảm bằng tiền hoặc tài sản khác cho việc thực hiện hợp đồng lao động;"
+          },
+          {
+            "citationKey": "ND-283-2026:D15.K3.dd",
+            "sourceFile": "02-NĐ_283-2026-NĐ-CP_2026-07-15_Xử phạt VPHC về lao động, BHXH, người lao động làm việc ở nước ngoài_642116.docx",
+            "quote": "đ) Buộc người sử dụng lao động trả lại số tiền hoặc tài sản đã giữ của người lao động cộng với khoản tiền lãi của số tiền đã giữ của người lao động tính theo mức lãi suất tiền gửi không kỳ hạn cao nhất của các ngân hàng thương mại nhà nước công bố tại thời điểm xử phạt đối với hành vi vi phạm quy định tại điểm b khoản 2 Điều này."
+          },
+          {
+            "citationKey": "BLLD-45-2019:D129.K2",
+            "sourceFile": "01-BỘ LUẬT_45-2019-QH14_2019-11-20_Lao động_333670.docx",
+            "quote": "2. Người lao động làm mất dụng cụ, thiết bị, tài sản của người sử dụng lao động hoặc tài sản khác do người sử dụng lao động giao hoặc tiêu hao vật tư quá định mức cho phép thì phải bồi thường thiệt hại một phần hoặc toàn bộ theo thời giá thị trường hoặc nội quy lao động; trường hợp có hợp đồng trách nhiệm thì phải bồi thường theo hợp đồng trách nhiệm;"
+          }
+        ],
+        "amendedBy": [],
+        "hierarchyConflictNote": "Khoản 2 Điều 17 Bộ luật Lao động số 45/2019/QH14 nghiêm cấm yêu cầu người lao động thực hiện biện pháp bảo đảm bằng tiền hoặc tài sản khác cho việc thực hiện hợp đồng lao động (giữ nguyên không sửa đổi). Điểm b khoản 2 và điểm đ khoản 3 Điều 15 Nghị định số 283/2026/NĐ-CP quy định chế tài phạt tiền và buộc hoàn trả tiền/tài sản kèm lãi không kỳ hạn thống nhất hoàn toàn với Bộ luật Lao động."
+      },
+      "dim2_subject": {
+        "coveredSubjects": [
+          "Người sử dụng lao động và người lao động giao kết, thực hiện hợp đồng lao động, hợp đồng thử việc, phụ lục hợp đồng lao động"
+        ],
+        "definitionRef": [
+          {
+            "term": "Người lao động",
+            "citationKey": "BLLD-45-2019:D3.K1",
+            "summary": "Người làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng lao động."
+          },
+          {
+            "term": "Người sử dụng lao động",
+            "citationKey": "BLLD-45-2019:D3.K2",
+            "summary": "Doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động làm việc cho mình theo thỏa thuận."
+          },
+          {
+            "term": "Hợp đồng trách nhiệm về bồi thường thiệt hại tài sản được giao",
+            "citationKey": "BLLD-45-2019:D129.K2",
+            "summary": "Thỏa thuận xác định trách nhiệm bồi thường khi người lao động làm mất dụng cụ, thiết bị, tài sản do người sử dụng lao động giao hoặc tiêu hao vật tư quá định mức (không phải thu tiền đặt cọc hay cầm giữ tài sản trước)."
+          }
+        ],
+        "exceptions": [
+          {
+            "citationKey": "BLLD-45-2019:D129.K2",
+            "condition": "Biên bản bàn giao công cụ, thiết bị lao động và hợp đồng trách nhiệm quy định nghĩa vụ bồi thường thiệt hại thực tế nếu làm mất, hư hỏng tài sản theo Điều 129 Bộ luật Lao động mà không thu tiền ký quỹ, đặt cọc hay giữ tài sản bảo đảm của người lao động."
+          }
+        ]
+      },
+      "dim3_conductPenaltyMap": {
+        "conductDescription": "Quy định yêu cầu người lao động nộp tiền đặt cọc, tiền thế chân, ký quỹ, phong tỏa tài khoản tiền lương để bảo đảm làm việc hoặc giao tài sản cá nhân làm biện pháp bảo đảm thực hiện hợp đồng lao động (kể cả dưới tên gọi tiền thế chân đồng phục, tiền bảo đảm công cụ lao động).",
+        "penaltyTiming": "khi_giao_ket",
+        "penaltyCitation": "ND-283-2026:D15.K2.b",
+        "penaltyBehaviorExact": "Buộc người lao động thực hiện biện pháp bảo đảm bằng tiền hoặc tài sản khác cho việc thực hiện hợp đồng lao động",
+        "invalidityRiskNote": "Điều khoản đặt cọc, ký quỹ hoặc giữ tiền/tài sản bảo đảm thực hiện hợp đồng lao động trái điều cấm tại khoản 2 Điều 17 Bộ luật Lao động nên có nguy cơ bị tuyên bố vô hiệu từng phần theo khoản 2 Điều 49 Bộ luật Lao động."
+      },
+      "dim4_penaltyStatus": {
+        "penaltyStatus": "verified",
+        "amountSubject": "individual",
+        "hasHeadcountBands": false,
+        "penaltyIndividualVnd": [
+          20000000,
+          25000000
+        ],
+        "penaltyOrgVnd": [
+          40000000,
+          50000000
+        ],
+        "headcountBands": [],
+        "remedialMeasures": [
+          "Buộc người sử dụng lao động trả lại số tiền hoặc tài sản đã giữ của người lao động cộng với khoản tiền lãi của số tiền đã giữ của người lao động tính theo mức lãi suất tiền gửi không kỳ hạn cao nhất của các ngân hàng thương mại nhà nước công bố tại thời điểm xử phạt (điểm đ khoản 3 Điều 15 Nghị định số 283/2026/NĐ-CP)."
+        ],
+        "statusNote": "Khung phạt không chia theo số lượng người lao động: cá nhân (gồm hộ kinh doanh, hộ gia đình theo khoản 3 Điều 7) từ 20.000.000 đồng đến 25.000.000 đồng; tổ chức từ 40.000.000 đồng đến 50.000.000 đồng theo khoản 1 Điều 7 Nghị định số 283/2026/NĐ-CP."
+      },
+      "dim5_authority": {
+        "currentAuthorities": [
+          "Chủ tịch Ủy ban nhân dân cấp xã (xã, phường, đặc khu)",
+          "Chủ tịch Ủy ban nhân dân cấp tỉnh (tỉnh, thành phố)",
+          "Giám đốc Sở Nội vụ",
+          "Cục trưởng Cục Tiền lương và Bảo hiểm xã hội",
+          "Trưởng đoàn kiểm tra do Cục trưởng Cục Tiền lương và Bảo hiểm xã hội thành lập",
+          "Trưởng đoàn kiểm tra do Bộ trưởng Bộ Nội vụ thành lập",
+          "Người có thẩm quyền xử phạt của Cảnh sát biển (trong phạm vi, lĩnh vực, vùng biển được giao quản lý)"
+        ],
+        "authorityCitations": [
+          "ND-283-2026:D55.K1",
+          "ND-283-2026:D55.K2",
+          "ND-283-2026:D59",
+          "ND-283-2026:D61.K1",
+          "ND-283-2026:D61.K2",
+          "ND-283-2026:D61.K3",
+          "ND-283-2026:D61.K4",
+          "ND-283-2026:D63.K1",
+          "ND-283-2026:D63.K2",
+          "ND-283-2026:D63.K6",
+          "ND-283-2026:D63.K8",
+          "ND-283-2026:D63.K11",
+          "ND-283-2026:D63.K12",
+          "ND-283-2026:D63.K13"
+        ]
+      },
+      "dim6_temporal": {
+        "conductValidFrom": "2021-01-01",
+        "penaltyValidFrom": "2026-09-10",
+        "validTo": null,
+        "transitionalRule": "Theo Điều 67 Nghị định số 283/2026/NĐ-CP, nếu việc thu và hoàn trả tiền đặt cọc đã kết thúc trước ngày 10/09/2026 thì áp dụng văn bản xử phạt tại thời điểm vi phạm; nếu sau ngày 10/09/2026 doanh nghiệp vẫn tiếp tục giữ tiền ký quỹ/tài sản bảo đảm của người lao động thì bị xử lý và buộc hoàn trả kèm lãi theo Nghị định số 283/2026/NĐ-CP.",
+        "watchList": [
+          "WL-HDLD-01"
+        ]
+      },
+      "dim7_technicalBoundary": {
+        "observableEvidence": "Điều khoản trong hợp đồng có các cụm yêu cầu nộp tiền đặt cọc, ký quỹ, thế chân, bảo lãnh bằng tiền/tài sản hoặc trích giữ một khoản tiền lương hằng tháng làm tiền bảo đảm thực hiện hợp đồng.",
+        "requiredProfileInputs": [
+          "employerType"
+        ],
+        "nonObservableFactors": [
+          "Thực tế người sử dụng lao động đã thu khoản tiền hoặc giữ tài sản bảo đảm của người lao động hay chưa"
+        ],
+        "requiresUserNumberConfirmation": false
+      },
+      "dim8_territorial": {
+        "appliesToForeignWorkers": true,
+        "territorialNote": "Áp dụng đối với mọi hợp đồng lao động giao kết và thực hiện tại Việt Nam, bao gồm cả người lao động nước ngoài (trừ trường hợp người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng chịu điều chỉnh riêng của Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng)."
+      },
+      "dim9_dualDateEvaluation": {
+        "hasUpcomingThresholdChange": false,
+        "thresholdMilestones": [],
+        "evaluationStrategy": "Điều cấm yêu cầu biện pháp bảo đảm bằng tiền hoặc tài sản có hiệu lực xuyên suốt từ ngày 01/01/2021 và không đổi qua năm 2027; đánh giá đồng nhất tại cả effectiveDate và reviewDate."
+      },
+      "dim10_conductTiming": {
+        "conductTiming": "mixed",
+        "retroactivityNote": "Hành vi yêu cầu đặt cọc/ký quỹ phát sinh khi giao kết nhưng nếu người sử dụng lao động tiếp tục nắm giữ tiền/tài sản bảo đảm sang giai đoạn từ ngày 10/09/2026 trở đi thì thuộc tình trạng đang diễn ra theo khoản 2 Điều 67 Nghị định số 283/2026/NĐ-CP và bị áp dụng khung phạt, biện pháp buộc trả lại kèm lãi của Nghị định này."
+      },
+      "counterExamples": [
+        {
+          "caseId": "BAN-02-CE01",
+          "scenario": "Hợp đồng lao động quy định Công ty bàn giao 01 máy tính xách tay và bộ dụng cụ kỹ thuật theo Biên bản bàn giao; nếu Người lao động làm mất hoặc hư hỏng thì phải bồi thường thiệt hại theo Điều 129 Bộ luật Lao động (không thu tiền đặt cọc trước).",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Đây là quy định về bàn giao công cụ lao động và trách nhiệm vật chất khi gây thiệt hại thực tế theo Điều 129 Bộ luật Lao động, không phải biện pháp bảo đảm bằng tiền hoặc tài sản trước."
+        },
+        {
+          "caseId": "BAN-02-CE02",
+          "scenario": "Hợp đồng lao động với nhân viên thủ kho dẫn chiếu kèm theo Hợp đồng trách nhiệm về định mức hao hụt và trách nhiệm bồi thường khi làm thất thoát hàng hóa trong kho theo khoản 2 Điều 129 Bộ luật Lao động, không yêu cầu nộp tiền ký quỹ.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Hợp đồng trách nhiệm được pháp luật cho phép tại khoản 2 Điều 129 Bộ luật Lao động để xác định cơ sở bồi thường khi phát sinh thiệt hại, không vi phạm khoản 2 Điều 17."
+        },
+        {
+          "caseId": "BAN-02-CE03",
+          "scenario": "Hợp đồng lao động ghi rõ: 'Người lao động không phải nộp bất kỳ khoản tiền đặt cọc, ký quỹ hoặc tài sản thế chấp nào để bảo đảm thực hiện hợp đồng lao động'.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Câu khẳng định phủ định nhằm bảo vệ quyền lợi hợp pháp của người lao động đúng khoản 2 Điều 17 Bộ luật Lao động."
+        },
+        {
+          "caseId": "BAN-02-CE04",
+          "scenario": "Hợp đồng lao động dẫn chiếu sang Hợp đồng đào tạo nghề riêng (ký theo Điều 62 Bộ luật Lao động), trong đó thỏa thuận nghĩa vụ hoàn trả chi phí đào tạo thực tế do Công ty đã chi trả nếu nghỉ việc trước cam kết, không thu tiền đặt cọc của người lao động.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Cam kết hoàn trả chi phí đào tạo theo Điều 62 Bộ luật Lao động (kiểm tra riêng ở quy tắc DT-01) không phải là biện pháp đặt cọc/ký quỹ bảo đảm thực hiện hợp đồng lao động."
+        }
+      ]
+    },
+    {
+      "ruleId": "TV-01",
+      "title": "Áp dụng thử việc đối với người lao động giao kết hợp đồng lao động có thời hạn dưới 01 tháng",
+      "group": "A",
+      "tier": "T2",
+      "maxInitialLevel": "RED",
+      "reviewLog": [
+        {
+          "role": "author",
+          "agent": "Antigravity",
+          "date": "2026-12-18",
+          "outcome": "drafted",
+          "criticalFindingsRemaining": 0,
+          "disagreementsResolved": [],
+          "notes": "Soạn Phiếu quy phạm 10 chiều (T2) từ bản .docx gốc trong kho Drive 16_Lao động và việc làm; chờ đối khớp bảng đọc luật mù độc lập của Claude."
+        }
+      ],
+      "dim1_validity": {
+        "primaryCitations": [
+          "BLLD-45-2019:D24.K3",
+          "BLLD-45-2019:D14.K2",
+          "ND-283-2026:D16.K1.a",
+          "ND-283-2026:D16.K3.a",
+          "ND-283-2026:D7.K1"
+        ],
+        "verbatimQuotes": [
+          {
+            "citationKey": "BLLD-45-2019:D24.K3",
+            "sourceFile": "01-BỘ LUẬT_45-2019-QH14_2019-11-20_Lao động_333670.docx",
+            "quote": "3. Không áp dụng thử việc đối với người lao động giao kết hợp đồng lao động có thời hạn dưới 01 tháng."
+          },
+          {
+            "citationKey": "ND-283-2026:D16.K1.a",
+            "sourceFile": "02-NĐ_283-2026-NĐ-CP_2026-07-15_Xử phạt VPHC về lao động, BHXH, người lao động làm việc ở nước ngoài_642116.docx",
+            "quote": "1. Phạt tiền từ 500.000 đồng đến 1.000.000 đồng đối với người sử dụng lao động có một trong các hành vi sau đây:\na) Thử việc đối với người lao động làm việc theo hợp đồng lao động có thời hạn dưới 01 tháng;"
+          },
+          {
+            "citationKey": "ND-283-2026:D16.K3.a",
+            "sourceFile": "02-NĐ_283-2026-NĐ-CP_2026-07-15_Xử phạt VPHC về lao động, BHXH, người lao động làm việc ở nước ngoài_642116.docx",
+            "quote": "a) Buộc người sử dụng lao động trả đủ tiền lương của công việc đó cho người lao động khi có hành vi vi phạm quy định tại điểm a khoản 1, điểm a, b, c khoản 2 Điều này;"
+          }
+        ],
+        "amendedBy": [],
+        "hierarchyConflictNote": "Khoản 3 Điều 24 Bộ luật Lao động số 45/2019/QH14 cấm áp dụng thử việc đối với người lao động giao kết hợp đồng lao động có thời hạn dưới 01 tháng (giữ nguyên hiệu lực). Điểm a khoản 1 và điểm a khoản 3 Điều 16 Nghị định số 283/2026/NĐ-CP quy định phạt tiền và buộc trả đủ 100% tiền lương của công việc đó, hoàn toàn thống nhất với Bộ luật Lao động."
+      },
+      "dim2_subject": {
+        "coveredSubjects": [
+          "Người sử dụng lao động và người lao động giao kết hợp đồng lao động xác định thời hạn có thời hạn dưới 01 tháng"
+        ],
+        "definitionRef": [
+          {
+            "term": "Hợp đồng lao động xác định thời hạn",
+            "citationKey": "BLLD-45-2019:D20.K1.b",
+            "summary": "Hợp đồng mà trong đó hai bên xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không quá 36 tháng kể từ thời điểm có hiệu lực của hợp đồng."
+          },
+          {
+            "term": "Hợp đồng lao động có thời hạn dưới 01 tháng",
+            "citationKey": "BLLD-45-2019:D14.K2",
+            "summary": "Hợp đồng lao động có khoảng thời gian từ ngày có hiệu lực đến ngày chấm dứt hiệu lực chưa đủ 01 tháng theo lịch tháng (có thể giao kết bằng văn bản hoặc bằng lời nói, trừ các trường hợp bắt buộc bằng văn bản tại khoản 2 Điều 14)."
+          },
+          {
+            "term": "Người sử dụng lao động",
+            "citationKey": "BLLD-45-2019:D3.K2",
+            "summary": "Doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động làm việc cho mình theo thỏa thuận."
+          }
+        ],
+        "exceptions": [
+          {
+            "citationKey": "BLLD-45-2019:D24.K1",
+            "condition": "Hợp đồng lao động có thời hạn từ đủ 01 tháng trở lên (tính theo lịch tháng, ví dụ từ 01/02 đến hết 28/02 năm thường là tròn 01 tháng) được phép thỏa thuận thử việc theo giới hạn tại Điều 25 Bộ luật Lao động."
+          },
+          {
+            "citationKey": "BLLD-45-2019:D24.K2",
+            "condition": "Hợp đồng thử việc độc lập có thời gian thử việc dưới 01 tháng (ví dụ 06 ngày làm việc hoặc 15 ngày) nhằm hướng tới giao kết hợp đồng lao động chính thức từ đủ 01 tháng trở lên không phải là hợp đồng lao động có thời hạn dưới 01 tháng."
+          }
+        ]
+      },
+      "dim3_conductPenaltyMap": {
+        "conductDescription": "Giao kết hợp đồng lao động có tổng thời hạn hợp đồng dưới 01 tháng (ví dụ 15 ngày, 20 ngày, 03 tuần) nhưng vẫn đặt điều khoản thử việc hoặc hưởng mức lương thử việc thấp hơn 100% lương công việc.",
+        "penaltyTiming": "khi_giao_ket",
+        "penaltyCitation": "ND-283-2026:D16.K1.a",
+        "penaltyBehaviorExact": "Thử việc đối với người lao động làm việc theo hợp đồng lao động có thời hạn dưới 01 tháng",
+        "invalidityRiskNote": "Thỏa thuận thử việc trong hợp đồng lao động dưới 01 tháng vi phạm điều cấm tại khoản 3 Điều 24 Bộ luật Lao động, có nguy cơ bị tuyên bố vô hiệu từng phần theo khoản 2 Điều 49 Bộ luật Lao động và buộc trả đủ 100% tiền lương của công việc đó theo điểm a khoản 3 Điều 16 Nghị định số 283/2026/NĐ-CP."
+      },
+      "dim4_penaltyStatus": {
+        "penaltyStatus": "verified",
+        "amountSubject": "individual",
+        "hasHeadcountBands": false,
+        "penaltyIndividualVnd": [
+          500000,
+          1000000
+        ],
+        "penaltyOrgVnd": [
+          1000000,
+          2000000
+        ],
+        "headcountBands": [],
+        "remedialMeasures": [
+          "Buộc người sử dụng lao động trả đủ tiền lương của công việc đó cho người lao động (điểm a khoản 3 Điều 16 Nghị định số 283/2026/NĐ-CP)."
+        ],
+        "statusNote": "Mức phạt tại điểm a khoản 1 Điều 16 Nghị định số 283/2026/NĐ-CP là mức đối với cá nhân (hộ kinh doanh, hộ gia đình áp mức cá nhân theo khoản 3 Điều 7): 500.000 đồng đến 1.000.000 đồng; đối với tổ chức là 1.000.000 đồng đến 2.000.000 đồng theo khoản 1 Điều 7."
+      },
+      "dim5_authority": {
+        "currentAuthorities": [
+          "Chủ tịch Ủy ban nhân dân cấp xã (xã, phường, đặc khu)",
+          "Chủ tịch Ủy ban nhân dân cấp tỉnh (tỉnh, thành phố)",
+          "Giám đốc Sở Nội vụ",
+          "Cục trưởng Cục Tiền lương và Bảo hiểm xã hội",
+          "Trưởng đoàn kiểm tra do Cục trưởng Cục Tiền lương và Bảo hiểm xã hội thành lập",
+          "Trưởng đoàn kiểm tra do Bộ trưởng Bộ Nội vụ thành lập",
+          "Người có thẩm quyền xử phạt của Cảnh sát biển (trong phạm vi, lĩnh vực, vùng biển được giao quản lý)"
+        ],
+        "authorityCitations": [
+          "ND-283-2026:D55.K1",
+          "ND-283-2026:D55.K2",
+          "ND-283-2026:D59",
+          "ND-283-2026:D61.K1",
+          "ND-283-2026:D61.K2",
+          "ND-283-2026:D61.K3",
+          "ND-283-2026:D61.K4",
+          "ND-283-2026:D63.K1",
+          "ND-283-2026:D63.K2",
+          "ND-283-2026:D63.K6",
+          "ND-283-2026:D63.K8",
+          "ND-283-2026:D63.K11",
+          "ND-283-2026:D63.K12",
+          "ND-283-2026:D63.K13"
+        ]
+      },
+      "dim6_temporal": {
+        "conductValidFrom": "2021-01-01",
+        "penaltyValidFrom": "2026-09-10",
+        "validTo": null,
+        "transitionalRule": "Theo khoản 1 Điều 67 Nghị định số 283/2026/NĐ-CP, nếu việc thử việc đối với hợp đồng dưới 01 tháng đã kết thúc trước ngày 10/09/2026 thì áp dụng nghị định xử phạt có hiệu lực tại thời điểm vi phạm và xét thời hiệu xử phạt.",
+        "watchList": [
+          "WL-HDLD-01"
+        ]
+      },
+      "dim7_technicalBoundary": {
+        "observableEvidence": "Văn bản là Hợp đồng lao động có thời hạn thực hiện dưới 01 tháng theo lịch nhưng đồng thời tồn tại điều khoản quy định thời gian thử việc hoặc áp mức lương thử việc.",
+        "requiredProfileInputs": [
+          "documentType",
+          "employerType"
+        ],
+        "nonObservableFactors": [
+          "Trường hợp văn bản mang tên Hợp đồng thử việc 15 ngày mà không ghi rõ thời hạn của Hợp đồng lao động dự kiến giao kết sau khi kết thúc thử việc"
+        ],
+        "requiresUserNumberConfirmation": true
+      },
+      "dim8_territorial": {
+        "appliesToForeignWorkers": true,
+        "territorialNote": "Áp dụng đối với mọi hợp đồng lao động dưới 01 tháng giao kết tại Việt Nam cho cả người lao động Việt Nam và người lao động nước ngoài."
+      },
+      "dim9_dualDateEvaluation": {
+        "hasUpcomingThresholdChange": false,
+        "thresholdMilestones": [],
+        "evaluationStrategy": "Quy tắc cấm thử việc đối với hợp đồng lao động dưới 01 tháng giữ nguyên từ ngày 01/01/2021 và không thay đổi qua năm 2027; tính tròn 01 tháng theo lịch tháng đồng nhất tại cả effectiveDate và reviewDate."
+      },
+      "dim10_conductTiming": {
+        "conductTiming": "completed",
+        "retroactivityNote": "Hợp đồng lao động dưới 01 tháng có thời gian thực hiện rất ngắn nên đối với các hợp đồng đã giao kết và kết thúc trước ngày 10/09/2026, không áp hồi tố khung phạt của Nghị định số 283/2026/NĐ-CP theo khoản 1 Điều 67 Nghị định này."
+      },
+      "counterExamples": [
+        {
+          "caseId": "TV-01-CE01",
+          "scenario": "Hợp đồng lao động xác định thời hạn có hiệu lực từ ngày 01/02/2026 đến hết ngày 28/02/2026 (28 ngày dương lịch trong tháng 2 năm không nhuận) có thỏa thuận thử việc 06 ngày làm việc.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Từ ngày 01/02/2026 đến hết ngày 28/02/2026 là tròn 01 tháng theo lịch tháng (từ đủ 01 tháng trở lên), không phải hợp đồng dưới 01 tháng nên không vi phạm khoản 3 Điều 24 Bộ luật Lao động."
+        },
+        {
+          "caseId": "TV-01-CE02",
+          "scenario": "Hợp đồng lao động thời vụ 20 ngày ghi rõ tại mục Thử việc: 'Không áp dụng thử việc; Người lao động được hưởng 100% tiền lương chính thức từ ngày bắt đầu làm việc'.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Hợp đồng dưới 01 tháng nhưng ghi nhận rõ không áp dụng thử việc, tuân thủ đúng khoản 3 Điều 24 Bộ luật Lao động."
+        },
+        {
+          "caseId": "TV-01-CE03",
+          "scenario": "Văn bản là Hợp đồng thử việc độc lập (documentType = Hợp đồng thử việc) có thời hạn thử việc 20 ngày, ghi rõ sau khi đạt yêu cầu hai bên sẽ ký Hợp đồng lao động xác định thời hạn 12 tháng.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Con số 20 ngày là thời gian thử việc của Hợp đồng thử việc theo khoản 1, khoản 2 Điều 24 và Điều 25 Bộ luật Lao động, không phải Hợp đồng lao động có thời hạn dưới 01 tháng."
+        },
+        {
+          "caseId": "TV-01-CE04",
+          "scenario": "Bản mẫu Hợp đồng lao động có điều khoản thử việc 06 ngày làm việc nhưng mục Thời hạn hợp đồng lao động đang để trống PLACEHOLDER_BLANK ('từ ngày ... đến ngày ...').",
+          "expectedOutcome": "downgrade_to_gray",
+          "legalReason": "Chưa xác định được thời hạn hợp đồng lao động có dưới 01 tháng hay không do trường thời hạn đang để trống PLACEHOLDER_BLANK; hạ xuống mức Xám nhắc kiểm tra."
+        }
+      ]
+    },
+    {
+      "ruleId": "TV-02",
+      "title": "Thời gian thử việc vượt quá giới hạn tối đa theo trình độ chuyên môn, chức danh công việc",
+      "group": "A",
+      "tier": "T2",
+      "maxInitialLevel": "RED",
+      "reviewLog": [
+        {
+          "role": "author",
+          "agent": "Antigravity",
+          "date": "2026-12-18",
+          "outcome": "drafted",
+          "criticalFindingsRemaining": 0,
+          "disagreementsResolved": [],
+          "notes": "Soạn Phiếu quy phạm 10 chiều (T2) từ bản .docx gốc trong kho Drive 16_Lao động và việc làm; chờ đối khớp bảng đọc luật mù độc lập của Claude."
+        }
+      ],
+      "dim1_validity": {
+        "primaryCitations": [
+          "BLLD-45-2019:D25",
+          "LUAT-DN-67-VBHN-2025:D4.K24",
+          "ND-283-2026:D16.K2.b",
+          "ND-283-2026:D16.K3.a",
+          "ND-283-2026:D7.K1"
+        ],
+        "verbatimQuotes": [
+          {
+            "citationKey": "BLLD-45-2019:D25",
+            "sourceFile": "01-BỘ LUẬT_45-2019-QH14_2019-11-20_Lao động_333670.docx",
+            "quote": "Thời gian thử việc do hai bên thỏa thuận căn cứ vào tính chất và mức độ phức tạp của công việc nhưng chỉ được thử việc một lần đối với một công việc và bảo đảm điều kiện sau đây:\n1. Không quá 180 ngày đối với công việc của người quản lý doanh nghiệp theo quy định của Luật Doanh nghiệp, Luật Quản lý, sử dụng vốn nhà nước đầu tư vào sản xuất, kinh doanh tại doanh nghiệp;\n2. Không quá 60 ngày đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật từ cao đẳng trở lên;\n3. Không quá 30 ngày đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ;\n4. Không quá 06 ngày làm việc đối với công việc khác."
+          },
+          {
+            "citationKey": "LUAT-DN-67-VBHN-2025:D4.K24",
+            "sourceFile": "01-LUẬT_67-VBHN-VPQH_2025-08-15_Doanh nghiệp (hợp nhất)_671127.docx",
+            "quote": "24. Người quản lý doanh nghiệp là người quản lý doanh nghiệp tư nhân và người quản lý công ty, bao gồm chủ doanh nghiệp tư nhân, thành viên hợp danh, Chủ tịch Hội đồng thành viên, thành viên Hội đồng thành viên, Chủ tịch công ty, Chủ tịch Hội đồng quản trị, thành viên Hội đồng quản trị, Giám đốc hoặc Tổng giám đốc và cá nhân giữ chức danh quản lý khác theo quy định tại Điều lệ công ty."
+          },
+          {
+            "citationKey": "ND-283-2026:D16.K2.b",
+            "sourceFile": "02-NĐ_283-2026-NĐ-CP_2026-07-15_Xử phạt VPHC về lao động, BHXH, người lao động làm việc ở nước ngoài_642116.docx",
+            "quote": "2. Phạt tiền từ 2.000.000 đồng đến 5.000.000 đồng đối với người sử dụng lao động có một trong các hành vi sau đây:\na) Yêu cầu người lao động thử việc quá 01 lần đối với một công việc;\nb) Thử việc quá thời gian thỏa thuận hoặc vượt quá điều kiện quy định tại Điều 25 của Bộ luật Lao động;"
+          },
+          {
+            "citationKey": "ND-283-2026:D16.K3.a",
+            "sourceFile": "02-NĐ_283-2026-NĐ-CP_2026-07-15_Xử phạt VPHC về lao động, BHXH, người lao động làm việc ở nước ngoài_642116.docx",
+            "quote": "a) Buộc người sử dụng lao động trả đủ tiền lương của công việc đó cho người lao động khi có hành vi vi phạm quy định tại điểm a khoản 1, điểm a, b, c khoản 2 Điều này;"
+          }
+        ],
+        "amendedBy": [],
+        "hierarchyConflictNote": "Điều 25 Bộ luật Lao động số 45/2019/QH14 không bị sửa đổi qua các đợt sửa đổi Bộ luật Lao động đến năm 2026. Khái niệm người quản lý doanh nghiệp tại khoản 1 Điều 25 dẫn chiếu sang khoản 24 Điều 4 Luật Doanh nghiệp (bản hợp nhất số 67/VBHN-VPQH ngày 15/08/2025). Điểm b khoản 2 và điểm a khoản 3 Điều 16 Nghị định số 283/2026/NĐ-CP quy định chế tài xử phạt thống nhất với Điều 25 Bộ luật Lao động."
+      },
+      "dim2_subject": {
+        "coveredSubjects": [
+          "Người sử dụng lao động và người lao động có thỏa thuận thử việc trong hợp đồng lao động hoặc giao kết hợp đồng thử việc"
+        ],
+        "definitionRef": [
+          {
+            "term": "Người quản lý doanh nghiệp",
+            "citationKey": "LUAT-DN-67-VBHN-2025:D4.K24",
+            "summary": "Bao gồm chủ doanh nghiệp tư nhân, thành viên hợp danh, Chủ tịch Hội đồng thành viên, thành viên Hội đồng thành viên, Chủ tịch công ty, Chủ tịch Hội đồng quản trị, thành viên Hội đồng quản trị, Giám đốc hoặc Tổng giám đốc và cá nhân giữ chức danh quản lý khác theo quy định tại Điều lệ công ty."
+          },
+          {
+            "term": "Người lao động",
+            "citationKey": "BLLD-45-2019:D3.K1",
+            "summary": "Người làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng lao động."
+          },
+          {
+            "term": "Người sử dụng lao động",
+            "citationKey": "BLLD-45-2019:D3.K2",
+            "summary": "Doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động làm việc cho mình theo thỏa thuận."
+          }
+        ],
+        "exceptions": [
+          {
+            "citationKey": "BLLD-45-2019:D25.K1",
+            "condition": "Công việc của người quản lý doanh nghiệp theo Luật Doanh nghiệp (hoặc Luật về quản lý vốn nhà nước tại doanh nghiệp) được áp dụng thời gian thử việc tối đa đến 180 ngày (cao hơn trần 60 ngày thông thường)."
+          },
+          {
+            "citationKey": "BLLD-45-2019:D25.K4",
+            "condition": "Khoản 4 Điều 25 tính giới hạn tối đa theo '06 ngày làm việc' (không tính ngày nghỉ hằng tuần, ngày nghỉ lễ), khác với đơn vị 'ngày' (ngày dương lịch) tại các khoản 1, 2 và 3 Điều 25."
+          }
+        ]
+      },
+      "dim3_conductPenaltyMap": {
+        "conductDescription": "Thỏa thuận hoặc áp dụng thời gian thử việc vượt quá trần tương ứng với nhóm công việc tại Điều 25 Bộ luật Lao động (quá 180 ngày với người quản lý doanh nghiệp; quá 60 ngày với công việc cần trình độ từ cao đẳng trở lên; quá 30 ngày với công việc cần trình độ trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ; quá 06 ngày làm việc với công việc khác).",
+        "penaltyTiming": "khi_thuc_hien",
+        "penaltyCitation": "ND-283-2026:D16.K2.b",
+        "penaltyBehaviorExact": "Thử việc quá thời gian thỏa thuận hoặc vượt quá điều kiện quy định tại Điều 25 của Bộ luật Lao động",
+        "invalidityRiskNote": "Phần thời gian thử việc vượt quá giới hạn tối đa tại Điều 25 Bộ luật Lao động có nguy cơ bị tuyên vô hiệu từng phần theo khoản 2 Điều 49 Bộ luật Lao động và người sử dụng lao động bị buộc trả đủ 100% tiền lương của công việc đó theo điểm a khoản 3 Điều 16 Nghị định số 283/2026/NĐ-CP."
+      },
+      "dim4_penaltyStatus": {
+        "penaltyStatus": "verified",
+        "amountSubject": "individual",
+        "hasHeadcountBands": false,
+        "penaltyIndividualVnd": [
+          2000000,
+          5000000
+        ],
+        "penaltyOrgVnd": [
+          4000000,
+          10000000
+        ],
+        "headcountBands": [],
+        "remedialMeasures": [
+          "Buộc người sử dụng lao động trả đủ tiền lương của công việc đó cho người lao động khi có hành vi vi phạm quy định tại điểm b khoản 2 Điều 16 Nghị định số 283/2026/NĐ-CP (điểm a khoản 3 Điều 16)."
+        ],
+        "statusNote": "Mức phạt tại điểm b khoản 2 Điều 16 Nghị định số 283/2026/NĐ-CP là mức đối với cá nhân (hộ kinh doanh, hộ gia đình áp mức cá nhân theo khoản 3 Điều 7): từ 2.000.000 đồng đến 5.000.000 đồng; đối với tổ chức là từ 4.000.000 đồng đến 10.000.000 đồng theo khoản 1 Điều 7."
+      },
+      "dim5_authority": {
+        "currentAuthorities": [
+          "Chủ tịch Ủy ban nhân dân cấp xã (xã, phường, đặc khu)",
+          "Chủ tịch Ủy ban nhân dân cấp tỉnh (tỉnh, thành phố)",
+          "Giám đốc Sở Nội vụ",
+          "Cục trưởng Cục Tiền lương và Bảo hiểm xã hội",
+          "Trưởng đoàn kiểm tra do Cục trưởng Cục Tiền lương và Bảo hiểm xã hội thành lập",
+          "Trưởng đoàn kiểm tra do Bộ trưởng Bộ Nội vụ thành lập",
+          "Người có thẩm quyền xử phạt của Cảnh sát biển (trong phạm vi, lĩnh vực, vùng biển được giao quản lý)"
+        ],
+        "authorityCitations": [
+          "ND-283-2026:D55.K1",
+          "ND-283-2026:D55.K2",
+          "ND-283-2026:D59",
+          "ND-283-2026:D61.K1",
+          "ND-283-2026:D61.K2",
+          "ND-283-2026:D61.K3",
+          "ND-283-2026:D61.K4",
+          "ND-283-2026:D63.K1",
+          "ND-283-2026:D63.K2",
+          "ND-283-2026:D63.K6",
+          "ND-283-2026:D63.K8",
+          "ND-283-2026:D63.K11",
+          "ND-283-2026:D63.K12",
+          "ND-283-2026:D63.K13"
+        ]
+      },
+      "dim6_temporal": {
+        "conductValidFrom": "2021-01-01",
+        "penaltyValidFrom": "2026-09-10",
+        "validTo": null,
+        "transitionalRule": "Theo Điều 67 Nghị định số 283/2026/NĐ-CP, nếu thời gian thử việc vượt giới hạn đã kết thúc trước ngày 10/09/2026 thì áp dụng nghị định xử phạt tại thời điểm vi phạm; nếu đang tiếp diễn qua ngày 10/09/2026 thì áp dụng Nghị định số 283/2026/NĐ-CP.",
+        "watchList": [
+          "WL-HDLD-01"
+        ]
+      },
+      "dim7_technicalBoundary": {
+        "observableEvidence": "Số ngày/tuần/tháng thử việc hoặc cặp ngày bắt đầu - ngày kết thúc thử việc ghi trong hợp đồng thử việc hoặc điều khoản thử việc của hợp đồng lao động.",
+        "requiredProfileInputs": [
+          "jobQualification",
+          "employerType"
+        ],
+        "nonObservableFactors": [
+          "Yêu cầu trình độ chuyên môn thực tế của chức danh công việc theo bản mô tả công việc và Điều lệ công ty (đối với chức danh quản lý khác ngoài Giám đốc/Tổng giám đốc)",
+          "Lịch ngày nghỉ hằng tuần và ngày nghỉ lễ cụ thể của doanh nghiệp khi đếm 06 ngày làm việc tại khoản 4 Điều 25 Bộ luật Lao động"
+        ],
+        "requiresUserNumberConfirmation": true
+      },
+      "dim8_territorial": {
+        "appliesToForeignWorkers": true,
+        "territorialNote": "Áp dụng đối với cả người lao động Việt Nam và người lao động nước ngoài làm việc tại Việt Nam theo khoản 3 Điều 151 Bộ luật Lao động."
+      },
+      "dim9_dualDateEvaluation": {
+        "hasUpcomingThresholdChange": false,
+        "thresholdMilestones": [],
+        "evaluationStrategy": "Bốn bậc trần thời gian thử việc (180 ngày / 60 ngày / 30 ngày / 06 ngày làm việc) giữ nguyên từ ngày 01/01/2021 qua năm 2027; khi ghi theo tháng (ví dụ '02 tháng' từ 01/07 đến 31/08 = 62 ngày > 60 ngày) công cụ tính chính xác tổng số ngày dương lịch theo mốc ngày cụ thể."
+      },
+      "dim10_conductTiming": {
+        "conductTiming": "mixed",
+        "retroactivityNote": "Nếu tại ngày rà soát thời gian thử việc vượt trần vẫn đang diễn ra (hoặc diễn ra sau ngày 10/09/2026) thì áp dụng khung phạt của Nghị định số 283/2026/NĐ-CP; nếu đợt thử việc đã kết thúc hoàn toàn trước ngày 10/09/2026 thì không áp hồi tố Nghị định số 283/2026/NĐ-CP theo khoản 1 Điều 67."
+      },
+      "counterExamples": [
+        {
+          "caseId": "TV-02-CE01",
+          "scenario": "Hợp đồng với nhân viên tạp vụ (jobQualification = Công việc khác, lịch làm việc thứ Hai đến thứ Sáu) ghi thử việc từ thứ Tư ngày 04/03/2026 đến hết thứ Tư ngày 11/03/2026 (kéo dài 08 ngày dương lịch nhưng trừ thứ Bảy, Chủ nhật chỉ có đúng 06 ngày làm việc).",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Khoản 4 Điều 25 Bộ luật Lao động tính theo '06 ngày làm việc', không tính ngày nghỉ cuối tuần nên 06 ngày làm việc trong 08 ngày dương lịch là hoàn toàn hợp pháp."
+        },
+        {
+          "caseId": "TV-02-CE02",
+          "scenario": "Hợp đồng lao động với Giám đốc điều hành (Tổng giám đốc) quy định tại Điều lệ công ty (jobQualification = Người quản lý doanh nghiệp) thỏa thuận thời gian thử việc 180 ngày.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Khoản 1 Điều 25 Bộ luật Lao động và khoản 24 Điều 4 Luật Doanh nghiệp cho phép thử việc tối đa không quá 180 ngày đối với công việc của người quản lý doanh nghiệp."
+        },
+        {
+          "caseId": "TV-02-CE03",
+          "scenario": "Hợp đồng với Kỹ sư công nghệ thông tin cần trình độ đại học (jobQualification = Từ cao đẳng trở lên) thỏa thuận thử việc 02 tháng từ ngày 01/02/2026 đến hết ngày 31/03/2026 (tổng cộng 59 ngày dương lịch).",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Tổng số ngày dương lịch thực tế là 59 ngày, không vượt quá giới hạn 60 ngày tại khoản 2 Điều 25 Bộ luật Lao động."
+        },
+        {
+          "caseId": "TV-02-CE04",
+          "scenario": "Hợp đồng thử việc cho chức danh 'Trưởng phòng Kinh doanh' ghi thời gian thử việc 90 ngày nhưng người dùng bỏ trống chưa khai trường jobQualification (chưa rõ Điều lệ công ty có quy định Trưởng phòng là người quản lý doanh nghiệp hay không).",
+          "expectedOutcome": "downgrade_to_gray",
+          "legalReason": "Trần thử việc phụ thuộc trực tiếp vào biến hồ sơ jobQualification (60 ngày nếu chỉ cần cao đẳng trở lên, 180 ngày nếu là người quản lý doanh nghiệp theo Điều lệ công ty); khi chưa khai jobQualification thì bắt buộc hạ xuống mức Xám theo Mục 5.2 Kế hoạch v1.0."
+        }
+      ]
+    },
+    {
+      "ruleId": "TV-03",
+      "title": "Tiền lương trong thời gian thử việc thấp hơn 85% mức lương của công việc đó",
+      "group": "A",
+      "tier": "T2",
+      "maxInitialLevel": "RED",
+      "reviewLog": [
+        {
+          "role": "author",
+          "agent": "Antigravity",
+          "date": "2026-12-18",
+          "outcome": "drafted",
+          "criticalFindingsRemaining": 0,
+          "disagreementsResolved": [],
+          "notes": "Soạn Phiếu quy phạm 10 chiều (T2) từ bản .docx gốc trong kho Drive 16_Lao động và việc làm; chờ đối khớp bảng đọc luật mù độc lập của Claude."
+        }
+      ],
+      "dim1_validity": {
+        "primaryCitations": [
+          "BLLD-45-2019:D26",
+          "BLLD-45-2019:D90.K1",
+          "TT-10-2020:D3.K5.a",
+          "ND-283-2026:D16.K2.c",
+          "ND-283-2026:D16.K3.a",
+          "ND-283-2026:D7.K1"
+        ],
+        "verbatimQuotes": [
+          {
+            "citationKey": "BLLD-45-2019:D26",
+            "sourceFile": "01-BỘ LUẬT_45-2019-QH14_2019-11-20_Lao động_333670.docx",
+            "quote": "Tiền lương của người lao động trong thời gian thử việc do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó."
+          },
+          {
+            "citationKey": "BLLD-45-2019:D90.K1",
+            "sourceFile": "01-BỘ LUẬT_45-2019-QH14_2019-11-20_Lao động_333670.docx",
+            "quote": "1. Tiền lương là số tiền mà người sử dụng lao động trả cho người lao động theo thỏa thuận để thực hiện công việc, bao gồm mức lương theo công việc hoặc chức danh, phụ cấp lương và các khoản bổ sung khác."
+          },
+          {
+            "citationKey": "ND-283-2026:D16.K2.c",
+            "sourceFile": "02-NĐ_283-2026-NĐ-CP_2026-07-15_Xử phạt VPHC về lao động, BHXH, người lao động làm việc ở nước ngoài_642116.docx",
+            "quote": "c) Trả lương thử việc thấp hơn thỏa thuận hoặc thấp hơn 85% mức lương của công việc đó;"
+          },
+          {
+            "citationKey": "ND-283-2026:D16.K3.a",
+            "sourceFile": "02-NĐ_283-2026-NĐ-CP_2026-07-15_Xử phạt VPHC về lao động, BHXH, người lao động làm việc ở nước ngoài_642116.docx",
+            "quote": "a) Buộc người sử dụng lao động trả đủ tiền lương của công việc đó cho người lao động khi có hành vi vi phạm quy định tại điểm a khoản 1, điểm a, b, c khoản 2 Điều này;"
+          }
+        ],
+        "amendedBy": [],
+        "hierarchyConflictNote": "Điều 26 Bộ luật Lao động số 45/2019/QH14 giữ nguyên hiệu lực qua các đợt sửa đổi Bộ luật Lao động đến năm 2026. Điểm c khoản 2 và điểm a khoản 3 Điều 16 Nghị định số 283/2026/NĐ-CP quy định phạt tiền và buộc trả đủ 100% tiền lương của công việc đó đối với hành vi trả lương thử việc thấp hơn 85% mức lương của công việc, hoàn toàn thống nhất với Bộ luật Lao động."
+      },
+      "dim2_subject": {
+        "coveredSubjects": [
+          "Người sử dụng lao động và người lao động có thỏa thuận thử việc trong hợp đồng lao động hoặc giao kết hợp đồng thử việc"
+        ],
+        "definitionRef": [
+          {
+            "term": "Tiền lương và mức lương theo công việc hoặc chức danh",
+            "citationKey": "BLLD-45-2019:D90.K1",
+            "summary": "Tiền lương bao gồm mức lương theo công việc hoặc chức danh, phụ cấp lương và các khoản bổ sung khác; tỷ lệ 85% tại Điều 26 tính trên mức lương của công việc đó."
+          },
+          {
+            "term": "Mức lương theo công việc hoặc chức danh trong hợp đồng",
+            "citationKey": "TT-10-2020:D3.K5.a",
+            "summary": "Mức lương tính theo thời gian của công việc hoặc chức danh theo thang lương, bảng lương do người sử dụng lao động xây dựng theo Điều 93 Bộ luật Lao động."
+          },
+          {
+            "term": "Người sử dụng lao động",
+            "citationKey": "BLLD-45-2019:D3.K2",
+            "summary": "Doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động làm việc cho mình theo thỏa thuận."
+          }
+        ],
+        "exceptions": [
+          {
+            "citationKey": "BLLD-45-2019:D26",
+            "condition": "Hai bên thỏa thuận mức lương thử việc cao hơn 85% (ví dụ 90% hoặc 100% mức lương của công việc đó) là thỏa thuận có lợi hơn cho người lao động, hoàn toàn hợp pháp."
+          }
+        ]
+      },
+      "dim3_conductPenaltyMap": {
+        "conductDescription": "Quy định trong hợp đồng mức tiền lương thử việc theo tỷ lệ phần trăm dưới 85% mức lương của công việc đó (ví dụ 70%, 75%, 80%) hoặc ghi hai con số tiền lương thử việc và mức lương chính thức của công việc mà tỷ lệ lương thử việc chia cho mức lương công việc nhỏ hơn 85%.",
+        "penaltyTiming": "khi_thuc_hien",
+        "penaltyCitation": "ND-283-2026:D16.K2.c",
+        "penaltyBehaviorExact": "Trả lương thử việc thấp hơn thỏa thuận hoặc thấp hơn 85% mức lương của công việc đó",
+        "invalidityRiskNote": "Điều khoản ấn định tiền lương thử việc dưới 85% mức lương của công việc vi phạm mức sàn luật định tại Điều 26 Bộ luật Lao động, có nguy cơ bị tuyên bố vô hiệu từng phần theo khoản 2 Điều 49 Bộ luật Lao động và buộc trả đủ 100% tiền lương của công việc đó theo điểm a khoản 3 Điều 16 Nghị định số 283/2026/NĐ-CP."
+      },
+      "dim4_penaltyStatus": {
+        "penaltyStatus": "verified",
+        "amountSubject": "individual",
+        "hasHeadcountBands": false,
+        "penaltyIndividualVnd": [
+          2000000,
+          5000000
+        ],
+        "penaltyOrgVnd": [
+          4000000,
+          10000000
+        ],
+        "headcountBands": [],
+        "remedialMeasures": [
+          "Buộc người sử dụng lao động trả đủ tiền lương của công việc đó cho người lao động khi có hành vi vi phạm quy định tại điểm c khoản 2 Điều 16 Nghị định số 283/2026/NĐ-CP (điểm a khoản 3 Điều 16)."
+        ],
+        "statusNote": "Mức phạt tại điểm c khoản 2 Điều 16 Nghị định số 283/2026/NĐ-CP tính đối với cá nhân (hộ kinh doanh, hộ gia đình áp mức cá nhân theo khoản 3 Điều 7): từ 2.000.000 đồng đến 5.000.000 đồng; đối với tổ chức là từ 4.000.000 đồng đến 10.000.000 đồng theo khoản 1 Điều 7. Lưu ý biện pháp khắc phục buộc trả đủ 100% tiền lương của công việc đó (không chỉ bù phần chênh lên 85%)."
+      },
+      "dim5_authority": {
+        "currentAuthorities": [
+          "Chủ tịch Ủy ban nhân dân cấp xã (xã, phường, đặc khu)",
+          "Chủ tịch Ủy ban nhân dân cấp tỉnh (tỉnh, thành phố)",
+          "Giám đốc Sở Nội vụ",
+          "Cục trưởng Cục Tiền lương và Bảo hiểm xã hội",
+          "Trưởng đoàn kiểm tra do Cục trưởng Cục Tiền lương và Bảo hiểm xã hội thành lập",
+          "Trưởng đoàn kiểm tra do Bộ trưởng Bộ Nội vụ thành lập",
+          "Người có thẩm quyền xử phạt của Cảnh sát biển (trong phạm vi, lĩnh vực, vùng biển được giao quản lý)"
+        ],
+        "authorityCitations": [
+          "ND-283-2026:D55.K1",
+          "ND-283-2026:D55.K2",
+          "ND-283-2026:D59",
+          "ND-283-2026:D61.K1",
+          "ND-283-2026:D61.K2",
+          "ND-283-2026:D61.K3",
+          "ND-283-2026:D61.K4",
+          "ND-283-2026:D63.K1",
+          "ND-283-2026:D63.K2",
+          "ND-283-2026:D63.K6",
+          "ND-283-2026:D63.K8",
+          "ND-283-2026:D63.K11",
+          "ND-283-2026:D63.K12",
+          "ND-283-2026:D63.K13"
+        ]
+      },
+      "dim6_temporal": {
+        "conductValidFrom": "2021-01-01",
+        "penaltyValidFrom": "2026-09-10",
+        "validTo": null,
+        "transitionalRule": "Theo Điều 67 Nghị định số 283/2026/NĐ-CP, nếu việc trả lương thử việc dưới 85% đã chấm dứt trước ngày 10/09/2026 thì áp dụng nghị định xử phạt có hiệu lực tại thời điểm trả lương; nếu kỳ trả lương thử việc diễn ra từ ngày 10/09/2026 trở đi thì áp dụng Nghị định số 283/2026/NĐ-CP.",
+        "watchList": [
+          "WL-HDLD-01"
+        ]
+      },
+      "dim7_technicalBoundary": {
+        "observableEvidence": "Tỷ lệ phần trăm lương thử việc ghi rõ nhỏ hơn 85% (ví dụ '80% mức lương chính thức') hoặc cặp số tiền lương thử việc và mức lương chính thức theo công việc/chức danh có tỷ số dưới 0,85.",
+        "requiredProfileInputs": [
+          "employerType"
+        ],
+        "nonObservableFactors": [
+          "Mức lương chính thức của công việc trong thang lương, bảng lương nội bộ của doanh nghiệp khi hợp đồng thử việc độc lập chỉ ghi một con số tiền lương thử việc tuyệt đối mà không ghi mức lương chính thức"
+        ],
+        "requiresUserNumberConfirmation": true
+      },
+      "dim8_territorial": {
+        "appliesToForeignWorkers": true,
+        "territorialNote": "Áp dụng cho cả người lao động Việt Nam và người lao động nước ngoài làm việc tại Việt Nam (kể cả trường hợp lương của người lao động nước ngoài ghi bằng ngoại tệ theo khoản 2 Điều 95 Bộ luật Lao động thì tỷ lệ lương thử việc vẫn phải đạt tối thiểu 85%)."
+      },
+      "dim9_dualDateEvaluation": {
+        "hasUpcomingThresholdChange": false,
+        "thresholdMilestones": [],
+        "evaluationStrategy": "Ngưỡng sàn 85% mức lương của công việc giữ nguyên từ ngày 01/01/2021 và không thay đổi qua năm 2027; kiểm tra đồng nhất tại cả effectiveDate và reviewDate."
+      },
+      "dim10_conductTiming": {
+        "conductTiming": "mixed",
+        "retroactivityNote": "Hành vi bị xử phạt là hành vi trả lương thử việc thấp hơn 85% khi thực hiện; đối với đợt thử việc đã kết thúc trả lương trước ngày 10/09/2026 thì không áp hồi tố khung phạt của Nghị định số 283/2026/NĐ-CP theo khoản 1 Điều 67."
+      },
+      "counterExamples": [
+        {
+          "caseId": "TV-03-CE01",
+          "scenario": "Hợp đồng lao động ghi mức lương theo công việc là 10.000.000 đồng/tháng; trong thời gian thử việc 60 ngày, tiền lương thử việc là 8.500.000 đồng/tháng (đúng bằng 85%).",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Mức 8.500.000 đồng/tháng đạt đúng sàn tối thiểu 85% của 10.000.000 đồng/tháng theo Điều 26 Bộ luật Lao động."
+        },
+        {
+          "caseId": "TV-03-CE02",
+          "scenario": "Hợp đồng ghi mức lương theo chức danh là 10.000.000 đồng/tháng, khoản hỗ trợ ăn ca và xăng xe áp dụng cho nhân viên chính thức là 1.800.000 đồng/tháng (ghi ở mục chế độ phúc lợi riêng); tiền lương thử việc là 8.500.000 đồng/tháng.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Theo Điều 26 Bộ luật Lao động và khoản 5 Điều 3 Thông tư số 10/2020/TT-BLĐTBXH, tỷ lệ 85% đối chiếu với mức lương của công việc/chức danh (10.000.000 đồng), không cộng gộp các khoản phúc lợi ăn ca, xăng xe ghi mục riêng để báo nhầm."
+        },
+        {
+          "caseId": "TV-03-CE03",
+          "scenario": "Hợp đồng thử việc độc lập chỉ ghi một con số 'Tiền lương trong thời gian thử việc: 9.000.000 đồng/tháng' mà không nêu mức lương chính thức của công việc đó trong văn bản.",
+          "expectedOutcome": "downgrade_to_gray",
+          "legalReason": "Văn bản không có mức lương chính thức của công việc làm mẫu số để tính tỷ lệ phần trăm; công cụ hạ xuống mức Xám nhắc đối chiếu với thang lương, bảng lương của doanh nghiệp."
+        },
+        {
+          "caseId": "TV-03-CE04",
+          "scenario": "Bản mẫu hợp đồng để trống trường tỷ lệ lương thử việc dạng PLACEHOLDER_BLANK ('Lương thử việc hưởng ...% mức lương chính thức').",
+          "expectedOutcome": "downgrade_to_gray",
+          "legalReason": "Trường số liệu đang là chỗ trống mẫu PLACEHOLDER_BLANK nên hạ xuống mức Xám để người dùng điền và xác nhận."
+        }
+      ]
+    },
+    {
+      "ruleId": "TV-04",
+      "title": "Yêu cầu thử việc quá 01 lần đối với một công việc hoặc kéo dài, gia hạn thử việc",
+      "group": "C",
+      "tier": "T2",
+      "maxInitialLevel": "YELLOW",
+      "reviewLog": [
+        {
+          "role": "author",
+          "agent": "Antigravity",
+          "date": "2026-12-18",
+          "outcome": "drafted",
+          "criticalFindingsRemaining": 0,
+          "disagreementsResolved": [],
+          "notes": "Soạn Phiếu quy phạm 10 chiều (T2) từ bản .docx gốc trong kho Drive 16_Lao động và việc làm; chờ đối khớp bảng đọc luật mù độc lập của Claude."
+        }
+      ],
+      "dim1_validity": {
+        "primaryCitations": [
+          "BLLD-45-2019:D25",
+          "BLLD-45-2019:D27.K1",
+          "ND-283-2026:D16.K2.a",
+          "ND-283-2026:D16.K2.b",
+          "ND-283-2026:D16.K3.a",
+          "ND-283-2026:D7.K1"
+        ],
+        "verbatimQuotes": [
+          {
+            "citationKey": "BLLD-45-2019:D25",
+            "sourceFile": "01-BỘ LUẬT_45-2019-QH14_2019-11-20_Lao động_333670.docx",
+            "quote": "Thời gian thử việc do hai bên thỏa thuận căn cứ vào tính chất và mức độ phức tạp của công việc nhưng chỉ được thử việc một lần đối với một công việc và bảo đảm điều kiện sau đây:"
+          },
+          {
+            "citationKey": "BLLD-45-2019:D27.K1",
+            "sourceFile": "01-BỘ LUẬT_45-2019-QH14_2019-11-20_Lao động_333670.docx",
+            "quote": "Trường hợp thử việc đạt yêu cầu thì người sử dụng lao động tiếp tục thực hiện hợp đồng lao động đã giao kết đối với trường hợp thỏa thuận thử việc trong hợp đồng lao động hoặc phải giao kết hợp đồng lao động đối với trường hợp giao kết hợp đồng thử việc.\nTrường hợp thử việc không đạt yêu cầu thì chấm dứt hợp đồng lao động đã giao kết hoặc hợp đồng thử việc."
+          },
+          {
+            "citationKey": "ND-283-2026:D16.K2.a",
+            "sourceFile": "02-NĐ_283-2026-NĐ-CP_2026-07-15_Xử phạt VPHC về lao động, BHXH, người lao động làm việc ở nước ngoài_642116.docx",
+            "quote": "2. Phạt tiền từ 2.000.000 đồng đến 5.000.000 đồng đối với người sử dụng lao động có một trong các hành vi sau đây:\na) Yêu cầu người lao động thử việc quá 01 lần đối với một công việc;\nb) Thử việc quá thời gian thỏa thuận hoặc vượt quá điều kiện quy định tại Điều 25 của Bộ luật Lao động;"
+          },
+          {
+            "citationKey": "ND-283-2026:D16.K3.a",
+            "sourceFile": "02-NĐ_283-2026-NĐ-CP_2026-07-15_Xử phạt VPHC về lao động, BHXH, người lao động làm việc ở nước ngoài_642116.docx",
+            "quote": "a) Buộc người sử dụng lao động trả đủ tiền lương của công việc đó cho người lao động khi có hành vi vi phạm quy định tại điểm a khoản 1, điểm a, b, c khoản 2 Điều này;"
+          }
+        ],
+        "amendedBy": [],
+        "hierarchyConflictNote": "Đoạn mở đầu Điều 25 và khoản 1 Điều 27 Bộ luật Lao động số 45/2019/QH14 chỉ cho phép thử việc 01 lần đối với một công việc và khi kết thúc chỉ có hai phương án pháp lý (tiếp tục/giao kết hợp đồng lao động hoặc chấm dứt), không cho phép ký thử việc lần hai hay gia hạn thử việc. Điểm a, điểm b khoản 2 và điểm a khoản 3 Điều 16 Nghị định số 283/2026/NĐ-CP quy định cùng một khung chế tài và biện pháp khắc phục thống nhất hoàn toàn với Bộ luật Lao động."
+      },
+      "dim2_subject": {
+        "coveredSubjects": [
+          "Người sử dụng lao động và người lao động giao kết hợp đồng thử việc, phụ lục kéo dài thử việc hoặc điều khoản thử việc trong hợp đồng lao động"
+        ],
+        "definitionRef": [
+          {
+            "term": "Nguyên tắc thử việc một lần đối với một công việc",
+            "citationKey": "BLLD-45-2019:D25",
+            "summary": "Thời gian thử việc do hai bên thỏa thuận căn cứ vào tính chất và mức độ phức tạp của công việc nhưng chỉ được thử việc một lần đối với một công việc."
+          },
+          {
+            "term": "Người lao động",
+            "citationKey": "BLLD-45-2019:D3.K1",
+            "summary": "Người làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng lao động."
+          },
+          {
+            "term": "Người sử dụng lao động",
+            "citationKey": "BLLD-45-2019:D3.K2",
+            "summary": "Doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động làm việc cho mình theo thỏa thuận."
+          }
+        ],
+        "exceptions": [
+          {
+            "citationKey": "BLLD-45-2019:D25",
+            "condition": "Người lao động chuyển sang đảm nhận một vị trí công việc mới khác hẳn công việc đã thử việc trước đó tại cùng doanh nghiệp thì hai bên có thể thỏa thuận thử việc 01 lần đối với công việc mới đó."
+          }
+        ]
+      },
+      "dim3_conductPenaltyMap": {
+        "conductDescription": "Quy định trong hợp đồng cho phép người sử dụng lao động gia hạn/kéo dài thời gian thử việc khi chưa đạt yêu cầu, ký hợp đồng thử việc lần thứ hai cho cùng một công việc, hoặc vừa ký hợp đồng thử việc trước đó vừa đặt thêm điều khoản thử việc lại trong hợp đồng lao động chính thức cho cùng công việc.",
+        "penaltyTiming": "khi_thuc_hien",
+        "penaltyCitation": "ND-283-2026:D16.K2.a",
+        "penaltyBehaviorExact": "Yêu cầu người lao động thử việc quá 01 lần đối với một công việc",
+        "invalidityRiskNote": "Điều khoản cho phép thử việc lần thứ hai hoặc gia hạn thêm thời gian thử việc đối với cùng một công việc trái với Điều 25 và khoản 1 Điều 27 Bộ luật Lao động, có nguy cơ bị tuyên vô hiệu từng phần theo khoản 2 Điều 49 Bộ luật Lao động và buộc trả đủ 100% tiền lương của công việc đó."
+      },
+      "dim4_penaltyStatus": {
+        "penaltyStatus": "verified",
+        "amountSubject": "individual",
+        "hasHeadcountBands": false,
+        "penaltyIndividualVnd": [
+          2000000,
+          5000000
+        ],
+        "penaltyOrgVnd": [
+          4000000,
+          10000000
+        ],
+        "headcountBands": [],
+        "remedialMeasures": [
+          "Buộc người sử dụng lao động trả đủ tiền lương của công việc đó cho người lao động khi có hành vi vi phạm quy định tại điểm a, điểm b khoản 2 Điều 16 Nghị định số 283/2026/NĐ-CP (điểm a khoản 3 Điều 16)."
+        ],
+        "statusNote": "Điểm a khoản 2 Điều 16 (thử việc quá 01 lần đối với một công việc) và điểm b khoản 2 Điều 16 (thử việc quá thời gian thỏa thuận hoặc vượt quá điều kiện tại Điều 25) cùng nằm trong một khung phạt tiền cá nhân từ 2.000.000 đồng đến 5.000.000 đồng (tổ chức từ 4.000.000 đồng đến 10.000.000 đồng theo khoản 1 Điều 7; hộ kinh doanh áp mức cá nhân theo khoản 3 Điều 7)."
+      },
+      "dim5_authority": {
+        "currentAuthorities": [
+          "Chủ tịch Ủy ban nhân dân cấp xã (xã, phường, đặc khu)",
+          "Chủ tịch Ủy ban nhân dân cấp tỉnh (tỉnh, thành phố)",
+          "Giám đốc Sở Nội vụ",
+          "Cục trưởng Cục Tiền lương và Bảo hiểm xã hội",
+          "Trưởng đoàn kiểm tra do Cục trưởng Cục Tiền lương và Bảo hiểm xã hội thành lập",
+          "Trưởng đoàn kiểm tra do Bộ trưởng Bộ Nội vụ thành lập",
+          "Người có thẩm quyền xử phạt của Cảnh sát biển (trong phạm vi, lĩnh vực, vùng biển được giao quản lý)"
+        ],
+        "authorityCitations": [
+          "ND-283-2026:D55.K1",
+          "ND-283-2026:D55.K2",
+          "ND-283-2026:D59",
+          "ND-283-2026:D61.K1",
+          "ND-283-2026:D61.K2",
+          "ND-283-2026:D61.K3",
+          "ND-283-2026:D61.K4",
+          "ND-283-2026:D63.K1",
+          "ND-283-2026:D63.K2",
+          "ND-283-2026:D63.K6",
+          "ND-283-2026:D63.K8",
+          "ND-283-2026:D63.K11",
+          "ND-283-2026:D63.K12",
+          "ND-283-2026:D63.K13"
+        ]
+      },
+      "dim6_temporal": {
+        "conductValidFrom": "2021-01-01",
+        "penaltyValidFrom": "2026-09-10",
+        "validTo": null,
+        "transitionalRule": "Theo Điều 67 Nghị định số 283/2026/NĐ-CP, nếu đợt thử việc lần hai hoặc gia hạn thử việc đã kết thúc trước ngày 10/09/2026 thì áp dụng nghị định xử phạt tại thời điểm vi phạm; nếu đang tiếp diễn từ ngày 10/09/2026 trở đi thì áp dụng Nghị định số 283/2026/NĐ-CP.",
+        "watchList": [
+          "WL-HDLD-01"
+        ]
+      },
+      "dim7_technicalBoundary": {
+        "observableEvidence": "Câu chữ trong hợp đồng cho phép 'gia hạn thử việc', 'kéo dài thời gian thử việc thêm ... ngày', 'thử việc lần 2', hoặc hợp đồng lao động vừa viện dẫn hợp đồng thử việc đã hoàn thành cho cùng chức danh vừa quy định thử việc tiếp.",
+        "requiredProfileInputs": [
+          "employerType"
+        ],
+        "nonObservableFactors": [
+          "Lịch sử người lao động đã từng ký hợp đồng thử việc trước đó cho cùng công việc nếu hợp đồng hiện tại không nhắc tới hợp đồng thử việc cũ",
+          "Sự khác biệt thực chất về bản chất chuyên môn giữa chức danh cũ và chức danh mới trong cùng doanh nghiệp"
+        ],
+        "requiresUserNumberConfirmation": false
+      },
+      "dim8_territorial": {
+        "appliesToForeignWorkers": true,
+        "territorialNote": "Áp dụng đối với cả người lao động Việt Nam và người lao động nước ngoài làm việc tại Việt Nam."
+      },
+      "dim9_dualDateEvaluation": {
+        "hasUpcomingThresholdChange": false,
+        "thresholdMilestones": [],
+        "evaluationStrategy": "Nguyên tắc chỉ được thử việc 01 lần đối với một công việc không thay đổi từ ngày 01/01/2021 qua năm 2027; đánh giá đồng nhất tại cả effectiveDate và reviewDate."
+      },
+      "dim10_conductTiming": {
+        "conductTiming": "mixed",
+        "retroactivityNote": "Hành vi yêu cầu người lao động thử việc quá 01 lần hoặc thử việc quá thời gian thỏa thuận là hành vi khi thực hiện; nếu đã kết thúc trước ngày 10/09/2026 thì không áp hồi tố khung phạt của Nghị định số 283/2026/NĐ-CP theo khoản 1 Điều 67."
+      },
+      "counterExamples": [
+        {
+          "caseId": "TV-04-CE01",
+          "scenario": "Hợp đồng lao động chính thức mở đầu bằng câu: 'Căn cứ thông báo đạt yêu cầu của Hợp đồng thử việc số 12/2026/HĐTV, hai bên thống nhất giao kết Hợp đồng lao động xác định thời hạn 12 tháng; không áp dụng thử việc'.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Việc nhắc lại Hợp đồng thử việc cũ đã đạt yêu cầu để ký tiếp Hợp đồng lao động chính thức không thử việc lại là đúng quy trình tại khoản 1 Điều 27 Bộ luật Lao động."
+        },
+        {
+          "caseId": "TV-04-CE02",
+          "scenario": "Thỏa thuận ghi rõ người lao động chuyển từ vị trí Nhân viên Lễ tân sang ứng tuyển vị trí mới là Chuyên viên Phân tích Dữ liệu và áp dụng thời gian thử việc 60 ngày cho công việc mới.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Điều 25 Bộ luật Lao động giới hạn thử việc 01 lần 'đối với một công việc'; khi chuyển sang một công việc hoàn toàn khác thì thỏa thuận thử việc 01 lần cho công việc mới không vi phạm điều cấm."
+        },
+        {
+          "caseId": "TV-04-CE03",
+          "scenario": "Hợp đồng thử việc ghi câu phủ định: 'Thời gian thử việc là 60 ngày kể từ ngày 01/10/2026, chỉ áp dụng 01 lần và không gia hạn thời gian thử việc'.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Câu phủ định cam kết không gia hạn thử việc tuân thủ đúng Điều 25 Bộ luật Lao động."
+        },
+        {
+          "caseId": "TV-04-CE04",
+          "scenario": "Hợp đồng lao động chính thức quy định định kỳ 06 tháng Công ty tổ chức đánh giá mức độ hoàn thành công việc để xét nâng lương hoặc thưởng KPI (vẫn trả 100% lương chính thức).",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Đánh giá hiệu quả công việc định kỳ trong quá trình thực hiện hợp đồng lao động chính thức không phải là thử việc lần thứ hai."
+        }
+      ]
+    },
+    {
+      "ruleId": "LG-01",
+      "title": "Mức lương theo công việc hoặc chức danh thấp hơn mức lương tối thiểu vùng (tháng hoặc giờ) theo mốc hiệu lực và mốc rà soát",
+      "group": "A",
+      "tier": "T2",
+      "maxInitialLevel": "RED",
+      "reviewLog": [
+        {
+          "role": "author",
+          "agent": "Antigravity",
+          "date": "2026-12-18",
+          "outcome": "drafted",
+          "criticalFindingsRemaining": 0,
+          "disagreementsResolved": [],
+          "notes": "Soạn Phiếu quy phạm 10 chiều (T2) từ bản .docx gốc trong kho Drive 16_Lao động và việc làm; chờ đối khớp bảng đọc luật mù độc lập của Claude."
+        }
+      ],
+      "dim1_validity": {
+        "primaryCitations": [
+          "BLLD-45-2019:D90.K1",
+          "BLLD-45-2019:D90.K2",
+          "BLLD-45-2019:D91.K2",
+          "ND-293-2025:D3.K1",
+          "ND-293-2025:D3.K3",
+          "ND-293-2025:D4",
+          "ND-293-2025:D5.K1",
+          "ND-399-2026:D3.K1",
+          "ND-399-2026:D3.K3",
+          "ND-399-2026:D4",
+          "ND-399-2026:D5.K1",
+          "ND-399-2026:D5.K2",
+          "ND-399-2026:D5.K3",
+          "ND-283-2026:D23.K3",
+          "ND-283-2026:D23.K5.a",
+          "ND-283-2026:D7.K1"
+        ],
+        "verbatimQuotes": [
+          {
+            "citationKey": "BLLD-45-2019:D90.K2",
+            "sourceFile": "01-BỘ LUẬT_45-2019-QH14_2019-11-20_Lao động_333670.docx",
+            "quote": "2. Mức lương theo công việc hoặc chức danh không được thấp hơn mức lương tối thiểu."
+          },
+          {
+            "citationKey": "ND-293-2025:D3.K1",
+            "sourceFile": "02-NĐ_293-2025-NĐ-CP_2025-11-10_Mức lương tối thiểu người lao động (hết hiệu lực từ 2027-01-01)_665866.docx",
+            "quote": "1. Quy định mức lương tối thiểu tháng và mức lương tối thiểu giờ đối với người lao động làm việc cho người sử dụng lao động theo vùng như sau:\nVùng\nMức lương tối thiểu tháng (Đơn vị: đồng/tháng)\nMức lương tối thiểu giờ (Đơn vị: đồng/giờ)\nVùng I\n5.310.000\n25.500\nVùng II\n4.730.000\n22.700\nVùng III\n4.140.000\n20.000\nVùng IV\n3.700.000\n17.800"
+          },
+          {
+            "citationKey": "ND-399-2026:D3.K1",
+            "sourceFile": "02-NĐ_399-2026-NĐ-CP_2026-11-02_Mức lương tối thiểu người lao động (hiệu lực từ 2027-01-01)_731671.docx",
+            "quote": "1. Quy định mức lương tối thiểu tháng và mức lương tối thiểu giờ đối với người lao động làm việc cho người sử dụng lao động theo vùng như sau:\nVùng\nMức lương tối thiểu tháng (Đơn vị: đồng/tháng)\nMức lương tối thiểu giờ (Đơn vị: đồng/giờ)\nVùng I\n5.700.000\n27.400\nVùng II\n5.080.000\n24.400\nVùng III\n4.450.000\n21.400\nVùng IV\n4.040.000\n19.400"
+          },
+          {
+            "citationKey": "ND-399-2026:D3.K3.c",
+            "sourceFile": "02-NĐ_399-2026-NĐ-CP_2026-11-02_Mức lương tối thiểu người lao động (hiệu lực từ 2027-01-01)_731671.docx",
+            "quote": "c) Người sử dụng lao động hoạt động trong khu công nghiệp, khu chế xuất, khu công nghệ cao, khu công nghệ số tập trung, khu kinh tế đặc biệt, khu thương mại tự do, khu nông nghiệp ứng dụng công nghệ cao nằm trên các địa bàn có mức lương tối thiểu khác nhau thì áp dụng theo địa bàn có mức lương tối thiểu cao nhất."
+          },
+          {
+            "citationKey": "ND-399-2026:D4.K1",
+            "sourceFile": "02-NĐ_399-2026-NĐ-CP_2026-11-02_Mức lương tối thiểu người lao động (hiệu lực từ 2027-01-01)_731671.docx",
+            "quote": "1. Mức lương tối thiểu tháng là mức lương thấp nhất làm cơ sở để thỏa thuận và trả lương đối với người lao động áp dụng hình thức trả lương theo tháng, bảo đảm mức lương theo công việc hoặc chức danh của người lao động làm việc đủ thời giờ làm việc bình thường trong tháng và hoàn thành định mức lao động hoặc công việc đã thỏa thuận không được thấp hơn mức lương tối thiểu tháng."
+          },
+          {
+            "citationKey": "ND-399-2026:D5.K1",
+            "sourceFile": "02-NĐ_399-2026-NĐ-CP_2026-11-02_Mức lương tối thiểu người lao động (hiệu lực từ 2027-01-01)_731671.docx",
+            "quote": "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2027.\n2. Nghị định số 293/2025/NĐ-CP ngày 10 tháng 11 năm 2025 của Chính phủ quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động hết hiệu lực kể từ ngày Nghị định này có hiệu lực thi hành."
+          },
+          {
+            "citationKey": "ND-283-2026:D23.K3",
+            "sourceFile": "02-NĐ_283-2026-NĐ-CP_2026-07-15_Xử phạt VPHC về lao động, BHXH, người lao động làm việc ở nước ngoài_642116.docx",
+            "quote": "3. Phạt tiền đối với người sử dụng lao động khi có hành vi trả lương cho người lao động thấp hơn mức lương tối thiểu do Chính phủ quy định theo các mức sau đây:\na) Từ 20.000.000 đồng đến 30.000.000 đồng đối với vi phạm từ 01 người đến 10 người lao động;\nb) Từ 30.000.000 đồng đến 50.000.000 đồng đối với vi phạm từ 11 người đến 50 người lao động;\nc) Từ 50.000.000 đồng đến 75.000.000 đồng đối với vi phạm từ 51 người lao động trở lên."
+          },
+          {
+            "citationKey": "ND-283-2026:D23.K5.a",
+            "sourceFile": "02-NĐ_283-2026-NĐ-CP_2026-07-15_Xử phạt VPHC về lao động, BHXH, người lao động làm việc ở nước ngoài_642116.docx",
+            "quote": "a) Buộc người sử dụng lao động trả đủ tiền lương cộng với khoản tiền lãi của số tiền lương chậm trả, trả thiếu cho người lao động tính theo mức lãi suất tiền gửi không kỳ hạn cao nhất của các ngân hàng thương mại nhà nước công bố tại thời điểm xử phạt đối với hành vi vi phạm quy định tại khoản 2, khoản 3 Điều này;"
+          }
+        ],
+        "amendedBy": [],
+        "hierarchyConflictNote": "Điều 90, Điều 91 Bộ luật Lao động số 45/2019/QH14 giữ nguyên hiệu lực (Luật số 52/2026/QH16 chỉ sửa khoản 2 và bãi bỏ khoản 3 Điều 92 về thành phần Hội đồng tiền lương quốc gia từ ngày 01/03/2027). Theo nguyên tắc văn bản cùng cơ quan ban hành quy định cùng một vấn đề tại Điều 58 Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15 và khoản 1, khoản 2 Điều 5 Nghị định số 399/2026/NĐ-CP: giai đoạn từ 01/01/2026 đến hết 31/12/2026 áp dụng Nghị định số 293/2025/NĐ-CP (Phụ lục regions_nd_293_2025.json); từ ngày 01/01/2027 áp dụng Nghị định số 399/2026/NĐ-CP (Phụ lục regions_nd_399_2026.json)."
+      },
+      "dim2_subject": {
+        "coveredSubjects": [
+          "Người lao động làm việc theo hợp đồng lao động và người sử dụng lao động theo quy định của Bộ luật Lao động (doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ kinh doanh, hộ gia đình, cá nhân)"
+        ],
+        "definitionRef": [
+          {
+            "term": "Tiền lương và mức lương theo công việc hoặc chức danh",
+            "citationKey": "BLLD-45-2019:D90.K1",
+            "summary": "Tiền lương gồm mức lương theo công việc hoặc chức danh, phụ cấp lương và các khoản bổ sung khác; phần so sánh với mức lương tối thiểu là mức lương theo công việc hoặc chức danh (tách riêng phụ cấp lương, khoản bổ sung khác và lương thử việc)."
+          },
+          {
+            "term": "Mức lương tối thiểu",
+            "citationKey": "BLLD-45-2019:D91.K1",
+            "summary": "Mức lương thấp nhất được trả cho người lao động làm công việc giản đơn nhất trong điều kiện lao động bình thường, xác lập theo vùng, ấn định theo tháng và theo giờ."
+          },
+          {
+            "term": "Quy tắc xác định địa bàn vùng theo nơi hoạt động của người sử dụng lao động hoặc chi nhánh",
+            "citationKey": "ND-399-2026:D3.K3",
+            "summary": "Đơn vị, chi nhánh hoạt động ở địa bàn nào áp dụng mức tối thiểu của địa bàn đó; khu công nghiệp, khu chế xuất, khu công nghệ cao, khu công nghệ số tập trung (và từ 01/01/2027 gồm thêm khu kinh tế đặc biệt, khu thương mại tự do, khu nông nghiệp ứng dụng công nghệ cao) nằm trên nhiều địa bàn thì áp theo địa bàn có mức tối thiểu cao nhất."
+          }
+        ],
+        "exceptions": [
+          {
+            "citationKey": "BLLD-45-2019:D26",
+            "condition": "Trong thời gian thử việc hợp pháp, tiền lương thử việc được phép thỏa thuận ở mức tối thiểu bằng 85% mức lương của công việc đó (kiểm tra riêng tại quy tắc TV-03, không báo nhầm LG-01 trên dòng lương thử việc)."
+          },
+          {
+            "citationKey": "ND-399-2026:D4.K2",
+            "condition": "Người lao động làm việc không trọn thời gian hưởng lương theo giờ thì đối chiếu đơn giá giờ với mức lương tối thiểu giờ (không lấy tổng thu nhập bán thời gian trong tháng so với mức lương tối thiểu tháng)."
+          },
+          {
+            "citationKey": "ND-293-2025:D5.K5",
+            "condition": "Trường hợp người lao động tuyển dụng từ ngày 31/12/2025 trở về trước tại địa bàn bị điều chỉnh giảm mức tối thiểu ở Phụ lục Nghị định số 293/2025/NĐ-CP thì tiếp tục được hưởng mức tối thiểu tại ngày 31/12/2025 cho đến khi có quy định mới; các thỏa thuận có lợi hơn như cộng thêm ít nhất 7% cho lao động qua đào tạo nghề tiếp tục thực hiện theo khoản 4 Điều 5 Nghị định số 293/2025/NĐ-CP và khoản 3 Điều 5 Nghị định số 399/2026/NĐ-CP trừ khi có thỏa thuận khác."
+          }
+        ]
+      },
+      "dim3_conductPenaltyMap": {
+        "conductDescription": "Thỏa thuận mức lương chính thức theo công việc hoặc chức danh (hoặc mức lương quy đổi từ lương tuần, ngày, sản phẩm, khoán theo khoản 3 Điều 4 Nghị định số 293/2025/NĐ-CP và Nghị định số 399/2026/NĐ-CP) thấp hơn mức lương tối thiểu tháng hoặc mức lương tối thiểu giờ của vùng nơi người sử dụng lao động/chi nhánh hoạt động.",
+        "penaltyTiming": "khi_thuc_hien",
+        "penaltyCitation": "ND-283-2026:D23.K3",
+        "penaltyBehaviorExact": "trả lương cho người lao động thấp hơn mức lương tối thiểu do Chính phủ quy định",
+        "invalidityRiskNote": "Thỏa thuận mức lương theo công việc hoặc chức danh thấp hơn mức lương tối thiểu vùng trái khoản 2 Điều 90 Bộ luật Lao động nên có nguy cơ bị tuyên bố vô hiệu từng phần theo khoản 2 Điều 49 Bộ luật Lao động, xử lý bù quyền lợi theo khoản 1 Điều 51 và buộc trả đủ lương kèm lãi không kỳ hạn theo điểm a khoản 5 Điều 23 Nghị định số 283/2026/NĐ-CP."
+      },
+      "dim4_penaltyStatus": {
+        "penaltyStatus": "verified",
+        "amountSubject": "individual",
+        "hasHeadcountBands": true,
+        "penaltyIndividualVnd": [
+          20000000,
+          75000000
+        ],
+        "penaltyOrgVnd": [
+          40000000,
+          150000000
+        ],
+        "headcountBands": [
+          {
+            "band": "Từ 01 người đến 10 người lao động (điểm a khoản 3 Điều 23)",
+            "individualVnd": [
+              20000000,
+              30000000
+            ],
+            "orgVnd": [
+              40000000,
+              60000000
+            ]
+          },
+          {
+            "band": "Từ 11 người đến 50 người lao động (điểm b khoản 3 Điều 23)",
+            "individualVnd": [
+              30000000,
+              50000000
+            ],
+            "orgVnd": [
+              60000000,
+              100000000
+            ]
+          },
+          {
+            "band": "Từ 51 người lao động trở lên (điểm c khoản 3 Điều 23)",
+            "individualVnd": [
+              50000000,
+              75000000
+            ],
+            "orgVnd": [
+              100000000,
+              150000000
+            ]
+          }
+        ],
+        "remedialMeasures": [
+          "Buộc người sử dụng lao động trả đủ tiền lương cộng với khoản tiền lãi của số tiền lương chậm trả, trả thiếu cho người lao động tính theo mức lãi suất tiền gửi không kỳ hạn cao nhất của các ngân hàng thương mại nhà nước công bố tại thời điểm xử phạt (điểm a khoản 5 Điều 23 Nghị định số 283/2026/NĐ-CP)."
+        ],
+        "statusNote": "Khoản 3 Điều 23 Nghị định số 283/2026/NĐ-CP chia thành đúng 03 bậc theo số lượng người lao động (01-10; 11-50; từ 51 trở lên), ghi mức phạt đối với cá nhân (hộ kinh doanh, hộ gia đình áp mức cá nhân theo khoản 3 Điều 7); đối với tổ chức nhân 02 lần lên đến 40.000.000 - 150.000.000 đồng theo khoản 1 Điều 7."
+      },
+      "dim5_authority": {
+        "currentAuthorities": [
+          "Chủ tịch Ủy ban nhân dân cấp xã (xã, phường, đặc khu; trong trần phạt tiền đến 37.500.000 đồng đối với cá nhân, 75.000.000 đồng đối với tổ chức)",
+          "Chủ tịch Ủy ban nhân dân cấp tỉnh (tỉnh, thành phố; đến 75.000.000 đồng đối với cá nhân, 150.000.000 đồng đối với tổ chức)",
+          "Giám đốc Sở Nội vụ (trong trần phạt tiền đến 60.000.000 đồng đối với cá nhân, 120.000.000 đồng đối với tổ chức)",
+          "Cục trưởng Cục Tiền lương và Bảo hiểm xã hội (đến 75.000.000 đồng đối với cá nhân, 150.000.000 đồng đối với tổ chức)",
+          "Trưởng đoàn kiểm tra do Cục trưởng Cục Tiền lương và Bảo hiểm xã hội thành lập (trong trần phạt tiền đến 60.000.000 đồng đối với cá nhân, 120.000.000 đồng đối với tổ chức)",
+          "Trưởng đoàn kiểm tra do Bộ trưởng Bộ Nội vụ thành lập (đến 75.000.000 đồng đối với cá nhân, 150.000.000 đồng đối với tổ chức)",
+          "Người có thẩm quyền xử phạt của Cảnh sát biển (trong phạm vi, lĩnh vực, vùng biển được giao quản lý)"
+        ],
+        "authorityCitations": [
+          "ND-283-2026:D55.K1",
+          "ND-283-2026:D55.K2",
+          "ND-283-2026:D59",
+          "ND-283-2026:D61.K1",
+          "ND-283-2026:D61.K2",
+          "ND-283-2026:D61.K3",
+          "ND-283-2026:D61.K4",
+          "ND-283-2026:D63.K1",
+          "ND-283-2026:D63.K2",
+          "ND-283-2026:D63.K6",
+          "ND-283-2026:D63.K8",
+          "ND-283-2026:D63.K11",
+          "ND-283-2026:D63.K12",
+          "ND-283-2026:D63.K13"
+        ]
+      },
+      "dim6_temporal": {
+        "conductValidFrom": "2026-01-01",
+        "penaltyValidFrom": "2026-09-10",
+        "validTo": null,
+        "transitionalRule": "Từ 01/01/2026 đến hết 31/12/2026 áp dụng mức tối thiểu và Phụ lục địa bàn của Nghị định số 293/2025/NĐ-CP; từ 01/01/2027 áp dụng mức tối thiểu và Phụ lục địa bàn của Nghị định số 399/2026/NĐ-CP (khoản 3 Điều 5 Nghị định số 399/2026/NĐ-CP buộc người sử dụng lao động rà soát, điều chỉnh thỏa thuận trong hợp đồng lao động cho phù hợp). Hành vi tiếp tục trả lương dưới mức tối thiểu đang diễn ra sau ngày 10/09/2026 bị xử phạt theo khoản 2 Điều 67 Nghị định số 283/2026/NĐ-CP.",
+        "watchList": [
+          "WL-HDLD-04"
+        ]
+      },
+      "dim7_technicalBoundary": {
+        "observableEvidence": "Con số mức lương chính thức theo công việc hoặc chức danh và đơn vị tính lương ghi trong điều khoản tiền lương của hợp đồng lao động hoặc phụ lục điều chỉnh lương.",
+        "requiredProfileInputs": [
+          "employerRegion",
+          "payForm",
+          "employerType",
+          "effectiveDate",
+          "reviewDate",
+          "affectedHeadcount"
+        ],
+        "nonObservableFactors": [
+          "Định mức lao động và số giờ/ngày làm việc bình thường trong tháng mà doanh nghiệp lựa chọn khi quy đổi lương tuần, lương ngày, lương sản phẩm hoặc lương khoán theo khoản 3 Điều 4 Nghị định số 293/2025/NĐ-CP và Nghị định số 399/2026/NĐ-CP",
+          "Vị trí thực tế của nhà máy/chi nhánh có nằm trong khu công nghiệp, khu chế xuất, khu kinh tế đặc biệt, khu thương mại tự do, khu công nghệ cao, khu nông nghiệp ứng dụng công nghệ cao trải trên nhiều địa bàn hay không"
+        ],
+        "requiresUserNumberConfirmation": true
+      },
+      "dim8_territorial": {
+        "appliesToForeignWorkers": true,
+        "territorialNote": "Áp dụng theo địa bàn cấp tỉnh và cấp xã/phường/đặc khu nơi người sử dụng lao động hoặc đơn vị, chi nhánh hoạt động tại Việt Nam (tra cứu từ dữ liệu JSON regions_nd_293_2025.json hoặc regions_nd_399_2026.json); áp dụng cho cả người lao động nước ngoài làm việc theo hợp đồng lao động tại Việt Nam (nếu ghi lương bằng ngoại tệ theo khoản 2 Điều 95 Bộ luật Lao động thì hạ xuống tự kiểm tỷ giá quy đổi)."
+      },
+      "dim9_dualDateEvaluation": {
+        "hasUpcomingThresholdChange": true,
+        "thresholdMilestones": [
+          {
+            "effectiveFrom": "2026-01-01",
+            "summary": "Nghị định số 293/2025/NĐ-CP (đến hết 31/12/2026): Vùng I = 5.310.000 đồng/tháng (25.500 đồng/giờ); Vùng II = 4.730.000 đồng/tháng (22.700 đồng/giờ); Vùng III = 4.140.000 đồng/tháng (20.000 đồng/giờ); Vùng IV = 3.700.000 đồng/tháng (17.800 đồng/giờ) theo Phụ lục regions_nd_293_2025.json."
+          },
+          {
+            "effectiveFrom": "2027-01-01",
+            "summary": "Nghị định số 399/2026/NĐ-CP (từ 01/01/2027): Vùng I = 5.700.000 đồng/tháng (27.400 đồng/giờ); Vùng II = 5.080.000 đồng/tháng (24.400 đồng/giờ); Vùng III = 4.450.000 đồng/tháng (21.400 đồng/giờ); Vùng IV = 4.040.000 đồng/tháng (19.400 đồng/giờ); bổ sung khu kinh tế đặc biệt, khu thương mại tự do, khu nông nghiệp ứng dụng công nghệ cao tại điểm c khoản 3 Điều 3 và đổi phân vùng tại 7/34 tỉnh/TP theo Phụ lục regions_nd_399_2026.json."
+          }
+        ],
+        "evaluationStrategy": "Đánh giá kép tại cả effectiveDate và reviewDate kèm cửa sổ cảnh báo trước 90 ngày: (1) kiểm tra mức lương với ngưỡng và bảng vùng có hiệu lực tại effectiveDate; (2) kiểm tra với ngưỡng và bảng vùng tại reviewDate (ví dụ 18/12/2026 dùng NĐ 293/2025); (3) nếu hợp đồng còn tiếp tục thực hiện qua ngày 01/01/2027 (nằm trong 90 ngày tới kể từ 18/12/2026) mà mức lương đạt ngưỡng 2026 nhưng thấp hơn ngưỡng 2027 (hoặc địa bàn được nâng vùng ở Phụ lục NĐ 399/2026), công cụ báo rõ hợp đồng đang phù hợp đến hết 31/12/2026 nhưng bắt buộc điều chỉnh tăng lương từ ngày 01/01/2027 theo khoản 3 Điều 5 Nghị định số 399/2026/NĐ-CP."
+      },
+      "dim10_conductTiming": {
+        "conductTiming": "ongoing",
+        "retroactivityNote": "Hành vi trả lương thấp hơn mức lương tối thiểu vùng lặp lại qua từng kỳ trả lương nên là hành vi đang diễn ra (ongoing); theo khoản 2 Điều 67 Nghị định số 283/2026/NĐ-CP, mọi kỳ trả lương thấp hơn mức tối thiểu tiếp diễn từ ngày 10/09/2026 trở đi đều bị áp dụng khung phạt của Nghị định số 283/2026/NĐ-CP."
+      },
+      "counterExamples": [
+        {
+          "caseId": "LG-01-CE01",
+          "scenario": "Hợp đồng lao động tại Vùng I có hiệu lực từ ngày 01/01/2027 ghi mức lương chính thức theo chức danh là 5.700.000 đồng/tháng, đồng thời ghi tiền lương trong 30 ngày thử việc là 4.845.000 đồng/tháng (85% lương chính thức).",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Mức lương chính thức 5.700.000 đồng/tháng đạt đúng mức tối thiểu tháng Vùng I từ 01/01/2027 theo khoản 1 Điều 3 Nghị định số 399/2026/NĐ-CP; con số 4.845.000 đồng/tháng là lương thử việc hợp pháp theo Điều 26 Bộ luật Lao động nên phải tách riêng, không báo nhầm LG-01."
+        },
+        {
+          "caseId": "LG-01-CE02",
+          "scenario": "Hợp đồng lao động làm việc không trọn thời gian (4 giờ/ngày, payForm = Theo giờ) tại Vùng I năm 2027 thỏa thuận mức lương theo giờ là 30.000 đồng/giờ (tổng thu nhập ước tính trong tháng khoảng 3.120.000 đồng).",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Đối với hình thức trả lương theo giờ, khoản 2 Điều 4 Nghị định số 399/2026/NĐ-CP đối chiếu với mức lương tối thiểu giờ (Vùng I năm 2027 là 27.400 đồng/giờ); mức 30.000 đồng/giờ cao hơn mức tối thiểu giờ nên hoàn toàn hợp pháp."
+        },
+        {
+          "caseId": "LG-01-CE03",
+          "scenario": "Hợp đồng lao động xác định thời hạn tại Vùng I có hiệu lực từ ngày 01/03/2026 đến hết ngày 30/11/2026 (đã kết thúc trong năm 2026), mức lương theo công việc là 5.400.000 đồng/tháng, rà soát ngày 18/12/2026.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Trong toàn bộ thời hạn thực hiện hợp đồng năm 2026, mức lương tối thiểu tháng Vùng I là 5.310.000 đồng theo khoản 1 Điều 3 Nghị định số 293/2025/NĐ-CP; hợp đồng không kéo dài sang năm 2027 nên không áp ngưỡng 5.700.000 đồng của Nghị định số 399/2026/NĐ-CP."
+        },
+        {
+          "caseId": "LG-01-CE04",
+          "scenario": "Hợp đồng ghi mức lương theo công việc là 5.200.000 đồng/tháng nhưng người dùng chưa chọn địa bàn hoạt động employerRegion (chưa biết thuộc Vùng I, II, III hay IV) hoặc chưa chọn hình thức trả lương payForm.",
+          "expectedOutcome": "downgrade_to_gray",
+          "legalReason": "Mức lương 5.200.000 đồng/tháng thấp hơn Vùng I nhưng cao hơn Vùng II, III, IV; khi thiếu biến hồ sơ bắt buộc employerRegion hoặc payForm thì công cụ bắt buộc hạ xuống mức Xám theo Mục 5.2 Kế hoạch v1.0."
+        }
+      ]
+    },
+    {
+      "ruleId": "LG-02",
+      "title": "Quy định phạt tiền hoặc cắt lương thay việc xử lý kỷ luật lao động",
+      "group": "C",
+      "tier": "T2",
+      "maxInitialLevel": "YELLOW",
+      "reviewLog": [
+        {
+          "role": "author",
+          "agent": "Antigravity",
+          "date": "2026-12-18",
+          "outcome": "drafted",
+          "criticalFindingsRemaining": 0,
+          "disagreementsResolved": [],
+          "notes": "Soạn Phiếu quy phạm 10 chiều (T2) từ bản .docx gốc trong kho Drive 16_Lao động và việc làm; chờ đối khớp bảng đọc luật mù độc lập của Claude."
+        }
+      ],
+      "dim1_validity": {
+        "primaryCitations": [
+          "BLLD-45-2019:D127.K2",
+          "BLLD-45-2019:D124",
+          "BLLD-45-2019:D102.K1",
+          "BLLD-45-2019:D129.K1",
+          "ND-283-2026:D25.K3.c",
+          "ND-283-2026:D25.K4.d",
+          "ND-283-2026:D7.K1"
+        ],
+        "verbatimQuotes": [
+          {
+            "citationKey": "BLLD-45-2019:D127.K2",
+            "sourceFile": "01-BỘ LUẬT_45-2019-QH14_2019-11-20_Lao động_333670.docx",
+            "quote": "Điều 127. Các hành vi bị nghiêm cấm khi xử lý kỷ luật lao động\n1. Xâm phạm sức khỏe, danh dự, tính mạng, uy tín, nhân phẩm của người lao động.\n2. Phạt tiền, cắt lương thay việc xử lý kỷ luật lao động."
+          },
+          {
+            "citationKey": "BLLD-45-2019:D124",
+            "sourceFile": "01-BỘ LUẬT_45-2019-QH14_2019-11-20_Lao động_333670.docx",
+            "quote": "Điều 124. Hình thức xử lý kỷ luật lao động\n1. Khiển trách.\n2. Kéo dài thời hạn nâng lương không quá 06 tháng.\n3. Cách chức.\n4. Sa thải."
+          },
+          {
+            "citationKey": "BLLD-45-2019:D102.K1",
+            "sourceFile": "01-BỘ LUẬT_45-2019-QH14_2019-11-20_Lao động_333670.docx",
+            "quote": "1. Người sử dụng lao động chỉ được khấu trừ tiền lương của người lao động để bồi thường thiệt hại do làm hư hỏng dụng cụ, thiết bị, tài sản của người sử dụng lao động theo quy định tại Điều 129 của Bộ luật này."
+          },
+          {
+            "citationKey": "ND-283-2026:D25.K3.c",
+            "sourceFile": "02-NĐ_283-2026-NĐ-CP_2026-07-15_Xử phạt VPHC về lao động, BHXH, người lao động làm việc ở nước ngoài_642116.docx",
+            "quote": "3. Phạt tiền từ 20.000.000 đồng đến 40.000.000 đồng đối với người sử dụng lao động khi có một trong các hành vi sau đây:\na) Xâm phạm sức khỏe, tính mạng của người lao động khi xử lý kỷ luật lao động nhưng chưa đến mức truy cứu trách nhiệm hình sự;\nb) Xâm phạm danh dự, uy tín hoặc nhân phẩm của người lao động khi xử lý kỷ luật lao động mà không truy cứu trách nhiệm hình sự;\nc) Dùng hình thức phạt tiền hoặc cắt lương thay việc xử lý kỷ luật lao động;"
+          },
+          {
+            "citationKey": "ND-283-2026:D25.K4.d",
+            "sourceFile": "02-NĐ_283-2026-NĐ-CP_2026-07-15_Xử phạt VPHC về lao động, BHXH, người lao động làm việc ở nước ngoài_642116.docx",
+            "quote": "d) Buộc người sử dụng lao động trả lại khoản tiền đã thu hoặc trả đủ tiền lương cho người lao động đối với hành vi vi phạm quy định tại điểm c khoản 3 Điều này."
+          }
+        ],
+        "amendedBy": [],
+        "hierarchyConflictNote": "Khoản 2 Điều 127 và Điều 124 Bộ luật Lao động số 45/2019/QH14 giữ nguyên hiệu lực không sửa đổi. Điểm c khoản 3 và điểm d khoản 4 Điều 25 Nghị định số 283/2026/NĐ-CP quy định phạt tiền và buộc hoàn trả khoản tiền đã thu hoặc trả đủ tiền lương cho người lao động đối với đúng hành vi dùng hình thức phạt tiền hoặc cắt lương thay việc xử lý kỷ luật lao động."
+      },
+      "dim2_subject": {
+        "coveredSubjects": [
+          "Người sử dụng lao động và người lao động trong quan hệ lao động theo hợp đồng lao động, hợp đồng thử việc, phụ lục hợp đồng lao động"
+        ],
+        "definitionRef": [
+          {
+            "term": "Kỷ luật lao động",
+            "citationKey": "BLLD-45-2019:D117",
+            "summary": "Những quy định về việc tuân theo thời gian, công nghệ và điều hành sản xuất, kinh doanh do người sử dụng lao động ban hành trong nội quy lao động và do pháp luật quy định."
+          },
+          {
+            "term": "Hình thức xử lý kỷ luật lao động hợp pháp",
+            "citationKey": "BLLD-45-2019:D124",
+            "summary": "Chỉ gồm 04 hình thức luật định: khiển trách; kéo dài thời hạn nâng lương không quá 06 tháng; cách chức; sa thải."
+          },
+          {
+            "term": "Khấu trừ tiền lương để bồi thường thiệt hại vật chất",
+            "citationKey": "BLLD-45-2019:D102.K1",
+            "summary": "Người sử dụng lao động chỉ được khấu trừ tiền lương để bồi thường thiệt hại do làm hư hỏng dụng cụ, thiết bị, tài sản của người sử dụng lao động theo Điều 129 và không quá 30% lương thực trả hằng tháng sau bảo hiểm bắt buộc và thuế TNCN."
+          }
+        ],
+        "exceptions": [
+          {
+            "citationKey": "BLLD-45-2019:D129.K1",
+            "condition": "Bồi thường thiệt hại vật chất và khấu trừ lương đúng giới hạn Điều 102, Điều 129 Bộ luật Lao động khi người lao động làm hư hỏng, làm mất dụng cụ, thiết bị, tài sản hoặc tiêu hao vật tư quá định mức (không phải phạt tiền vi phạm nội quy)."
+          },
+          {
+            "citationKey": "BLLD-45-2019:D95.K1",
+            "condition": "Trả lương theo ngày công/giờ công làm việc thực tế (không hưởng lương đối với thời gian nghỉ không hưởng lương theo khoản 3 Điều 115) hoặc xét mức thưởng theo Quy chế thưởng tại Điều 104 Bộ luật Lao động trên cơ sở kết quả thực hiện công việc mà không cắt giảm mức lương theo công việc/chức danh."
+          }
+        ]
+      },
+      "dim3_conductPenaltyMap": {
+        "conductDescription": "Quy định trong hợp đồng cho phép người sử dụng lao động phạt tiền trực tiếp (ví dụ phạt 200.000 đồng mỗi lần đi muộn, phạt 1.000.000 đồng khi vi phạm quy trình nội bộ) hoặc cắt, trừ phần trăm mức lương theo công việc/chức danh để xử lý hành vi vi phạm nội quy, kỷ luật lao động.",
+        "penaltyTiming": "khi_thuc_hien",
+        "penaltyCitation": "ND-283-2026:D25.K3.c",
+        "penaltyBehaviorExact": "Dùng hình thức phạt tiền hoặc cắt lương thay việc xử lý kỷ luật lao động",
+        "invalidityRiskNote": "Điều khoản quy định phạt tiền hoặc cắt lương khi vi phạm kỷ luật lao động trái trực tiếp với điều cấm tại khoản 2 Điều 127 Bộ luật Lao động, có nguy cơ cao bị tuyên bố vô hiệu từng phần theo khoản 2 Điều 49 Bộ luật Lao động."
+      },
+      "dim4_penaltyStatus": {
+        "penaltyStatus": "verified",
+        "amountSubject": "individual",
+        "hasHeadcountBands": false,
+        "penaltyIndividualVnd": [
+          20000000,
+          40000000
+        ],
+        "penaltyOrgVnd": [
+          40000000,
+          80000000
+        ],
+        "headcountBands": [],
+        "remedialMeasures": [
+          "Buộc người sử dụng lao động trả lại khoản tiền đã thu hoặc trả đủ tiền lương cho người lao động đối với hành vi vi phạm quy định tại điểm c khoản 3 Điều 25 Nghị định số 283/2026/NĐ-CP (điểm d khoản 4 Điều 25)."
+        ],
+        "statusNote": "Mức phạt tại điểm c khoản 3 Điều 25 Nghị định số 283/2026/NĐ-CP không chia theo số lượng người lao động: mức cá nhân (gồm hộ kinh doanh, hộ gia đình theo khoản 3 Điều 7) từ 20.000.000 đồng đến 40.000.000 đồng; mức tổ chức từ 40.000.000 đồng đến 80.000.000 đồng theo khoản 1 Điều 7."
+      },
+      "dim5_authority": {
+        "currentAuthorities": [
+          "Chủ tịch Ủy ban nhân dân cấp xã (xã, phường, đặc khu)",
+          "Chủ tịch Ủy ban nhân dân cấp tỉnh (tỉnh, thành phố)",
+          "Giám đốc Sở Nội vụ",
+          "Cục trưởng Cục Tiền lương và Bảo hiểm xã hội",
+          "Trưởng đoàn kiểm tra do Cục trưởng Cục Tiền lương và Bảo hiểm xã hội thành lập",
+          "Trưởng đoàn kiểm tra do Bộ trưởng Bộ Nội vụ thành lập",
+          "Người có thẩm quyền xử phạt của Cảnh sát biển (trong phạm vi, lĩnh vực, vùng biển được giao quản lý)"
+        ],
+        "authorityCitations": [
+          "ND-283-2026:D55.K1",
+          "ND-283-2026:D55.K2",
+          "ND-283-2026:D59",
+          "ND-283-2026:D61.K1",
+          "ND-283-2026:D61.K2",
+          "ND-283-2026:D61.K3",
+          "ND-283-2026:D61.K4",
+          "ND-283-2026:D63.K1",
+          "ND-283-2026:D63.K2",
+          "ND-283-2026:D63.K6",
+          "ND-283-2026:D63.K8",
+          "ND-283-2026:D63.K11",
+          "ND-283-2026:D63.K12",
+          "ND-283-2026:D63.K13"
+        ]
+      },
+      "dim6_temporal": {
+        "conductValidFrom": "2021-01-01",
+        "penaltyValidFrom": "2026-09-10",
+        "validTo": null,
+        "transitionalRule": "Theo Điều 67 Nghị định số 283/2026/NĐ-CP, hành vi phạt tiền, cắt lương thay xử lý kỷ luật đã thực hiện xong trước ngày 10/09/2026 áp dụng nghị định xử phạt tại thời điểm thực hiện hành vi; hành vi thực hiện từ ngày 10/09/2026 trở đi áp dụng Nghị định số 283/2026/NĐ-CP.",
+        "watchList": [
+          "WL-HDLD-01"
+        ]
+      },
+      "dim7_technicalBoundary": {
+        "observableEvidence": "Câu chữ trong hợp đồng quy định mức phạt tiền (số tiền hoặc tỷ lệ lương), cắt lương, trừ lương khi người lao động đi trễ, về sớm, vi phạm nội quy, quy định tác phong hoặc không tuân thủ mệnh lệnh điều hành.",
+        "requiredProfileInputs": [
+          "employerType"
+        ],
+        "nonObservableFactors": [
+          "Người sử dụng lao động đã thực tế thu tiền phạt hoặc cắt lương trên bảng lương hằng tháng hay chưa",
+          "Nội dung chi tiết của Quy chế thưởng (Điều 104 Bộ luật Lao động) khi hợp đồng chỉ dẫn chiếu sang quy chế xét thưởng KPI mà không rõ có trừ vào mức lương cơ bản hay không"
+        ],
+        "requiresUserNumberConfirmation": false
+      },
+      "dim8_territorial": {
+        "appliesToForeignWorkers": true,
+        "territorialNote": "Áp dụng đối với mọi người sử dụng lao động và người lao động (kể cả người lao động nước ngoài) làm việc theo hợp đồng lao động tại Việt Nam."
+      },
+      "dim9_dualDateEvaluation": {
+        "hasUpcomingThresholdChange": false,
+        "thresholdMilestones": [],
+        "evaluationStrategy": "Điều cấm phạt tiền, cắt lương thay việc xử lý kỷ luật lao động có hiệu lực không đổi từ ngày 01/01/2021 qua năm 2027; kiểm tra đồng nhất tại cả effectiveDate và reviewDate."
+      },
+      "dim10_conductTiming": {
+        "conductTiming": "mixed",
+        "retroactivityNote": "Điều khoản tồn tại trong hợp đồng tạo rủi ro khi doanh nghiệp thực hiện phạt tiền/cắt lương; mỗi lần thực hiện từ ngày 10/09/2026 trở đi bị xử phạt theo Nghị định số 283/2026/NĐ-CP, còn các lần đã thực hiện và chấm dứt trước ngày 10/09/2026 tuân theo nguyên tắc không hồi tố tại khoản 1 Điều 67."
+      },
+      "counterExamples": [
+        {
+          "caseId": "LG-02-CE01",
+          "scenario": "Hợp đồng quy định nếu Người lao động làm hư hỏng thiết bị do sơ suất với giá trị không quá 10 tháng lương tối thiểu vùng thì phải bồi thường tối đa 03 tháng tiền lương và khấu trừ hằng tháng không quá 30% lương thực trả sau bảo hiểm bắt buộc và thuế TNCN theo Điều 102, Điều 129 Bộ luật Lao động.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Đây là cơ chế bồi thường thiệt hại vật chất và khấu trừ lương hợp pháp theo đúng Điều 102 và khoản 1 Điều 129 Bộ luật Lao động, không phải phạt tiền hay cắt lương thay kỷ luật lao động."
+        },
+        {
+          "caseId": "LG-02-CE02",
+          "scenario": "Hợp đồng tách bạch mức lương theo chức danh (15.000.000 đồng/tháng, trả đủ theo công làm việc) và khoản tiền thưởng KPI hằng quý theo Quy chế thưởng ban hành theo Điều 104 Bộ luật Lao động (mức thưởng biến thiên từ 0% đến 100% gói thưởng tùy kết quả hoàn thành công việc).",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Xét điều kiện đạt/không đạt khoản tiền thưởng theo Điều 104 Bộ luật Lao động mà không cắt giảm mức lương theo công việc hoặc chức danh đã làm không phải là hành vi cắt lương thay xử lý kỷ luật."
+        },
+        {
+          "caseId": "LG-02-CE03",
+          "scenario": "Hợp đồng quy định những ngày Người lao động xin nghỉ việc riêng không hưởng lương theo khoản 3 Điều 115 Bộ luật Lao động thì không được tính tiền lương của những ngày nghỉ không hưởng lương đó.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Tính lương tương ứng với số ngày làm việc thực tế khi nghỉ không hưởng lương hợp pháp không phải là hành vi phạt tiền hoặc cắt lương kỷ luật."
+        },
+        {
+          "caseId": "LG-02-CE04",
+          "scenario": "Hợp đồng quy định việc xử lý vi phạm nội quy lao động chỉ áp dụng một trong bốn hình thức tại Điều 124 Bộ luật Lao động (khiển trách, kéo dài thời hạn nâng lương không quá 06 tháng, cách chức, sa thải) và nghiêm cấm phạt tiền, cắt lương thay xử lý kỷ luật.",
+          "expectedOutcome": "no_alert",
+          "legalReason": "Câu khẳng định tuân thủ Điều 124 và khoản 2 Điều 127 Bộ luật Lao động hoàn toàn hợp pháp."
+        }
+      ]
+    }
+  ]
+}

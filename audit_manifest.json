@@ -1,22 +1,22 @@
 {
   "schemaVersion": "1.0.0",
   "project": "MONDAY Labor Contract Doctor",
-  "milestone": "stage0-m02",
-  "generatedAtUtc": "2026-12-18T15:40:57Z",
+  "milestone": "stage0-m03",
+  "generatedAtUtc": "2026-12-18T16:46:31Z",
   "author": "Antigravity",
   "auditor": "Claude",
   "auditStatus": "pending_independent_auditor_countersign",
-  "signedFileCount": 29,
+  "signedFileCount": 34,
   "signedFiles": [
     {
       "relativePath": ".github/workflows/ci-release.yml",
-      "sha256": "0f26adf10c581965b4cbb2478e035fe605798ae0b34da4961ae8e3a26f25ef8a",
-      "bytes": 3556
+      "sha256": "b848b9381ee08f8b1bbfec4ee22eda5db4a4442bf7abe118c01b9d18ba88a05e",
+      "bytes": 4260
     },
     {
       "relativePath": "CHANGELOG.md",
-      "sha256": "6c4415d18a56f6f78a7972b6277529de784eda2396d096eadac59721bc1c791f",
-      "bytes": 3262
+      "sha256": "f667b5b9ed1e59e446e559fab6c43eb8a76f423b011e8506c23a2695cf791c2d",
+      "bytes": 5686
     },
     {
       "relativePath": "PRIVACY.md",
@@ -25,8 +25,8 @@
     },
     {
       "relativePath": "README.md",
-      "sha256": "448b9f8bf5e5ce94a1c3efd61b27f6ade1c3225c65030a022b148a048481292a",
-      "bytes": 2921
+      "sha256": "9cb5ecffa231dd0d3e3f9648d026d2fd354120eff1e36ba1afd4d7da0121c40c",
+      "bytes": 3287
     },
     {
       "relativePath": "app/app.js",
@@ -70,13 +70,23 @@
     },
     {
       "relativePath": "defect_ledger.json",
-      "sha256": "f2560fcff6638484040eb0bfd5e8a2c3bfbcc2592e37c3bbde419624c918d094",
+      "sha256": "9a0c60694c28c964c9e3df34cb18fb5c278f146dc6add403767beb0592cda078",
       "bytes": 3423
+    },
+    {
+      "relativePath": "docs/Bao_cao_Moc_0.3_12_Phieu_Quy_Pham_Loi_Antigravity.md",
+      "sha256": "e830de4646c1901ee077102c17c7612b59dc77b8e259d95c33f133e070a32527",
+      "bytes": 10867
     },
     {
       "relativePath": "docs/Doi_chieu_Phu_luc_dia_ban_ND293_va_ND399.md",
       "sha256": "9a18adb1df8032778c84681b7b98d4b82060ee0b775abdf75ccc72bea438c473",
       "bytes": 6419
+    },
+    {
+      "relativePath": "docs/Goi_Doc_Luat_Mu_12_Quy_Tac_Loi_Cho_Claude.md",
+      "sha256": "f7c78bce382b95a68a9f887492c17dec22a4fed0a23b9077c184f23fdba33fc2",
+      "bytes": 196719
     },
     {
       "relativePath": "docs/Ke_hoach_Plugin_ra_soat_HDLD_v1.0.md",
@@ -89,6 +99,11 @@
       "bytes": 910
     },
     {
+      "relativePath": "rulepacks/vn-2026/data/legal_source_articles_core12.json",
+      "sha256": "8edd889f6a697eea5280fe37cc496072b240243a8ac148a5b67420bbae58f71b",
+      "bytes": 178933
+    },
+    {
       "relativePath": "rulepacks/vn-2026/data/regions_nd_293_2025.json",
       "sha256": "1ba74cd531d5c3504f05e852939e318c92d5aed3a4557921154d283b57c732d6",
       "bytes": 196586
@@ -97,6 +112,11 @@
       "relativePath": "rulepacks/vn-2026/data/regions_nd_399_2026.json",
       "sha256": "41957467d633215e958fe64565dbc3603426ae463eba2a627b74937846c50d32",
       "bytes": 192812
+    },
+    {
+      "relativePath": "rulepacks/vn-2026/legal_rule_cards_core12.json",
+      "sha256": "770516661f059c7ed8738f37d61595ae6289693fdcbcc1bc6204ebbdaf241dd2",
+      "bytes": 191023
     },
     {
       "relativePath": "rulepacks/vn-2026/legal_rule_cards_hdld.schema.json",
@@ -112,6 +132,11 @@
       "relativePath": "scripts/kiem_e2_hdld_mv3.py",
       "sha256": "d72cfb9766ccc679a19058b8d8fd3501eb3a02d71f3dda86b72301d9978f6678",
       "bytes": 10557
+    },
+    {
+      "relativePath": "scripts/kiem_quy_pham_10_chieu.py",
+      "sha256": "a53eab81be85b6f9d5f72f4bc291c9c0af2f8334ea0abeb7c73dba17b09f53c2",
+      "bytes": 69230
     },
     {
       "relativePath": "scripts/kiem_sha256_manifest.py",
