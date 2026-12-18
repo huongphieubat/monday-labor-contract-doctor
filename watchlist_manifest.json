@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": "MONDAY Labor Contract Doctor",
+  "packId": "vn-hdld-2026.12-stage0",
+  "generatedAt": "2026-12-18",
+  "sourceDriveFolderId": "18MqaykrcN-rv5-rVhfOD5tnbWDD8jgud",
+  "sourceDriveFolderName": "Văn bản pháp luật/16_Lao động và việc làm",
+  "warningAgeDays": 90,
+  "watchedItems": [
+    {
+      "watchId": "WL-HDLD-01",
+      "documentTitle": "Văn bản hợp nhất Bộ luật Lao động (hợp nhất Luật số 52/2026/QH16)",
+      "status": "not_yet_issued",
+      "impactedRules": ["FORM-01", "FORM-02", "FORM-03A", "TG-03A", "NN-01"],
+      "keyDates": {
+        "effectiveDate": "2027-03-01"
+      },
+      "actionOnTrigger": "Đối chiếu toàn bộ chuỗi trích dẫn BLLĐ với bản hợp nhất mới và cập nhật DOC_CODE."
+    },
+    {
+      "watchId": "WL-HDLD-02",
+      "documentTitle": "Nghị định sửa đổi, bổ sung Nghị định số 145/2020/NĐ-CP (dự thảo Bộ Nội vụ thẩm định tháng 12/2026)",
+      "status": "draft_under_review",
+      "impactedRules": ["CD-01", "FORM-03A"],
+      "keyDates": {
+        "effectiveDate": null
+      },
+      "actionOnTrigger": "Nạp bản gốc vào kho Drive 16_Lao động và việc làm, rà lại Điều 7 về thời hạn báo trước ngành đặc thù và báo cáo sử dụng lao động."
+    },
+    {
+      "watchId": "WL-HDLD-03",
+      "documentTitle": "Nghị định sửa đổi Điều 13 Nghị định số 283/2026/NĐ-CP cập nhật dẫn chiếu từ NĐ 219/2025/NĐ-CP sang NĐ 393/2026/NĐ-CP",
+      "status": "not_yet_issued",
+      "impactedRules": ["NN-01"],
+      "keyDates": {
+        "effectiveDate": null
+      },
+      "actionOnTrigger": "Cập nhật penaltyStatus của NN-01 từ legacy-pending-replacement sang verified sau khi đối chiếu nguyên văn."
+    },
+    {
+      "watchId": "WL-HDLD-04",
+      "documentTitle": "Mốc hiệu lực Nghị định số 399/2026/NĐ-CP và điểm d khoản 1 Điều 1 Nghị quyết số 44/2026/NQ-CP",
+      "status": "loaded_upcoming_milestone",
+      "impactedRules": ["LG-01", "ĐT-01", "ĐT-02", "ĐT-03"],
+      "keyDates": {
+        "effectiveDate": "2027-01-01"
+      },
+      "actionOnTrigger": "Kiểm thử hồi quy chuyển mốc lương tối thiểu 2027 và điều kiện bắt buộc Điều 6 NĐ 337/2025/NĐ-CP."
+    },
+    {
+      "watchId": "WL-HDLD-05",
+      "documentTitle": "Mốc hiệu lực Nghị định số 424/2026/NĐ-CP (thay thế 05/VBHN-BNV / NĐ 58/2020 về đóng Quỹ BHTNLĐ-BNN)",
+      "status": "loaded_upcoming_milestone",
+      "impactedRules": ["BH-01A", "BH-01B"],
+      "keyDates": {
+        "effectiveDate": "2027-02-01"
+      },
+      "actionOnTrigger": "Chuyển căn cứ mức đóng Quỹ BHTNLĐ-BNN từ 05/VBHN-BNV sang NĐ 424/2026/NĐ-CP."
+    },
+    {
+      "watchId": "WL-HDLD-06",
+      "documentTitle": "Mốc hiệu lực Luật số 52/2026/QH16 và Luật số 57/2026/QH16; hết hiệu lực NĐ 129/2025/NĐ-CP",
+      "status": "loaded_upcoming_milestone",
+      "impactedRules": ["TG-03A", "NN-01"],
+      "keyDates": {
+        "effectiveDate": "2027-03-01"
+      },
+      "actionOnTrigger": "Kích hoạt ngưỡng 13 ngày nghỉ lễ (thêm 27/7 và 24/11) và cập nhật dẫn chiếu tên cơ quan trực tiếp theo BLLĐ sửa đổi."
+    }
+  ]
+}

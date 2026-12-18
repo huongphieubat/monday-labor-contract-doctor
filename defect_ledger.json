@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": "MONDAY Labor Contract Doctor",
+  "packId": "vn-hdld-2026.12-stage0",
+  "currentVersion": "0.1.0-stage0.m01",
+  "lastUpdated": "2026-12-18",
+  "governance": {
+    "implementer": "Antigravity",
+    "independentSupervisor": "Claude",
+    "planReference": "docs/Ke_hoach_Plugin_ra_soat_HDLD_v1.0.md"
+  },
+  "rootCauseTaxonomy": {
+    "N1": "Kho văn bản nguồn thiếu bản gốc hoặc chưa cập nhật văn bản sửa đổi, bãi bỏ mới",
+    "N2": "Đọc và mã hóa sai chủ thể, định nghĩa, ngoại lệ, chuỗi dẫn chiếu hoặc phạm vi áp dụng trong văn bản đã có",
+    "N3": "Thiếu đối chiếu nguyên văn điều khoản xử phạt, nhầm mức cá nhân/tổ chức hoặc nhầm trạng thái chế tài",
+    "N4": "Thiết kế quy tắc, tiêu đề hoặc thông điệp khắc phục dùng ngôn ngữ quy chụp hoặc vượt phạm vi quan sát của văn bản",
+    "N5": "Không đối chiếu đặc tả kỹ thuật (MV3 CSP, pdf.js, OOXML track changes, Unicode NFC, regex tiếng Việt, DOM IDs)",
+    "N6": "Thiếu kiểm định tách Dev/Holdout, sai đơn vị cỡ mẫu thống kê hoặc không kiểm soát tỷ lệ báo động giả",
+    "R1": "Suy diễn cơ quan thẩm quyền, mức phạt hoặc ngày hiệu lực từ trí nhớ thay vì văn bản gốc trong kho",
+    "R2": "Gộp nhiều hành vi pháp lý và nhiều khung chế tài độc lập vào cùng một mã quy tắc",
+    "R3": "Đặt mức Đỏ trước khi xác lập đủ chuẩn chứng cứ và vượt đủ ngưỡng kiểm định Mục 7.3",
+    "R4": "Thiếu bước đọc luật mù độc lập hai tác tử và sổ phản ví dụ hợp pháp trước khi lập trình"
+  },
+  "monthlyMetricsSchema": {
+    "red_team_findings_per_release": {
+      "description": "Tổng số lỗi được tác tử giám sát độc lập (Claude) phát hiện trước khi đóng gói bản phát hành.",
+      "unit": "count",
+      "targetDirection": "track_and_reduce_structural_recurrence"
+    },
+    "post_release_escaped_defects": {
+      "description": "Số lỗi pháp lý hoặc kỹ thuật lọt qua quy trình kiểm soát và phát hiện sau phát hành.",
+      "unit": "count",
+      "target": 0
+    },
+    "red_rules_blind_reviewed_ratio": {
+      "description": "Tỷ lệ quy tắc nhóm A mở mức Đỏ đã qua đọc luật mù độc lập hai tác tử với 0 lỗi Nghiêm trọng trên Phiếu 10 chiều.",
+      "unit": "ratio_0_to_1",
+      "targetForRelease": 1.0
+    },
+    "average_source_age_days": {
+      "description": "Tuổi trung bình (ngày) của mốc xác minh nguồn pháp luật trong Rule Pack so với ngày đánh giá (ngưỡng cảnh báo 90 ngày).",
+      "unit": "days",
+      "warningThresholdDays": 90
+    }
+  },
+  "monthlyMetricsHistory": [
+    {
+      "month": "2026-12",
+      "asOfDate": "2026-12-18",
+      "releaseVersion": "0.1.0-stage0.m01",
+      "metrics": {
+        "red_team_findings_per_release": 0,
+        "post_release_escaped_defects": 0,
+        "red_rules_blind_reviewed_ratio": 0.0,
+        "average_source_age_days": 0.0
+      },
+      "notes": "Khởi tạo Mốc 0.1 Giai đoạn 0: khóa kế hoạch v1.0, tách 02 Phụ lục địa bàn NĐ 293/2025 và NĐ 399/2026, khóa CI SHA-256 blocking."
+    }
+  ],
+  "defects": []
+}

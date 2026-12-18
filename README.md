@@ -1,0 +1,25 @@
+# MONDAY Labor Contract Doctor
+
+Tiện ích trình duyệt (Chrome Manifest V3) chạy hoàn toàn cục bộ trên máy người dùng để sàng lọc hợp đồng lao động, hợp đồng thử việc và phụ lục hợp đồng lao động theo pháp luật Việt Nam (mốc cập nhật 2026 đến 2027).
+
+## Nguyên tắc thiết kế cốt lõi
+
+- **Không dùng AI, không kết nối mạng:** toàn bộ quy tắc đánh giá là tất định; tiện ích khai báo `"permissions": []`, không xin `host_permissions` và khóa CSP `connect-src 'none'`.
+- **Bảo vệ dữ liệu cá nhân:** tệp hợp đồng chỉ đọc trong bộ nhớ tạm của trang rà soát; ẩn danh dữ liệu cá nhân bật mặc định khi xuất báo cáo.
+- **Tách lõi khỏi API của Chrome:** phần lõi xử lý và giao diện không phụ thuộc `chrome.*`, sẵn sàng đóng gói thêm phiên bản HTML chạy cục bộ nếu cần.
+- **Kiểm soát chất lượng theo chuẩn RCA:** Phiếu quy phạm 10 chiều (phân tầng T1/T2), đối chiếu nguyên văn 100% với bản gốc pháp luật, đọc luật mù độc lập hai tác tử (Antigravity triển khai, Claude giám sát), sổ lỗi `defect_ledger.json`, theo dõi văn bản `watchlist_manifest.json`, và quy trình CI cưỡng chế kiểm SHA-256 (`audit_manifest.json` ở chế độ blocking).
+
+## Tài liệu và dữ liệu nền (Giai đoạn 0 - Mốc 0.1)
+
+- Kế hoạch chốt triển khai v1.0: `docs/Ke_hoach_Plugin_ra_soat_HDLD_v1.0.md`
+- Đối chiếu Phụ lục địa bàn lương tối thiểu 2026 và 2027: `docs/Doi_chieu_Phu_luc_dia_ban_ND293_va_ND399.md`
+- Dữ liệu địa bàn lương tối thiểu có phiên bản:
+  - `rulepacks/vn-2026/data/regions_nd_293_2025.json` (áp dụng 01/01/2026 đến 31/12/2026)
+  - `rulepacks/vn-2026/data/regions_nd_399_2026.json` (áp dụng từ 01/01/2027)
+- Lược đồ Phiếu quy phạm 10 chiều: `rulepacks/vn-2026/legal_rule_cards_hdld.schema.json`
+- Sổ theo dõi lỗi (E3): `defect_ledger.json`
+- Danh mục văn bản theo dõi (E6): `watchlist_manifest.json`
+
+## Miễn trừ trách nhiệm
+
+Công cụ chỉ hỗ trợ sàng lọc tự động theo bộ quy tắc có phiên bản và không thay thế ý kiến tư vấn của luật sư hoặc thẩm quyền tuyên bố hợp đồng vô hiệu của Tòa án nhân dân theo Điều 50 Bộ luật Lao động số 45/2019/QH14.

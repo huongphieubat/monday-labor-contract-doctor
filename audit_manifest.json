@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": "MONDAY Labor Contract Doctor",
+  "milestone": "stage0-m01",
+  "generatedAtUtc": "2026-12-18T15:24:25Z",
+  "author": "Antigravity",
+  "auditor": "Claude",
+  "auditStatus": "pending_independent_auditor_countersign",
+  "signedFileCount": 15,
+  "signedFiles": [
+    {
+      "relativePath": ".github/workflows/ci-release.yml",
+      "sha256": "dc83dc0dd86ead43180981296f501f42211b02865491d36050066f43d33e4115",
+      "bytes": 3217
+    },
+    {
+      "relativePath": "CHANGELOG.md",
+      "sha256": "589a757aefe3cb6fe77da5db4d7bd5236b08e6ee49159328e8b36577ea2003e4",
+      "bytes": 1416
+    },
+    {
+      "relativePath": "PRIVACY.md",
+      "sha256": "9503d3a1b243ac37e4ab9202cd1bb8c68ab1b83317990d68d8e0b1693f72c6a0",
+      "bytes": 2666
+    },
+    {
+      "relativePath": "README.md",
+      "sha256": "ab02ebc0287395d657465a8e13f38dbfcfd00a8cf84388f4ea532f2f369319d4",
+      "bytes": 2467
+    },
+    {
+      "relativePath": "defect_ledger.json",
+      "sha256": "f2560fcff6638484040eb0bfd5e8a2c3bfbcc2592e37c3bbde419624c918d094",
+      "bytes": 3423
+    },
+    {
+      "relativePath": "docs/Doi_chieu_Phu_luc_dia_ban_ND293_va_ND399.md",
+      "sha256": "9a18adb1df8032778c84681b7b98d4b82060ee0b775abdf75ccc72bea438c473",
+      "bytes": 6419
+    },
+    {
+      "relativePath": "docs/Ke_hoach_Plugin_ra_soat_HDLD_v1.0.md",
+      "sha256": "8dde9ff773d57b853a34cbaecd4777aa91883b0b931447da9950c79cc3a11165",
+      "bytes": 100773
+    },
+    {
+      "relativePath": "rulepacks/vn-2026/data/regions_nd_293_2025.json",
+      "sha256": "1ba74cd531d5c3504f05e852939e318c92d5aed3a4557921154d283b57c732d6",
+      "bytes": 196586
+    },
+    {
+      "relativePath": "rulepacks/vn-2026/data/regions_nd_399_2026.json",
+      "sha256": "41957467d633215e958fe64565dbc3603426ae463eba2a627b74937846c50d32",
+      "bytes": 192812
+    },
+    {
+      "relativePath": "rulepacks/vn-2026/legal_rule_cards_hdld.schema.json",
+      "sha256": "a13aeba83d5ee63d7ec075e9a093ee084c0ea4fdf92eb8954b2ef500476ae60e",
+      "bytes": 14133
+    },
+    {
+      "relativePath": "scripts/kiem_cong_6_ui.py",
+      "sha256": "4c9dc2c8bb1982778c7cc188dad1e02c94a71b44568e0aa93dd933c9050f0496",
+      "bytes": 24234
+    },
+    {
+      "relativePath": "scripts/kiem_sha256_manifest.py",
+      "sha256": "cbb980444f6ca4e15822fc7eb256fd1389c64b54d5b882cdd28450a9a5729905",
+      "bytes": 11499
+    },
+    {
+      "relativePath": "scripts/tach_dia_ban_luong_toi_thieu.py",
+      "sha256": "cf41230f27bc8f6d5d26ccf8798baf1cb9ac25edfbf38b04df65cb5752ebfca0",
+      "bytes": 22413
+    },
+    {
+      "relativePath": "scripts/tinh_thong_ke_kiem_dinh.py",
+      "sha256": "809187a7bca3ddc0719afb19e0be51097542bfbceedbfc94988888c09b1d5e16",
+      "bytes": 43806
+    },
+    {
+      "relativePath": "watchlist_manifest.json",
+      "sha256": "46f0804d3f82d58fcf5fcd436fca1f12a2fd6c6360611af6adece94c06551b04",
+      "bytes": 3375
+    }
+  ]
+}
