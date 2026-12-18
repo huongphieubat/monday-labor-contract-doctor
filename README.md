@@ -4,13 +4,14 @@ Tiện ích trình duyệt (Chrome Manifest V3) chạy hoàn toàn cục bộ tr
 
 ## Nguyên tắc thiết kế cốt lõi
 
-- **Không dùng AI, không kết nối mạng:** toàn bộ quy tắc đánh giá là tất định; tiện ích khai báo `"permissions": []`, không xin `host_permissions` và khóa CSP `connect-src 'none'`.
+- **Không dùng AI, không kết nối mạng ngoài:** toàn bộ quy tắc đánh giá là tất định; tiện ích khai báo `"permissions": []`, không xin `host_permissions` và khóa CSP `default-src 'self'; script-src 'self'; worker-src 'self'; connect-src 'self'; object-src 'none'` (chỉ cho phép `pdf.js` đọc bảng mã `cmaps` và phông nội bộ trong gói tiện ích, chặn 100% kết nối ra ngoài).
 - **Bảo vệ dữ liệu cá nhân:** tệp hợp đồng chỉ đọc trong bộ nhớ tạm của trang rà soát; ẩn danh dữ liệu cá nhân bật mặc định khi xuất báo cáo.
-- **Tách lõi khỏi API của Chrome:** phần lõi xử lý và giao diện không phụ thuộc `chrome.*`, sẵn sàng đóng gói thêm phiên bản HTML chạy cục bộ nếu cần.
+- **Tách lõi khỏi API của Chrome:** phần lõi xử lý (`core/`) và giao diện (`app/`) không gọi `chrome.*`, sẵn sàng đóng gói thêm phiên bản HTML chạy cục bộ nếu cần.
 - **Kiểm soát chất lượng theo chuẩn RCA:** Phiếu quy phạm 10 chiều (phân tầng T1/T2), đối chiếu nguyên văn 100% với bản gốc pháp luật, đọc luật mù độc lập hai tác tử (Antigravity triển khai, Claude giám sát), sổ lỗi `defect_ledger.json`, theo dõi văn bản `watchlist_manifest.json`, và quy trình CI cưỡng chế kiểm SHA-256 (`audit_manifest.json` ở chế độ blocking).
 
-## Tài liệu và dữ liệu nền (Giai đoạn 0 - Mốc 0.1)
+## Tài liệu, bản thử dọc và dữ liệu nền (Giai đoạn 0 - Mốc 0.1 & 0.2)
 
+- Bản thử dọc MV3 (đọc `.docx` + `pdf.js` không eval): `manifest.json`, `background/service-worker.js`, `core/`, `app/`, `vendor/pdfjs/`, `tests/run_tests.mjs`, `scripts/kiem_e2_hdld_mv3.py`
 - Kế hoạch chốt triển khai v1.0: `docs/Ke_hoach_Plugin_ra_soat_HDLD_v1.0.md`
 - Đối chiếu Phụ lục địa bàn lương tối thiểu 2026 và 2027: `docs/Doi_chieu_Phu_luc_dia_ban_ND293_va_ND399.md`
 - Dữ liệu địa bàn lương tối thiểu có phiên bản:

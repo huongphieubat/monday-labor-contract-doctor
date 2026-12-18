@@ -1,5 +1,18 @@
 # Nhật ký thay đổi (CHANGELOG)
 
+## [0.1.0-stage0.m02] - 2026-12-18
+
+### Giai đoạn 0 - Mốc 0.2 (Bản thử dọc Chrome MV3 dưới CSP chặt)
+
+- Khởi tạo tiện ích Chrome Manifest V3 (`manifest.json`, `background/service-worker.js`) với `"permissions": []`, không có `host_permissions` và CSP chặt (`script-src 'self'; worker-src 'self'; connect-src 'self'; object-src 'none'`).
+- Đóng gói nội bộ `pdfjs-dist@4.10.38` (`vendor/pdfjs/`: `pdf.min.mjs`, `pdf.worker.min.mjs`, `cmaps/`, `standard_fonts/`) với cấu hình bắt buộc `isEvalSupported: false`.
+- Xây dựng lõi xử lý tách biệt hoàn toàn khỏi API `chrome.*`:
+  - `core/docx-parser.js`: giải nén ZIP bằng `DecompressionStream('deflate-raw')`, dựng văn bản ở trạng thái đã chấp nhận thay đổi (bỏ `<w:del>`, giữ `<w:ins>`), đếm `<w:ins>`/`<w:del>`/`comments.xml`, hỗ trợ bảng lồng và chuẩn hóa NFC.
+  - `core/pdf-parser.js`: dựng dòng theo tọa độ `(x, y)`, phát hiện PDF hai cột bằng quét khe dọc (vertical gutter sweep), chặn 100% PDF quét (`BLOCKED_SCANNED_PDF`) và PDF lỗi bảng mã TCVN3/VNI (`BLOCKED_ENCODING_ERROR`).
+  - `core/text-quality.js` và `core/document-loader.js`: chuẩn hóa NFC và nhận diện chỗ trống `PLACEHOLDER_BLANK`.
+- Kiểm chứng thực tế trên Google Chrome headless dưới tiêu đề CSP chặt: 5/5 tệp định dạng khó xử lý đúng kỳ vọng với 0 lỗi console và 0 lỗi CSP; ghi nhận điều chỉnh kỹ thuật `connect-src 'self'` để `pdf.js` nạp được `cmaps` và `standard_fonts` nội bộ trong khi vẫn chặn 100% kết nối mạng ngoài.
+- Bổ sung cổng kiểm tra kỹ thuật `scripts/kiem_e2_hdld_mv3.py` (8/8 tiêu chí E2) và bộ kiểm thử tự động `tests/run_tests.mjs` (6/6 ca đạt) vào pipeline CI.
+
 ## [0.1.0-stage0.m01] - 2026-12-18
 
 ### Giai đoạn 0 - Mốc 0.1 (Khởi tạo kho và dữ liệu địa bàn)

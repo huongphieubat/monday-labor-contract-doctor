@@ -5,7 +5,7 @@ Ngày ban hành: 18/12/2026.
 ## 1. Cam kết xử lý hoàn toàn cục bộ
 
 1. **Không xin quyền truy cập mạng và trang web:** tệp cấu hình tiện ích (`manifest.json`) khai báo `"permissions": []`, không có `host_permissions` và không có `optional_host_permissions`.
-2. **Khóa kết nối mạng bằng CSP:** chính sách bảo mật nội dung bắt buộc `default-src 'self'; script-src 'self'; connect-src 'none'; object-src 'none';`. Mọi thư viện xử lý `.docx` và `.pdf` đều đóng gói sẵn trong tiện ích.
+2. **Khóa kết nối mạng ngoài bằng CSP:** chính sách bảo mật nội dung bắt buộc `default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; worker-src 'self'; connect-src 'self'; object-src 'none';`. Chỉ thị `connect-src 'self'` chỉ cho phép `pdf.js` đọc bảng mã `cmaps` và `standard_fonts` đóng gói sẵn bên trong gói tiện ích, đồng thời chặn tuyệt đối mọi kết nối mạng tới máy chủ bên ngoài.
 3. **Không thu thập và không gửi dữ liệu ra ngoài:** tiện ích không gửi nội dung hợp đồng, kết quả rà soát hay số liệu sử dụng về bất kỳ máy chủ nào.
 4. **Không lưu trữ tệp hợp đồng:** tệp người dùng nạp vào chỉ tồn tại trong bộ nhớ tạm (RAM) của trang rà soát và bị xóa ngay khi đóng trang.
 

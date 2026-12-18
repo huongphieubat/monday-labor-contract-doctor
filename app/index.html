@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; worker-src 'self'; connect-src 'self'; object-src 'none';">
+  <title>MONDAY Labor Contract Doctor (Bản thử dọc Mốc 0.2)</title>
+  <link rel="icon" type="image/png" href="../assets/icon-16.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand-row">
+        <img src="../assets/icon-48.png" alt="Biểu tượng MONDAY" class="brand-icon">
+        <div>
+          <h1>MONDAY Labor Contract Doctor</h1>
+          <p class="subtitle">Sàng lọc hợp đồng lao động chạy hoàn toàn cục bộ (không dùng AI, không kết nối mạng)</p>
+        </div>
+      </div>
+      <div class="security-badges">
+        <span class="badge badge-safe">permissions: []</span>
+        <span class="badge badge-safe">connect-src: 'self' (0 mạng ngoài)</span>
+        <span class="badge badge-info">Giai đoạn 0 - Mốc 0.2</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card upload-card">
+      <h2>1. Nạp tệp hợp đồng (.docx hoặc .pdf có lớp chữ)</h2>
+      <p class="hint">Tệp chỉ đọc trong bộ nhớ tạm của trang này và bị xóa khi đóng tab. Chưa hỗ trợ ảnh chụp hoặc PDF quét.</p>
+      <div id="dropZone" class="drop-zone" tabindex="0" role="button" aria-label="Chọn hoặc kéo thả tệp hợp đồng">
+        <p class="drop-title">Kéo thả tệp .docx hoặc .pdf vào đây, hoặc bấm để chọn tệp</p>
+        <input id="fileInput" type="file" accept=".docx,.pdf,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document" hidden>
+        <button id="chooseFileBtn" type="button" class="btn-primary">Chọn tệp hợp đồng</button>
+      </div>
+      <div id="statusBar" class="status-bar hidden" role="status"></div>
+    </section>
+
+    <section id="resultSection" class="card hidden">
+      <div class="result-head">
+        <h2>2. Kết quả chẩn đoán tệp và trích xuất lớp chữ</h2>
+        <span id="parseStatusBadge" class="badge">Đang xử lý</span>
+      </div>
+
+      <div id="warningsBox" class="warnings-box hidden"></div>
+
+      <div class="metrics-grid">
+        <div class="metric-item">
+          <span class="metric-label">Tên tệp</span>
+          <strong id="metricFileName">-</strong>
+        </div>
+        <div class="metric-item">
+          <span class="metric-label">Định dạng</span>
+          <strong id="metricFormat">-</strong>
+        </div>
+        <div class="metric-item">
+          <span class="metric-label">Cấu trúc (trang / đoạn / bảng)</span>
+          <strong id="metricStructure">-</strong>
+        </div>
+        <div class="metric-item">
+          <span class="metric-label">Thay đổi chưa chốt / Nhiều cột</span>
+          <strong id="metricFlags">-</strong>
+        </div>
+        <div class="metric-item">
+          <span class="metric-label">Chuẩn hóa Unicode NFC</span>
+          <strong id="metricNfc">-</strong>
+        </div>
+        <div class="metric-item">
+          <span class="metric-label">Chỗ trống chờ điền</span>
+          <strong id="metricPlaceholders">-</strong>
+        </div>
+      </div>
+
+      <div id="placeholderBlock" class="sub-block hidden">
+        <h3>Danh sách chỗ trống chờ điền (PLACEHOLDER_BLANK)</h3>
+        <ul id="placeholderList" class="placeholder-list"></ul>
+      </div>
+
+      <div class="sub-block">
+        <h3>Văn bản trích xuất (đã chuẩn hóa NFC)</h3>
+        <pre id="extractedTextPreview" class="text-preview"></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p>Kết quả sàng lọc tự động theo bộ quy tắc nội bộ, không phải ý kiến tư vấn pháp lý. Mọi dữ liệu chỉ xử lý trên trình duyệt của bạn.</p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

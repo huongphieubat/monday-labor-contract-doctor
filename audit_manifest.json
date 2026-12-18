@@ -1,32 +1,72 @@
 {
   "schemaVersion": "1.0.0",
   "project": "MONDAY Labor Contract Doctor",
-  "milestone": "stage0-m01",
-  "generatedAtUtc": "2026-12-18T15:24:25Z",
+  "milestone": "stage0-m02",
+  "generatedAtUtc": "2026-12-18T15:40:57Z",
   "author": "Antigravity",
   "auditor": "Claude",
   "auditStatus": "pending_independent_auditor_countersign",
-  "signedFileCount": 15,
+  "signedFileCount": 29,
   "signedFiles": [
     {
       "relativePath": ".github/workflows/ci-release.yml",
-      "sha256": "dc83dc0dd86ead43180981296f501f42211b02865491d36050066f43d33e4115",
-      "bytes": 3217
+      "sha256": "0f26adf10c581965b4cbb2478e035fe605798ae0b34da4961ae8e3a26f25ef8a",
+      "bytes": 3556
     },
     {
       "relativePath": "CHANGELOG.md",
-      "sha256": "589a757aefe3cb6fe77da5db4d7bd5236b08e6ee49159328e8b36577ea2003e4",
-      "bytes": 1416
+      "sha256": "6c4415d18a56f6f78a7972b6277529de784eda2396d096eadac59721bc1c791f",
+      "bytes": 3262
     },
     {
       "relativePath": "PRIVACY.md",
-      "sha256": "9503d3a1b243ac37e4ab9202cd1bb8c68ab1b83317990d68d8e0b1693f72c6a0",
-      "bytes": 2666
+      "sha256": "8ead4bcc1815b091a9eb571ebdb486d6b2d38b1403ebf3123027eeea30cc2b02",
+      "bytes": 2903
     },
     {
       "relativePath": "README.md",
-      "sha256": "ab02ebc0287395d657465a8e13f38dbfcfd00a8cf84388f4ea532f2f369319d4",
-      "bytes": 2467
+      "sha256": "448b9f8bf5e5ce94a1c3efd61b27f6ade1c3225c65030a022b148a048481292a",
+      "bytes": 2921
+    },
+    {
+      "relativePath": "app/app.js",
+      "sha256": "17b8b80c1af846410858c4892a548c3400069f28daedd0c4e67443ae674e7252",
+      "bytes": 6363
+    },
+    {
+      "relativePath": "app/index.html",
+      "sha256": "777323004720f306e74e24770626fda785fbcf0336671cde6963a2b5cdce0d81",
+      "bytes": 4258
+    },
+    {
+      "relativePath": "app/styles.css",
+      "sha256": "bc440e9deb98d057b905cfe35e1ae49e9ba0dd49d9a154d5b17f2116939db4a8",
+      "bytes": 4113
+    },
+    {
+      "relativePath": "background/service-worker.js",
+      "sha256": "581ac1770c1f89001a72f4fbef5618be360c7324613ed96afab544d1a8ba4190",
+      "bytes": 336
+    },
+    {
+      "relativePath": "core/document-loader.js",
+      "sha256": "4b38065a9f7786e918573654f5b64f0f26805361c647e339bd219fc1a80e8cea",
+      "bytes": 1242
+    },
+    {
+      "relativePath": "core/docx-parser.js",
+      "sha256": "97bbb36b1accb56e2a13ef1f5cf8d840883694bd762bb885c6e7c04f0c2e382c",
+      "bytes": 10685
+    },
+    {
+      "relativePath": "core/pdf-parser.js",
+      "sha256": "9d9ecd0e5a656f7f3cc9d33fd0dfd16d9d271ddf45e90e83326b94983a6ff4ec",
+      "bytes": 8337
+    },
+    {
+      "relativePath": "core/text-quality.js",
+      "sha256": "6533f652b58266ea21dd022e44d59056e50e3417b28e511e9c1053317a67cadb",
+      "bytes": 5572
     },
     {
       "relativePath": "defect_ledger.json",
@@ -42,6 +82,11 @@
       "relativePath": "docs/Ke_hoach_Plugin_ra_soat_HDLD_v1.0.md",
       "sha256": "8dde9ff773d57b853a34cbaecd4777aa91883b0b931447da9950c79cc3a11165",
       "bytes": 100773
+    },
+    {
+      "relativePath": "manifest.json",
+      "sha256": "9fb5e0bcd8d15f9b424cab0692d65f2c44e7270ef1cb22b5ec9eb1b6a31d8ea5",
+      "bytes": 910
     },
     {
       "relativePath": "rulepacks/vn-2026/data/regions_nd_293_2025.json",
@@ -64,6 +109,11 @@
       "bytes": 24234
     },
     {
+      "relativePath": "scripts/kiem_e2_hdld_mv3.py",
+      "sha256": "d72cfb9766ccc679a19058b8d8fd3501eb3a02d71f3dda86b72301d9978f6678",
+      "bytes": 10557
+    },
+    {
       "relativePath": "scripts/kiem_sha256_manifest.py",
       "sha256": "cbb980444f6ca4e15822fc7eb256fd1389c64b54d5b882cdd28450a9a5729905",
       "bytes": 11499
@@ -77,6 +127,26 @@
       "relativePath": "scripts/tinh_thong_ke_kiem_dinh.py",
       "sha256": "809187a7bca3ddc0719afb19e0be51097542bfbceedbfc94988888c09b1d5e16",
       "bytes": 43806
+    },
+    {
+      "relativePath": "tests/generate_fixtures.py",
+      "sha256": "aef88f7296db4aab3146aaba95983a548aaf9c9a6a958de68cf57259a9ee4c1a",
+      "bytes": 10527
+    },
+    {
+      "relativePath": "tests/run_tests.mjs",
+      "sha256": "1d2a3709a0bec92c1b07b8b49d43264bafac2d43ca2683e042141658bd5c488d",
+      "bytes": 6236
+    },
+    {
+      "relativePath": "vendor/pdfjs/pdf.min.mjs",
+      "sha256": "27fc2a057a00f92a4334ad06e17dbd7259912954e9fb7f76400bcca5fd190a9c",
+      "bytes": 352645
+    },
+    {
+      "relativePath": "vendor/pdfjs/pdf.worker.min.mjs",
+      "sha256": "1baa1844c89c80a5b2797c916e75ab29254be46d8e9cb53cb6364d7aad84be36",
+      "bytes": 1375838
     },
     {
       "relativePath": "watchlist_manifest.json",

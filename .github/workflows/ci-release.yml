@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   quality-gates:
-    name: Quality Gates (Regions, Stats, JSON Schema, Gate 6 Hygiene, Blocking SHA-256)
+    name: Quality Gates (Tests, MV3 E2, Regions, Stats, Schema, Hygiene, Blocking SHA-256)
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -24,22 +24,34 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
       - name: Set up Python 3.12
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
-      - name: Gate 1 - Verify Minimum Wage Region JSONs (ND 293/2025 & ND 399/2026)
+      - name: Gate 1 - Vertical Slice & Parser Automated Tests (Node 22)
+        run: node tests/run_tests.mjs
+
+      - name: Gate 2 - HDLD MV3 Technical Checklist (E2)
+        run: python3 -X utf8 scripts/kiem_e2_hdld_mv3.py --root .
+
+      - name: Gate 3 - Verify Minimum Wage Region JSONs (ND 293/2025 & ND 399/2026)
         run: python3 -X utf8 scripts/tach_dia_ban_luong_toi_thieu.py --verify-only
 
-      - name: Gate 2 - Statistical Engine Self-Test (Clopper-Pearson & Cohen's kappa)
+      - name: Gate 4 - Statistical Engine Self-Test (Clopper-Pearson & Cohen's kappa)
         run: python3 -X utf8 scripts/tinh_thong_ke_kiem_dinh.py --self-test
 
-      - name: Gate 3 - Governance JSON Integrity (Schema, Defect Ledger, Watchlist)
+      - name: Gate 5 - Governance & Manifest JSON Integrity
         run: |
           python3 -X utf8 -c "
           import json, pathlib
           required = [
+            'manifest.json',
             'defect_ledger.json',
             'watchlist_manifest.json',
             'audit_manifest.json',
@@ -47,12 +59,12 @@ jobs:
           ]
           for p in required:
             path = pathlib.Path(p)
-            assert path.is_file(), f'Missing required governance file: {p}'
+            assert path.is_file(), f'Missing required JSON file: {p}'
             json.loads(path.read_text(encoding='utf-8'))
-          print(f'OK: Verified {len(required)} governance JSON files.')
+          print(f'OK: Verified {len(required)} JSON files.')
           "
 
-      - name: Gate 4 - Gate 6 Documentation & Hygiene Check
+      - name: Gate 6 - Gate 6 Documentation & Hygiene Check
         run: |
           python3 -X utf8 -c "
           import pathlib, re, sys
@@ -81,14 +93,14 @@ jobs:
           print(f'OK: Gate 6 hygiene passed for {len(targets)} markdown files.')
           "
 
-      - name: Gate 5 - BLOCKING SHA-256 Audit Manifest Verification
+      - name: Gate 7 - BLOCKING SHA-256 Audit Manifest Verification
         run: |
           python3 -X utf8 scripts/kiem_sha256_manifest.py \
             --manifest audit_manifest.json \
             --root . \
             --strict
 
-      - name: Gate 6 - Release Tag Independent Auditor Separation Check
+      - name: Gate 8 - Release Tag Independent Auditor Separation Check
         if: startsWith(github.ref, 'refs/tags/v')
         run: |
           python3 -X utf8 scripts/kiem_sha256_manifest.py \
